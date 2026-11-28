@@ -151,7 +151,7 @@ Officers can use the signup's management menu and `/signup list`.
 /signup list
 ```
 
-`/signup list` shows every signup with its channel, name, date, result (**N/A**, **WON**, or **LOST**), attendance count, and a numeric **Id**, each with its own **Manage** button. The footer totals the number of signups shown and the **server's average attendance**.
+`/signup list` shows every signup with its channel, name, date, result (**N/A**, **WON**, **LOST**, or **DRAW**), attendance count, and a numeric **Id**, each with its own **Manage** button. The footer totals the number of signups shown and the **server's average attendance**.
 
 Common management actions include:
 
@@ -177,6 +177,38 @@ Common management actions include:
   caption="Officers run a signup from the Officer actions menu under the signup message."
   maxWidth="560px"
 />
+
+## War Results
+
+A war has one result. The signup, its score uploads, the war pages on the website, and the signup message share it, so changing it in one place changes it in the others.
+
+A result can come from:
+
+- An officer: **Set result and close** in Discord, editing the event on the website, or editing the result of a score session.
+- A score upload.
+- The [close scheduler's](/bot/schedulers#closing-signups) default result.
+
+When they differ:
+
+| Situation | Result |
+| --- | --- |
+| An officer sets or changes it | The officer's choice applies, including Draw. Uploads and the scheduler never replace it. |
+| An upload arrives and there is no result yet, or only the scheduler's default | The upload's result is used. |
+| One upload says Draw and another Won or Lost | Won or Lost wins. |
+| One upload says Won and another Lost | The first one stays. Officers see **Results disagree** on the war page. |
+| An upload has no result picked | It takes the war's result. |
+
+Members can correct the result of their own upload, but they cannot replace one an officer set.
+
+For a **ranked GvG**, uploads never change the result. An officer sets it to Won or Lost.
+
+### In Discord
+
+**Set result and close** and the close scheduler finish a signup: its message becomes the result card with a GIF, and the card updates if the result changes later.
+
+A signup that is not finished keeps its roster and shows the result in its status, for example **Closed · Won**. If a result arrives more than about 12 hours after the start, that message is left as it is. The website shows the current result.
+
+To clear a result, choose **Undefined** in **Set result and close**. This reopens the signup. **Open signup** on a finished signup also clears its result.
 
 ## Website Signup Management
 

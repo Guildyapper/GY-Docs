@@ -18,6 +18,7 @@ Scores let your guild collect war results from screenshot uploads or Ikusa logs,
 - Supports multiple screenshot attachments in one Discord upload.
 - Supports Ikusa logger uploads on the website.
 - Links score sessions to signups where possible.
+- Shares the war result with the linked signup. Pick a result during upload only to report one that differs from what is shown. See [War Results](/features/signups#war-results).
 - Shows alliance, guild, player, class, and session-level breakdowns.
 - Gives members personal score history and analytics.
 

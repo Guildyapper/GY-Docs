@@ -89,12 +89,16 @@ Visible caps let the signup show a different public cap than the internal max at
 The close scheduler can:
 
 - Close the signup a configured time after Node War, in hours and minutes.
-- Clear the channel.
+- Clear the channel. This only happens when the close runs on time.
 - Delete the signup message.
-- Set a default result such as Won, Lost, Draw, or Undefined.
+- Set a default result: Won, Lost, Draw, or Undefined. New setups start with Undefined.
 
-::: warning Undefined Reopens The Signup State
-Use `Undefined` when you do not want the event treated as a final win/loss/draw result yet.
+The default result is only used when the war has no result yet. A result from an officer or a score upload is kept, and a later score upload can still replace the default. See [War Results](/features/signups#war-results).
+
+If the bot is offline at the close time, it closes the signup when it is back, for up to 24 hours. A signup that an officer reopened by clearing its result is not closed automatically again.
+
+::: tip Undefined Closes Without A Result
+Use `Undefined` when the result should come only from an officer or a score upload. The signup still closes.
 :::
 
 ## Inactive Member Checks
