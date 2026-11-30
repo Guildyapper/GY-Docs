@@ -15,7 +15,7 @@ Premium unlocks advanced automation and customization for a GuildYapper server w
 | Plan | Price | Includes |
 | --- | --- | --- |
 | Free | — | Signups, attendance, roster, scores, and every public tracker, plus 5 signup profiles and 5 function roles. |
-| Premium | US$7.99/month | Everything listed in [What Premium Unlocks](#what-premium-unlocks) below. |
+| Premium | US$11.99/month | Everything listed in [What Premium Unlocks](#what-premium-unlocks) below. |
 | VIP | US$24.99/month | The same feature set as Premium, plus priority support and priority for feature requests. |
 
 ::: info VIP Does Not Unlock More Than Premium
