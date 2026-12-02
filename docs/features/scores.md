@@ -70,6 +70,12 @@ Both sources can be used on the same server at once.
 Recommend Ikusa as your server's default score source, and keep BDO OCR available as a quick fallback for members without a log.
 :::
 
+## One Summary Per War
+
+Each war gets one summary message in your scores channel, no matter how many files were uploaded for it. It shows the war result and time, the alliance and guild kills and deaths, the enemy alliances and a table of every player with the Ikusa log and scoreboard numbers side by side.
+
+Upload the Ikusa log first or the scoreboard first, or both together from the logger — the summary is built once and **edited** when more data arrives, not posted again. The footer shows which sources it uses and when it was last updated. Players the scoreboard does not list show a dash in the scoreboard columns.
+
 ## Connecting The Ikusa App
 
 The website has a login-completion step for pairing an external app — this is how the Ikusa logger links to a GuildYapper account. It comes before your first Ikusa upload.
