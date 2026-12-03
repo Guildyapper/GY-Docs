@@ -19,8 +19,9 @@ Trial Server mode creates a dedicated Discord workflow for applicants. It is sep
 - Posts a trial signup button.
 - Creates private trial channels for applicants.
 - Stores trial history.
-- Lets staff end trials as passed or failed.
+- Lets staff end trials as passed, failed or withdrawn, in Discord or on the website.
 - Archives completed trial channels.
+- Gives officers a trial board on the website with notes, reminders, VODs and settings.
 
 ## Who Can Use It
 
@@ -73,29 +74,79 @@ The message includes a button that applicants click to sign up for a trial.
 
 ## Trial Opening Message
 
-Trial servers have an opening message shown in new trial channels. Staff can change it by right-clicking a message and using the app action:
+The opening message is shown in every new trial channel. Edit it on the website under **Management > Trials > Settings > Welcome message**, with a live Discord preview, or in Discord:
 
 ```text
 Apps -> Set Trial opening message
 ```
 
-::: info Default Opening Message
-The default message welcomes the trialee and tells them to provide extra information or wait for staff.
-:::
+Placeholders are filled in for each trialee: `{user}`, `{family}`, `{class}`, `{gearscore}`, `{guild}` and `{vod}`. Image links in the text become a gallery. Saving an empty message restores the default text.
+
+## The Trial Board
+
+Officers open **Management > Trials** on the website. The board lists everyone on trial, filtered by Open, Overdue, Passed, Failed, Withdrawn or All, with a search over names, classes and answers.
+
+Open a trial to see:
+
+- the signup answers and how long they have been on trial,
+- earlier trials of the same member ("Returning"),
+- **notes** that only officers can read,
+- a **reminder** (tomorrow, in 3 days, next week, or a date you pick). The bot posts it in the reminder channel when it is due,
+- the trialee's uploaded **VODs**,
+- the decision buttons: Pass, Fail or Withdrawn, each with an optional reason and feedback for the trialee.
+
+Select several open trials to decide them in one go (up to 25 at a time).
+
+A decision is saved first and then carried out in Discord: result message, feedback DM, kick or keep, channel archive. If the bot cannot be reached, the trial shows **Not synced** and a **Resync** button.
+
+Trial servers have no website registration for trialees. Staff with the TrialMaster role, the Administrator permission or server ownership get board access automatically.
+
+## Settings
+
+Everything below is under **Management > Trials > Settings** and needs officer rights on the trial server.
+
+| Setting | What it does |
+| --- | --- |
+| Signups open | Closes the signup button and shows your message instead. |
+| Minimum gearscore | Tells applicants below it so in the modal. |
+| Signup modal | Edit, reorder, add or remove the questions (five at most, family name stays). Choice lists are supported. |
+| Welcome message | The opening message, with placeholders and preview. |
+| Home server | Links your main guild or alliance server, see below. |
+| Overdue after (days) | Open trials older than this are marked overdue. |
+| Daily summary | Posts the overdue trials once a day in the reminder channel. |
+| Reminder channel | Where reminders and the summary go. |
+| When a trial ends | Kick or keep the member after pass and after fail, and whether the trialee gets the result and feedback by DM. |
+
+Keep means the member stays and only loses the Trialee role. A withdrawn trial never kicks.
+
+## Home Server And VODs
+
+Trials are usually judged by the people of the main guild or alliance server. Link it as the **home server**:
+
+- Its officers get the board, can read the settings and work on the trials, but cannot change the settings. Either side can unlink.
+- Every trialee gets a personal **VOD upload link** in their welcome message and on the **My trial** page. The VODs land in the home server's VOD library and on the trial.
+- Optionally, a passed trialee gets a one-use invite to the home server.
+
+You need officer rights on the home server to link it. The upload links stop working when the trial is decided.
+
+## My Trial
+
+Trialees see their own trials on the website under **My trial** (`/trials`): the status, the result and feedback, and the upload link while the trial is open. They never see notes.
 
 ## Ending A Trial
 
-Use `/trial end` with a result and reason.
+Use the board, or `/trial end` in Discord.
 
 ```text
 /trial end result:passed reason:Strong performance trialee:FamilyName
-/trial end result:failed reason:Did not meet requirements trialee:FamilyName
+/trial end result:failed reason:Did not meet requirements trialee:FamilyName feedback:Work on positioning
+/trial end result:withdrawn trialee:FamilyName
 ```
 
-When a trial ends, GuildYapper records the result, posts the outcome, renames the channel with `-passed` or `-failed`, and moves the channel into an Archive category. If needed, it creates another Archive category when the current one is full.
+When a trial ends, GuildYapper records the result, posts the outcome, renames the channel with `-passed`, `-failed` or `-withdrawn`, and moves the channel into an Archive category. If needed, it creates another Archive category when the current one is full.
 
 ::: warning Failed Trials Can Remove The Member
-The trial ending flow can kick a failed trialee from the server. Make sure the selected trialee and result are correct before using it.
+By default a failed trialee is kicked from the server. Change this in the settings (Keep) if you want them to stay. Make sure the selected trialee and result are correct before you decide.
 :::
 
 ## Common Issues
@@ -119,3 +170,7 @@ Check TrialMaster and Trialee role permissions, then run:
 ### Trial history is not posting
 
 Check the configured trial-history channel in `/trial configure`.
+
+### I cannot see the Trials page
+
+You need officer access on the trial server or on its linked home server. Trial staff are added automatically when they hold the TrialMaster role or the Administrator permission, which can take up to 30 minutes after a role change.
