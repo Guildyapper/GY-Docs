@@ -176,7 +176,7 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA.
 | --- | --- |
 | `/trial signup` | Reenviar a mensagem de inscrição de trial. |
 | `/trial configure` | Reconfigurar as configurações do Trial Server. |
-| `/trial end` | Encerrar um trial como aprovado ou reprovado com um motivo. |
+| `/trial end` | Encerrar um trial como aprovado, reprovado ou desistência, com motivo e feedback opcionais para o trialee. |
 
 ## Links Rápidos do Site
 

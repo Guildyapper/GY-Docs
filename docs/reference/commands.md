@@ -188,7 +188,7 @@ Guild Tracker commands are available for EU, NA, and SA.
 | --- | --- |
 | `/trial signup` | Re-send the trial signup message. |
 | `/trial configure` | Re-configure Trial Server settings. |
-| `/trial end` | End a trial as passed or failed with a reason. |
+| `/trial end` | End a trial as passed, failed or withdrawn, with an optional reason and feedback for the trialee. |
 
 ## Website Quick Links
 
