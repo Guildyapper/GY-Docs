@@ -97,7 +97,7 @@ Open a trial to see:
 
 Select several open trials to decide them in one go (up to 25 at a time). **Select the overdue ones** picks every overdue trial for you.
 
-Tick **Only record it, leave Discord alone** to close trials without touching Discord: nothing is posted, nobody is messaged or kicked, and the channel is not archived. Use it to clean up trials that were never ended in Discord. Closed this way, up to 200 trials can go at once.
+Tick **Close quietly** to close trials without any noise: nothing is posted, nobody is messaged or kicked and no role changes, but the trial channel is still archived so no stale channel is left behind. Use it to clean up trials that were never ended in Discord. Closed this way, up to 200 trials can go at once; the channels are archived in the background, and any that fail show **Not synced** with a **Resync** button.
 
 A decision is saved first and then carried out in Discord: result message, kick or keep, and the optional DM, channel archive. If the bot cannot be reached, the trial shows **Not synced** and a **Resync** button.
 

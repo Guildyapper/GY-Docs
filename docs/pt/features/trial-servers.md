@@ -93,7 +93,7 @@ Abra um trial para ver:
 
 Selecione vários trials abertos para decidi-los de uma vez (até 25 por vez). **Select the overdue ones** seleciona todos os trials atrasados.
 
-Marque **Only record it, leave Discord alone** para encerrar trials sem mexer no Discord: nada é postado, ninguém recebe mensagem nem é expulso, e o canal não é arquivado. Use para limpar trials que nunca foram encerrados no Discord. Assim, até 200 trials podem ser encerrados de uma vez.
+Marque **Close quietly** para encerrar trials sem barulho: nada é postado, ninguém recebe mensagem nem é expulso e nenhum cargo muda, mas o canal do trial continua sendo arquivado, para não sobrar canal antigo. Use para limpar trials que nunca foram encerrados no Discord. Assim, até 200 trials podem ser encerrados de uma vez; os canais são arquivados em segundo plano e os que falharem mostram **Not synced** com o botão **Resync**.
 
 Uma decisão é salva primeiro e depois executada no Discord: mensagem de resultado, expulsar ou manter e a DM opcional, arquivar o canal. Se o bot não puder ser alcançado, o trial mostra **Not synced** e um botão **Resync**.
 
