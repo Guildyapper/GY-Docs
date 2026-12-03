@@ -95,7 +95,9 @@ Open a trial to see:
 - the trialee's uploaded **VODs**,
 - the decision buttons: Pass, Fail or Withdrawn, each with an optional reason and feedback for the trialee.
 
-Select several open trials to decide them in one go (up to 25 at a time).
+Select several open trials to decide them in one go (up to 25 at a time). **Select the overdue ones** picks every overdue trial for you.
+
+Tick **Only record it, leave Discord alone** to close trials without touching Discord: nothing is posted, nobody is messaged or kicked, and the channel is not archived. Use it to clean up trials that were never ended in Discord. Closed this way, up to 200 trials can go at once.
 
 A decision is saved first and then carried out in Discord: result message, kick or keep, and the optional DM, channel archive. If the bot cannot be reached, the trial shows **Not synced** and a **Resync** button.
 

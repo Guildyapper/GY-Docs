@@ -91,7 +91,9 @@ Abra um trial para ver:
 - os **VODs** enviados pelo trialee,
 - os botões de decisão: Pass, Fail ou Withdrawn, cada um com motivo e feedback opcionais para o trialee.
 
-Selecione vários trials abertos para decidi-los de uma vez (até 25 por vez).
+Selecione vários trials abertos para decidi-los de uma vez (até 25 por vez). **Select the overdue ones** seleciona todos os trials atrasados.
+
+Marque **Only record it, leave Discord alone** para encerrar trials sem mexer no Discord: nada é postado, ninguém recebe mensagem nem é expulso, e o canal não é arquivado. Use para limpar trials que nunca foram encerrados no Discord. Assim, até 200 trials podem ser encerrados de uma vez.
 
 Uma decisão é salva primeiro e depois executada no Discord: mensagem de resultado, expulsar ou manter e a DM opcional, arquivar o canal. Se o bot não puder ser alcançado, o trial mostra **Not synced** e um botão **Resync**.
 
