@@ -93,7 +93,7 @@ Abra um trial para ver:
 
 Selecione vários trials abertos para decidi-los de uma vez (até 25 por vez).
 
-Uma decisão é salva primeiro e depois executada no Discord: mensagem de resultado, DM com feedback, expulsar ou manter, arquivar o canal. Se o bot não puder ser alcançado, o trial mostra **Not synced** e um botão **Resync**.
+Uma decisão é salva primeiro e depois executada no Discord: mensagem de resultado, expulsar ou manter e a DM opcional, arquivar o canal. Se o bot não puder ser alcançado, o trial mostra **Not synced** e um botão **Resync**.
 
 Os trialees não se registram no site dos Trial Servers. A equipe com o cargo TrialMaster, a permissão de Administrador ou a posse do servidor recebe acesso ao quadro automaticamente.
 
@@ -111,7 +111,7 @@ Tudo abaixo fica em **Management > Trials > Settings** e exige permissão de ofi
 | Overdue after (days) | Trials abertos há mais tempo que isso são marcados como atrasados. |
 | Daily summary | Posta os trials atrasados uma vez por dia no canal de lembretes. |
 | Reminder channel | Para onde vão os lembretes e o resumo. |
-| When a trial ends | Expulsar ou manter o membro após aprovação e após reprovação, e se o trialee recebe o resultado e o feedback por DM. |
+| When a trial ends | Expulsar ou manter o membro após aprovação e após reprovação, e se o trialee recebe uma DM com o resultado e o feedback (desativado por padrão). |
 
 Manter significa que o membro fica e perde apenas o cargo Trialee. Um trial com desistência nunca expulsa.
 
@@ -121,7 +121,7 @@ Os trials geralmente são avaliados pelo pessoal do servidor principal de guilda
 
 - Seus oficiais recebem o quadro, podem ler as configurações e trabalhar nos trials, mas não podem alterar as configurações. Qualquer um dos lados pode desvincular.
 - Cada trialee recebe um **link pessoal de envio de VODs** na mensagem de boas-vindas e na página **My trial**. Os VODs vão para a biblioteca de VODs do servidor principal e para o trial.
-- Opcionalmente, um trialee aprovado recebe um convite de uso único para o servidor principal.
+- Opcionalmente, um trialee aprovado recebe um convite de uso único para o servidor principal, dentro da DM de resultado (a DM precisa estar ativada).
 
 Você precisa de permissão de oficial no servidor principal para vinculá-lo. Os links de envio deixam de funcionar quando o trial é decidido.
 

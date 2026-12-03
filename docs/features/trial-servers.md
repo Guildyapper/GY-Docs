@@ -97,7 +97,7 @@ Open a trial to see:
 
 Select several open trials to decide them in one go (up to 25 at a time).
 
-A decision is saved first and then carried out in Discord: result message, feedback DM, kick or keep, channel archive. If the bot cannot be reached, the trial shows **Not synced** and a **Resync** button.
+A decision is saved first and then carried out in Discord: result message, kick or keep, and the optional DM, channel archive. If the bot cannot be reached, the trial shows **Not synced** and a **Resync** button.
 
 Trial servers have no website registration for trialees. Staff with the TrialMaster role, the Administrator permission or server ownership get board access automatically.
 
@@ -115,7 +115,7 @@ Everything below is under **Management > Trials > Settings** and needs officer r
 | Overdue after (days) | Open trials older than this are marked overdue. |
 | Daily summary | Posts the overdue trials once a day in the reminder channel. |
 | Reminder channel | Where reminders and the summary go. |
-| When a trial ends | Kick or keep the member after pass and after fail, and whether the trialee gets the result and feedback by DM. |
+| When a trial ends | Kick or keep the member after pass and after fail, and whether the trialee gets a DM with the result and feedback (off by default). |
 
 Keep means the member stays and only loses the Trialee role. A withdrawn trial never kicks.
 
@@ -125,7 +125,7 @@ Trials are usually judged by the people of the main guild or alliance server. Li
 
 - Its officers get the board, can read the settings and work on the trials, but cannot change the settings. Either side can unlink.
 - Every trialee gets a personal **VOD upload link** in their welcome message and on the **My trial** page. The VODs land in the home server's VOD library and on the trial.
-- Optionally, a passed trialee gets a one-use invite to the home server.
+- Optionally, a passed trialee gets a one-use invite to the home server, inside the result DM (so the DM has to be on).
 
 You need officer rights on the home server to link it. The upload links stop working when the trial is decided.
 
