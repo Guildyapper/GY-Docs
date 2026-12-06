@@ -117,9 +117,9 @@ Everything below is under **Management > Trials > Settings** and needs officer r
 | Overdue after (days) | Open trials older than this are marked overdue. |
 | Daily summary | Posts the overdue trials once a day in the reminder channel. |
 | Reminder channel | Where reminders and the summary go. |
-| When a trial ends | Kick or keep the member after pass and after fail, and whether the trialee gets a DM with the result and feedback (off by default). |
+| When a trial ends | Kick or keep the member after pass and after fail or withdrawn, and whether the trialee gets a DM with the result and feedback (off by default). |
 
-Keep means the member stays and only loses the Trialee role. A withdrawn trial never kicks.
+Keep means the member stays and only loses the Trialee role. A withdrawn trial follows the setting for failed trials.
 
 ## Home Server And VODs
 

@@ -115,7 +115,7 @@ Tudo abaixo fica em **Management > Trials > Settings** e exige permissão de ofi
 | Reminder channel | Para onde vão os lembretes e o resumo. |
 | When a trial ends | Expulsar ou manter o membro após aprovação e após reprovação, e se o trialee recebe uma DM com o resultado e o feedback (desativado por padrão). |
 
-Manter significa que o membro fica e perde apenas o cargo Trialee. Um trial com desistência nunca expulsa.
+Manter significa que o membro fica e perde apenas o cargo Trialee. Um trial com desistência segue a configuração dos trials reprovados.
 
 ## Servidor Principal e VODs
 
