@@ -210,7 +210,7 @@ Up to ten current guild members from your region's latest overall [Arena of Sola
 
 Add up to 24 people on the **Members** tab. Each has a name, an optional role and short note, and an optional class.
 
-- **Link to a server member** fills in the name and class, and lets you use their Discord picture. The list holds the server members of that guild: those on its in-game roster and those with that guild set on their profile, so on an alliance server the other guilds' members are not in it. You can search by family name or Discord name. Someone missing needs their family name or guild set in GuildYapper.
+- **Link to a server member** fills in the name and class, and lets you use their Discord picture. The list holds the server members of that guild and of the other guilds in its in-game alliance: those on one of these rosters, and those with one of these guilds set on their profile. People from another alliance guild are tagged with its name in the editor; the public page shows no tag. You can search by family name, Discord name or that guild name. Someone missing needs their family name or guild set in GuildYapper.
 - **Picture** can be **Discord**, **Class** (the class portrait), **Custom** (your upload), or **Initials**.
 - **Show a small class icon on the picture** adds a class marker.
 
