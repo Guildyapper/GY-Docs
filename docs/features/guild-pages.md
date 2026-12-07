@@ -136,7 +136,7 @@ On the **Layout** tab, drag blocks or use the arrows to change their order, and 
 | Hero banner | Banner, logo, name, tagline, member count, Apply and Discord buttons. | You, plus the member count. | Shown |
 | Key stats | Up to six numbers. | You or GuildYapper, per stat. | Shown |
 | Node war record | Node wins and K/D per tier. | GuildYapper | Shown |
-| War schedule | War days, start time, sieges, and a note. | GuildYapper or you. | Shown |
+| War schedule | A week calendar of your war days. | The NW tierlist or you. | Shown |
 | About | Your story. | You | Shown |
 | Members | The people you want to show. | You | Shown |
 | Recruitment | Open roles, requirements, and how to apply. | You | Shown |
@@ -200,12 +200,12 @@ Set it up on the **Schedule** tab:
 
 | Setting | Options |
 | --- | --- |
-| **War days** | **From recorded wars** (the days recorded in the last 30 days) or **I pick the days**. |
+| **War days** | **From the NW tierlist** (the NW Days listed for your alliance) or **I pick the days**. |
 | **Days you fight** | The weekdays, when you pick them yourself. |
-| **Siege** | **Do not say**, **Yes**, or **No**. |
-| **Note** | Up to 160 characters. |
 
-The page shows a Sunday to Saturday strip and your region's node war start time, with the visitor's own time when it differs. KR, JP, and RU pages show no start time, because it changes by weekday. With recorded wars, an empty day only means nothing was recorded for it. Saturday is siege day, so it never counts as a recorded node war day.
+The page shows a small calendar from Monday to Sunday. A node war day has a fort icon. Saturday is the siege and has a castle icon, the same one the NW tierlist uses. Other days stay empty.
+
+With **From the NW tierlist**, change the days on the tierlist and the page follows.
 
 ### Arena of Solare
 
