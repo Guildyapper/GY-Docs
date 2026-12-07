@@ -100,6 +100,10 @@ The preview next to the tabs follows your edits before you save. Switch it betwe
 
 **Save changes** stores your edits, and **Discard** throws away what you have not saved. On a published page, saved changes are public. Automatic numbers can take a few minutes to refresh.
 
+### See other guilds' pages
+
+**See other pages** at the top of the editor lists the pages other guilds have published as **Public**, your region first. Pick one to look at it the way a visitor does, then choose **Back to examples** or **Open live page**. Your unsaved edits stay as they are.
+
 ## Publish
 
 On the **Publish** tab you can copy or open the page address, choose who can find the page, publish, unpublish, and delete.
@@ -108,8 +112,10 @@ The address comes from your guild name and region. You cannot pick it yourself.
 
 | Who can find it | Meaning |
 | --- | --- |
-| **Public** | Anyone with the link can open it. Search engines may list it, and the Guild Tracker links to it. |
-| **Unlisted** | Anyone with the link can open it, but it asks search engines to stay away and the Guild Tracker does not link to it. |
+| **Public** | Anyone with the link can open it. Search engines may list it, the Guild Tracker and the [NW Tierlist](/public-data/tierlists) link to it, and other officers see it as an example in the editor. |
+| **Unlisted** | Anyone with the link can open it, but it asks search engines to stay away, the Guild Tracker and NW Tierlist do not link to it, and it is not shown as an example. |
+
+Clicking a guild with a public page in the Guild Tracker or on the NW Tierlist asks where to go: **Visit guild page** or **Guild Tracker**.
 
 ::: warning Unlisted Is Not Private
 Anyone who gets the link of an unlisted page can read it. Press **Save changes** after switching between Public and Unlisted.
