@@ -14,6 +14,7 @@ O Premium desbloqueia:
 - Personalização de inscrições através da configuração de membros.
 - Opções de perfil personalizado do bot.
 - Utilitários de mensagem direta.
+- Temas extras e opções de visual para a página pública da guilda. As páginas de guilda estão em uma prévia fechada e ainda não estão disponíveis para todos os servidores. Veja [Guild Pages](/features/guild-pages) (em inglês).
 - Ações de agendador exclusivas do Premium, como postagem automática de inscrições, fechamento, anúncios pré-guerra e verificações de membros inativos.
 
 ## Quem Pode Usar

@@ -67,6 +67,7 @@ const enSidebar = [
       { text: "Yap", link: "/features/yap" },
       { text: "Recruiting, Mercs, Verify", link: "/features/community-tools" },
       { text: "Trial Servers", link: "/features/trial-servers" },
+      { text: "Guild Pages", link: "/features/guild-pages" },
     ],
   },
   {

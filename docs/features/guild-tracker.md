@@ -102,6 +102,8 @@ The guild list, the guild popup and each guild's page show the same 14-day net m
 
 Guild and player detail pages give the full history behind any name in the feed.
 
+A guild with a published, public [guild page](/features/guild-pages) is linked from the guild list and from its detail page (**Visit guild page**). Guild pages are in a closed preview, so most guilds do not have one.
+
 The website provides larger views for tracker data:
 
 - [Dashboard](https://guildyapper.com/guild-tracker/dashboard): broad overview.
