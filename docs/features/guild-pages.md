@@ -6,10 +6,6 @@ description: Build a public page for your guild on guildyapper.com, with its rec
 
 A guild page is a public page for your guild at `guildyapper.com/g/<region>/<guild-name>`, for example `guildyapper.com/g/eu/example`. Your officers build it from ready-made blocks and a theme: who you are, your node war record, your war week, the people you want to show off, and how to apply. Anyone can open a published page without logging in.
 
-::: warning Closed Preview
-Guild pages are **not yet open to every server**. The officer editor only works for selected servers. If yours is not one of them, the editor says **Guild pages are not available for this server yet**. Published guild pages can be viewed by anyone.
-:::
-
 <div class="quick-links">
   <a href="https://guildyapper.com/management/guild-page">Guild Page Editor</a>
   <a href="/features/guild-tracker">Guild Tracker</a>
@@ -36,7 +32,6 @@ The page is built from fixed blocks and themes. You cannot add your own HTML or 
 
 ## Required Permissions And Config
 
-- Your server is part of the closed preview.
 - You have officer access on that server and are logged in on the website.
 - The guild's name is in your server's guild names (the **Guild** tab in [Server Settings](/configuration/server-settings#guild)). Alliance servers can make one page for each of their guilds.
 - The server's region is correct. It becomes part of the page address.
@@ -290,10 +285,6 @@ You can upload a banner (**Theme** tab) and custom member pictures (**Members** 
 </div>
 
 ## Common Issues
-
-### Guild pages are not available for this server yet
-
-The feature is in a closed preview and your server is not part of it.
 
 ### My guild is not listed in the editor
 
