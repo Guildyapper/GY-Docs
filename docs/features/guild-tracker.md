@@ -102,7 +102,7 @@ The guild list, the guild popup and each guild's page show the same 14-day net m
 
 Guild and player detail pages give the full history behind any name in the feed.
 
-A guild with a published, public [guild page](/features/guild-pages) is linked from the guild list and from its detail page (**Visit guild page**).
+A guild with a published, public [guild page](/features/guild-pages) is linked from the guild list and from its detail page (**Visit guild page**). Clicking such a guild, here or on the [NW Tierlist](/public-data/tierlists), asks whether to open its guild page or the Guild Tracker.
 
 The website provides larger views for tracker data:
 
