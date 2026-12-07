@@ -205,7 +205,7 @@ Set it up on the **Schedule** tab:
 | **Siege** | **Do not say**, **Yes**, or **No**. |
 | **Note** | Up to 160 characters. |
 
-The page shows a Sunday to Saturday strip and your region's node war start time, with the visitor's own time when it differs. KR, JP, and RU pages show no start time, because it changes by weekday. With recorded wars, an empty day only means nothing was recorded for it.
+The page shows a Sunday to Saturday strip and your region's node war start time, with the visitor's own time when it differs. KR, JP, and RU pages show no start time, because it changes by weekday. With recorded wars, an empty day only means nothing was recorded for it. Saturday is siege day, so it never counts as a recorded node war day.
 
 ### Arena of Solare
 
