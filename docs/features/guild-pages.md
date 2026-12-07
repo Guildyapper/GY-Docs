@@ -210,7 +210,7 @@ Up to ten current guild members from your region's latest overall [Arena of Sola
 
 Add up to 24 people on the **Members** tab. Each has a name, an optional role and short note, and an optional class.
 
-- **Link to a server member** fills in the name and class, and lets you use their Discord picture.
+- **Link to a server member** fills in the name and class, and lets you use their Discord picture. The list holds the server members on that guild's in-game roster, so on an alliance server the other guilds' members are not in it. Someone missing needs their family name set in GuildYapper.
 - **Picture** can be **Discord**, **Class** (the class portrait), **Custom** (your upload), or **Initials**.
 - **Show a small class icon on the picture** adds a class marker.
 
@@ -218,7 +218,7 @@ Members who turned on **Hide my avatar on public pages** in their website profil
 
 ### Media
 
-Add up to 12 videos on the **Media** tab: YouTube videos, Twitch videos and clips, Medal clips, or Streamable links. Visitors click through to the video. Nothing plays inside your page.
+Add up to 12 videos on the **Media** tab: YouTube videos, Twitch videos and clips, Medal clips, or Streamable links. YouTube, Twitch and Streamable videos play inside your page once a visitor presses play. Medal clips open on Medal.
 
 ### Recruitment
 
