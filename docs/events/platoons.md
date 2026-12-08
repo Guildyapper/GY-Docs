@@ -51,16 +51,18 @@ Use `SPLIT` when a platoon can become multiple balanced groups. Use `LIMIT` when
 
 When a platoon uses `SPLIT`, GuildYapper tries to make clean sub-platoons:
 
-1. Members forced into a specific party index stay there when possible.
+1. Members pinned to a sub-platoon are placed first.
 2. Sub-platoons are kept as equal in size as possible.
 3. Special roles such as BSR, PA, and Shai are spread across sub-platoons where possible.
-4. Gearscore balance is used as a secondary improvement.
-5. When a signup is frozen or already has assignments, GuildYapper keeps existing assignments stable where it can.
+4. Classes and gearscore are balanced as a secondary improvement.
+5. Shortly before the war, members stay where they are.
+
+The [Platoon Builder](/events/platoon-builder) shows the result with the reason for each member, and lets officers set the number of sub-platoons, their size, and locks for one event.
 
 Example: if Main has a limit of 20 and 44 attending members, it can become Main 1, Main 2, and Main 3.
 
 ::: warning Forced Party Index
-If an officer forces a member into Main 2 for one event, GuildYapper treats that as intentional and avoids moving them away just to make the math prettier.
+If an officer forces a member into Main 2 for one event, GuildYapper treats that as intentional and does not move them just to make the math prettier. If Main 2 does not exist, for example because only one platoon is needed, the member is placed normally and the builder shows a warning.
 :::
 
 ## Function Roles

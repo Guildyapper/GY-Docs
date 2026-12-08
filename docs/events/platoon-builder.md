@@ -19,6 +19,30 @@ This page covers the builder itself. For how platoons are configured and how mem
 
 The Platoon Builder is for officers/admins only. It is a management tool.
 
+## Same Platoons As Discord
+
+The builder shows the same platoons, in the same order, as the signup message in Discord. A status line above the board says whether Discord is up to date, still updating, or could not be updated. Changes made elsewhere, such as new gear or a class change, reach the signup message within about a minute.
+
+Hover a member's name, or select the member, to see why they sit in that platoon. Warnings above the board list anything that could not be applied, such as a member pinned to a platoon that does not exist.
+
+## Platoon Count, Size And Lock
+
+For platoons with `SPLIT` overflow you can adjust one event without touching the server settings:
+
+| Control | Effect |
+| --- | --- |
+| Add platoon / Remove platoon | Sets the number of sub-platoons for this event. **Back to automatic** lets attendance decide again. |
+| Size | Sets how many members one sub-platoon takes in this event. |
+| Lock | Keeps exactly the members shown. Nobody is added or moved out automatically. |
+
+Dragging a member into a sub-platoon **pins** them there, marked with a pin. Select the member and use **Unpin for this war** to let GuildYapper place them again. A pin never creates a platoon.
+
+If every sub-platoon is locked, anyone who signs up afterwards is listed under **No platoon**, in the builder and in Discord.
+
+## Shortly Before The War
+
+From 30 minutes before the start, members stay in their sub-platoon so nobody has to switch parties in game. At most single members move to even out sizes and specialists. The number of platoons can grow but does not shrink on its own. When attendance drops far enough, the builder offers **Merge**, which removes the last sub-platoon and moves only its members.
+
 ## Applies To
 
 Every move in the builder is made with an **Applies To** choice:
