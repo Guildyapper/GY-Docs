@@ -177,7 +177,7 @@ Under **Key stats** on the **Content** tab, add up to six stats and pick a **Sta
 | Members | The official guild roster. Left out while the banner already shows the count. |
 | Node wins (all, T1, T2, or T3) | Recorded node wins in the last 30 days. |
 | War days recorded | Days with recorded node wars in the last 30 days. |
-| Node war K/D | Kills and deaths against the counted opponents in the last 30 days. |
+| Node war K/D | The average K/D per war day against the counted opponents in the last 30 days. |
 | NW tierlist ranking (best, T1, T2, or T3) | Your alliance's place on the [NW Tierlist](/public-data/tierlists), with a marker when it moved. |
 | Best Arena of Solare rank | The best rank of a guild member on the current ladder. |
 
@@ -188,7 +188,7 @@ Use **Your own label** to rename an automatic stat, and **Highlight this stat** 
 This block shows your **alliance's** numbers for the **last 30 days**, counted like the NW Tierlist:
 
 - Nodes won and war days recorded per tier.
-- K/D against up to five opponents per tier. Only opponents with enough recorded fighting are counted.
+- K/D against up to five opponents per tier. Only opponents with enough recorded fighting are counted. Like the NW Tierlist, this is the average of each war day's K/D, not total kills divided by total deaths.
 - The latest nodes won.
 
 ::: info Only Recorded Wars Count
