@@ -108,16 +108,16 @@ The builder summarizes the current composition:
 
 ## Member Details
 
-Selecting a member opens a side panel with:
+Selecting a member opens a side panel built to answer one question: should I pick this person tonight?
 
-- **GS**, **AP**, **AAP**, and **DP** as four separate values.
-- A shortcut to the member's Garmoth link.
-- Platoon and priority.
-- Attendance percentage.
-- A score snapshot with its source identified.
-- Attendance bars by state.
-- Recent signups.
-- Buttons to move the member to each platoon.
+- **Tags** under the name, the same ones the [Roster](https://guildyapper.com/management/roster) shows (reliable, dropped off, no-shows, away, old gear and so on), so the panel and the roster never disagree. Hover a tag for the evidence.
+- **One line of gear**: GS, AP, AAP and DP, the Garmoth link, and below it the platoon and priority.
+- **Availability**: a sentence such as "Signed up for 7 of the last 8 wars", the last ten war nights as a strip (signed up, waited, can't, no answer, no-show, vacation), and when the last no-show was.
+- **Recent wars**: the last eight wars with the member's K/D, damage, CCs, the enemy guild they fought most (or the war's main opponent when their own log does not name one) and the result. Wars they waited out or missed show only their status.
+- **Against their class**: average damage, CCs and K/D over the last six wars played, as a percentage above or below the average of the same class on your server over the last 90 days.
+- Buttons to move the member to each platoon, and **Details** for the full profile.
+
+Availability measures what the member signed up for, not who showed up. Only no-shows an officer marked appear as no-shows. Damage and CCs come from uploaded score screenshots, and the enemy guild from the Ikusa log, so wars without those uploads show a dash.
 
 ## Sharing The Result
 
