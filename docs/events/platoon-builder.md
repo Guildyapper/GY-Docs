@@ -35,9 +35,32 @@ For platoons with `SPLIT` overflow you can adjust one event without touching the
 | Size | Sets how many members one sub-platoon takes in this event. |
 | Lock | Keeps exactly the members shown. Nobody is added or moved out automatically. |
 
-Dragging a member into a sub-platoon **pins** them there, marked with a pin. Select the member and use **Unpin for this war** to let GuildYapper place them again. A pin never creates a platoon.
+Moving a member into a sub-platoon **pins** them there, shown as a short note under their name. Select the member and use **Unpin for this war** to let GuildYapper place them again. A pin never creates a platoon.
 
 If every sub-platoon is locked, anyone who signs up afterwards is listed under **No platoon**, in the builder and in Discord.
+
+## Moving And Swapping People
+
+Drag a member (or a selection of several) to move them:
+
+| Drop on | Result |
+| --- | --- |
+| A platoon (its header or empty space) | Moves them into that platoon. From the pool this also marks them attending and pins them there. The label says what will happen, for example **Add to Main 2**, and notes when the platoon is already full. |
+| Another person | **Swaps** the two. See below. |
+| The pool | Moves them to the waitlist. |
+
+The place you drag from dims while you drag. A platoon that cannot take the drop, such as the one the member is already in, shows a "not allowed" cursor instead of looking open.
+
+**Swap.** Drop one member onto another and the row lights up solid with **Swap with** and the dragged name, and the bar on top of that list names both people and where they are, for example **Swap Niyah (Main 1) ⇄ Atteria (Main 2)**. Release to trade places:
+
+- Two people in different platoons trade platoons.
+- A person in a platoon and a person on the waitlist trade too: the waitlisted one is marked attending and lands in that platoon, the other goes to the waitlist.
+- Two people in the same platoon, or two on the waitlist, cannot be swapped.
+- Only one dragged person swaps. A dragged selection of several moves as above.
+
+With exactly two people selected, a **Swap the two** button does the same without dragging. If the two cannot be swapped, hover the button to see why.
+
+A swap never changes how many people a platoon holds. In Planner mode it is one pending change you can undo with `Ctrl+Z`, and it follows the **Applies To** choice like any other move.
 
 ## Shortly Before The War
 
