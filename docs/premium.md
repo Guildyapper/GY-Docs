@@ -39,7 +39,7 @@ Prices are set by Discord's store, billed in US dollars as a recurring subscript
 - **Voice check** — automatic pings for signed-up members who are not in voice shortly before Node War. See [Attendance](/features/attendance#voice-check).
 - **Smart signup flow** — auto-signup from weekly availability, and waitlist move DMs. See [Server Settings](/configuration/server-settings) and [Waitlist and Priority](/events/waitlist-and-priority).
 - **Custom signup profiles and unlimited function roles** — beyond the free plan's 5 and 5. See [Event Types and Signup Profiles](/features/signup-profiles) and [Platoons and Function Roles](/events/platoons).
-- **Guild page themes and look options** — extra themes and your own colours, fonts, and shapes for your public guild page. See [Guild Pages](/features/guild-pages#themes-and-premium).
+- **Guild page extras** — [Best in class](/features/guild-pages#best-in-class) cards for your top ranked members, 48 showcased members instead of 24, extra themes, and your own colours, fonts, and shapes for your public guild page. See [Guild Pages](/features/guild-pages#themes-and-premium).
 - **Member markers, a custom bot profile, and officer DMs** — covered below in [Included Features](#included-features).
 
 ## Who Can Use It

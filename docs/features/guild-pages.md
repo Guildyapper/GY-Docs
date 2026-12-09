@@ -140,6 +140,7 @@ On the **Layout** tab, drag blocks or use the arrows to change their order, and 
 | War schedule | A week calendar of your war days. | The NW tierlist or you. | Shown |
 | About | Your story. | You | Shown |
 | Members | The people you want to show. | You | Shown |
+| Best in class ([Premium](/premium)) | Cards for your members in the top 10 of their class. | GuildYapper | Hidden |
 | Recruitment | Open roles, requirements, and how to apply. | You | Shown |
 | Media | Montages & Highlights. | You | Hidden |
 | Arena of Solare | Your members on the current ladder. | GuildYapper | Hidden |
@@ -214,13 +215,23 @@ Up to ten current guild members from your region's latest overall [Arena of Sola
 
 ### Members
 
-Add up to 24 people on the **Members** tab. Each has a name, an optional role and short note, and an optional class.
+Add up to 24 people on the **Members** tab, or 48 on a [Premium](/premium) server. Each has a name, an optional role and short note, and an optional class.
 
 - **Link to a server member** fills in the name and class, and lets you use their Discord picture. The list holds the server members of that guild and of the other guilds in its in-game alliance: those on one of these rosters, and those with one of these guilds set on their profile. People from another alliance guild are tagged with its name in the editor; the public page shows no tag. You can search by family name, Discord name or that guild name. Someone missing needs their family name or guild set in GuildYapper.
 - **Picture** can be **Discord**, **Class** (the class portrait), **Custom** (your upload), or **Initials**.
 - **Show a small class icon on the picture** adds a class marker.
 
 Members who turned on **Hide my avatar on public pages** in their website profile show their class portrait or initials instead of their Discord picture. So do people who have left the server.
+
+If Premium ends, a list longer than 24 is kept, but visitors see only the first 24.
+
+### Best In Class
+
+A [Premium](/premium) block. It shows a card for each current guild member who is in the **top 10 of their class** on your region's [class leaderboard](https://guildyapper.com/class-leaderboards), counting node wars of the last 30 days, the same as the leaderboard page. Each card has the class art, the rank and how many players of that class are ranked, and the score, K/D and kills per hour. The first three ranks get gold, silver and bronze frames.
+
+A member who ranks on more than one class is shown once, with the best rank. Up to 12 cards are shown, best rank first. The block updates itself and is left out while nobody is in a top 10.
+
+Switch it on in the **Layout** tab. Without Premium you can preview it with your own members, but it is not saved and visitors do not see it.
 
 ### Media
 
