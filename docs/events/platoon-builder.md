@@ -45,16 +45,17 @@ Drag a member (or a selection of several) to move them:
 
 | Drop on | Result |
 | --- | --- |
-| A platoon (its header or empty space) | Moves them into that platoon. From the pool this also marks them attending and pins them there. The label says what will happen, for example **Add to Main 2**, and notes when the platoon is already full. |
+| The board, dragged in from the pool | Marks them **Can**. The platoon stays automatic: nobody is pinned to the platoon they happened to land on, so there is nothing to set back to auto. |
+| A platoon, dragged from another platoon | Moves them into that platoon, pinned for this war. The label says what will happen, for example **Move to Main 2**, and notes when the platoon is already full. |
 | Another person | **Swaps** the two. See below. |
 | The pool | Moves them to the waitlist. |
 
 The place you drag from dims while you drag. A platoon that cannot take the drop, such as the one the member is already in, shows a "not allowed" cursor instead of looking open.
 
-**Swap.** Drop one member onto another and the row lights up solid with **Swap with** and the dragged name, and the bar on top of that list names both people and where they are, for example **Swap Niyah (Main 1) ⇄ Atteria (Main 2)**. Release to trade places:
+**Swap.** Drop one platoon member onto another and the row lights up solid with **Swap with** and the dragged name, and the bar on top of that list names both people and where they are, for example **Swap Niyah (Main 1) ⇄ Atteria (Main 2)**. Release to trade places:
 
 - Two people in different platoons trade platoons.
-- A person in a platoon and a person on the waitlist trade too: the waitlisted one is marked attending and lands in that platoon, the other goes to the waitlist.
+- A person in a platoon and a person on the waitlist trade too: the waitlisted one is marked attending and lands in that platoon, the other goes to the waitlist. For this one hold **Shift** while you drop, so dragging people in or out never bumps somebody by accident. Without Shift the bar says **Move to Can · hold Shift to swap with Atteria**.
 - Two people in the same platoon, or two on the waitlist, cannot be swapped.
 - Only one dragged person swaps. A dragged selection of several moves as above.
 
