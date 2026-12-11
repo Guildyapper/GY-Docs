@@ -17,7 +17,7 @@ Scores let your guild collect war results from screenshot uploads or Ikusa logs,
 - Uploads BDO war scores — screenshots or a `.csv` export — through Discord or the website.
 - Supports multiple screenshot attachments in one Discord upload.
 - Supports Ikusa logger uploads on the website.
-- Links score sessions to signups where possible.
+- Links score sessions to signups where possible. A war without a signup can be uploaded too: see [Uploading Without A Signup](#uploading-without-a-signup).
 - Shares the war result with the linked signup. Pick a result during upload only to report one that differs from what is shown. See [War Results](/features/signups#war-results).
 - Shows alliance, guild, player, class, and session-level breakdowns.
 - Gives members personal score history and analytics.
@@ -31,7 +31,7 @@ Members can upload and view personal scores where allowed. Officers manage serve
 - Guild / Alliance server type.
 - Member role for normal access.
 - Officer/admin role for management pages and corrections.
-- A signup is useful when you want scores tied to an event.
+- A signup is optional. It ties the scores to an event, adds the signup history and the VOD link, and lets GuildYapper check who was signed up but did not show.
 
 ## Discord Commands
 
@@ -75,6 +75,17 @@ Recommend Ikusa as your server's default score source, and keep BDO OCR availabl
 Each war gets one summary message in your scores channel, no matter how many files were uploaded for it. It shows the war result and time, the alliance and guild kills and deaths, the enemy alliances and a table of every player with the Ikusa log and scoreboard numbers side by side.
 
 Upload the Ikusa log first or the scoreboard first, or both together from the logger — the summary is built once and **edited** when more data arrives, not posted again. The footer shows which sources it uses and when it was last updated. Players the scoreboard does not list show a dash in the scoreboard columns.
+
+## Uploading Without A Signup
+
+You do not need a signup to upload a war on the website or from the Ikusa logger.
+
+- **Signup chosen:** the scores go to that signup, as always.
+- **No signup chosen, one signup on the war day:** that signup is used.
+- **No signup chosen, several on the war day:** pick the one the war belongs to.
+- **No signup on the war day:** choose **No signup**, then the war day and the event type. The recent days without a signup are listed, up to 30 days back.
+
+A war without a signup counts in server stats, on the war page and in the Discord summary like any other. It has no signup history, no VOD link and no no-show check. Two wars of the same type on one day without a signup count as one war, so give them different event types or keep a signup for each. The logger can also pick the Discord channel for the summary of each server you upload to.
 
 ## Connecting The Ikusa App
 
@@ -140,7 +151,7 @@ Use the website management page to review and correct the session if you have of
 
 ### The score is not linked to a signup
 
-Choose the related signup during upload or manage the session afterwards if the page offers the association.
+Choose the related signup during upload or manage the session afterwards if the page offers the association. If the war had no signup, upload it with **No signup** instead: see [Uploading Without A Signup](#uploading-without-a-signup).
 
 ### A member cannot see personal stats
 
