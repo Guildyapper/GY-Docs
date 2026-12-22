@@ -38,7 +38,7 @@ Ping undecided members and ping missing registrations are available without Prem
 | Ping missing Bot registrations | Free | Runs `/member missing` in a selected channel on Sundays before Node War time. |
 | Automatically post Node War signups | Premium | Posts signups on selected days and channels with default caps and lead time. |
 | Close Node War signups | Premium | Closes signups a set time after Node War time (for example 2h or 45m), with options for channel cleanup and default result. |
-| Nodewar announcement | Premium | Sends a pre-war reminder in signup channels, can mention members marked as Can, and can include attendance/class context. |
+| Nodewar announcement | Premium | Sends a pre-war reminder in signup channels, mentions members marked as Can, has a button for the class composition, and shows the roster picture (can be turned off). |
 | Check up on inactive members | Premium | Checks members who have not attended for a configured number of days, can DM members, and can ping officers in the log channel. |
 
 <ScreenshotFigure
