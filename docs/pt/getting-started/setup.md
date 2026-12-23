@@ -40,18 +40,24 @@ Leia a explicação do Discord aqui: [What are Privileged Intents?](https://supp
 
 ## O que a Configuração Faz
 
-A configuração armazena a configuração básica do servidor e ativa o conjunto de comandos para o tipo de servidor selecionado.
+A configuração tem alguns passos curtos. Quais aparecem depende do tipo de servidor e da região.
 
-1. Você seleciona a região.
-2. Você seleciona o tipo de servidor.
-3. Você seleciona o cargo de membro e o cargo de oficial/admin.
-4. Você seleciona ou cria um canal de log do bot.
-5. Para servidores Guild / Aliança e Comunidade, você configura a postagem do Guild Tracker.
-6. Para servidores Guild / Aliança, você configura os nomes das guildas e canais de evento.
-7. Para Trial Servers, o GuildYapper cria a estrutura de trial automaticamente.
+| Passo | O que você escolhe | Tipos de servidor |
+| --- | --- | --- |
+| Região e tipo de servidor | A região define o fuso horário e os horários de Node War. | Todos |
+| Cargos e canal de log | Cargo de membro, cargo de oficial e o canal onde o GuildYapper registra o que os oficiais e o bot fazem. | Guild / Aliança, Comunidade |
+| Sua guilda | Nomes das guildas que os membros podem escolher e se o GuildYapper define os apelidos. | Guild / Aliança |
+| Nodewar | Modo da lista de espera, canal de férias, canal de atualizações de perfil. | Guild / Aliança |
+| Guild Tracker | Desligado, todas as guildas ou apenas guildas PvP, e o canal. | Guild / Aliança e Comunidade em EU, NA e SA |
+
+Em um Trial Server existe apenas o primeiro passo. Depois disso, o GuildYapper cria os canais e cargos sozinho, então use um servidor novo e dedicado.
+
+**Save and continue**, depois dos cargos, salva o servidor. A partir daí cada escolha é salva na hora, e você pode parar e continuar depois.
+
+A configuração termina com uma lista de verificação. ⚠️ marca o que ainda precisa de você, ▫️ é opcional. Cada item tem um botão que abre o passo. Para ver a lista de novo, execute `/setup` ou pressione **Open the setup checklist** no canal de log.
 
 ::: info A Configuração Pode Ser Alterada Depois
-A maioria das escolhas de configuração pode ser alterada com `/configure server`. Se o bot foi configurado para o tipo errado de servidor e você deseja uma reinicialização completa, remova o bot e convide-o novamente.
+Oficiais podem alterar as escolhas pela lista, e a região e o tipo de servidor com `/configure server`. Apenas um Trial Server precisa de uma configuração nova: para mudar de ou para esse tipo, remova o bot e convide-o novamente.
 :::
 
 ## Regiões
@@ -89,18 +95,17 @@ Leia mais em [Tipos de Servidor](/pt/getting-started/server-types).
 2. Execute `/setup`.
 3. Escolha sua região.
 4. Escolha `Guild / Aliança`.
-5. Selecione o cargo de membro que os membros regulares da guilda têm.
-6. Selecione o cargo de oficial/admin que pode gerenciar o GuildYapper.
-7. Selecione um canal de log para mudanças de membros, presença, inscrições e configuração.
-8. Escolha um tipo de atualização do Guild Tracker.
-9. Selecione um canal para as atualizações do Guild Tracker.
-10. Adicione os nomes das guildas que pertencem à sua guilda ou aliança.
-11. Revise `/help` e abra `/configure server`.
+5. Selecione o cargo de membro, o cargo de oficial e o canal de log, ou pressione **Create all for me** para criar os que faltam. Depois pressione **Save and continue**.
+6. Pressione **Set guild names** e adicione as guildas da sua guilda ou aliança. Escolha um formato de apelido se quiser.
+7. Escolha o modo da lista de espera. Adicione um canal de férias se os membros puderem registrar férias.
+8. Escolha o que o Guild Tracker posta e o canal.
+9. Percorra a lista de verificação e configure tudo que estiver marcado com ⚠️.
+10. Peça aos membros que executem `/member update` uma vez e poste a primeira inscrição com `/signup nodewar`.
 
 ```text
 /setup
-/help
-/configure server
+/member update
+/signup nodewar
 ```
 
 ::: tip Grupos Padrão
@@ -137,13 +142,9 @@ As próximas ações úteis são:
 
 ## Problemas Comuns
 
-### "Servidor já configurado"
+### A configuração abre uma lista em vez do primeiro passo
 
-O servidor já possui configuração do GuildYapper. Use:
-
-```text
-/configure server
-```
+O servidor já está configurado. Use os botões da lista ou `/configure server` para as outras configurações. Apenas oficiais podem abri-la.
 
 ### O Guild Tracker está ausente
 
@@ -159,4 +160,4 @@ Verifique os cargos de membro e oficial/admin configurados em:
 
 ### Uma sessão de configuração expirou
 
-Execute `/setup` novamente. As telas de configuração interativas podem expirar se ficarem sem uso por muito tempo.
+Execute `/setup` novamente. Antes de **Save and continue**, uma configuração incompleta fica guardada por no máximo 12 horas e recomeça ao executar o comando de novo. Depois disso, tudo o que você escolheu está salvo e `/setup` abre a lista.

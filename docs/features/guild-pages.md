@@ -104,6 +104,17 @@ The preview next to the tabs follows your edits before you save. Switch it betwe
 
 **See other pages** at the top of the editor lists the pages other guilds have published as **Public**, your region first. Pick one to look at it the way a visitor does, then choose **Back to examples** or **Open live page**. Your unsaved edits stay as they are.
 
+### Find guilds in the directory
+
+[Guild pages](https://guildyapper.com/guild-pages) in the **Wars** menu lists every guild page that is published as **Public**, for the region selected at the top of the website. No login is needed.
+
+- Search by guild name or tagline.
+- Filter by a class they recruit, their NW tier, and whether they fight siege.
+- Tick **Recruiting only** to hide guilds that are closed.
+- Sort by recruiting first, most members, or name.
+
+The class and siege filters use the **Recruitment** and **War schedule** blocks. Fill them in so the right players find you.
+
 ## Publish
 
 On the **Publish** tab you can copy or open the page address, choose who can find the page, publish, unpublish, and delete.
@@ -112,8 +123,8 @@ The address comes from your guild name and region. You cannot pick it yourself.
 
 | Who can find it | Meaning |
 | --- | --- |
-| **Public** | Anyone with the link can open it. Search engines may list it, the Guild Tracker and the [NW Tierlist](/public-data/tierlists) link to it, and other officers see it as an example in the editor. |
-| **Unlisted** | Anyone with the link can open it, but it asks search engines to stay away, the Guild Tracker and NW Tierlist do not link to it, and it is not shown as an example. |
+| **Public** | Anyone with the link can open it. Search engines may list it, the guild directory, the Guild Tracker and the [NW Tierlist](/public-data/tierlists) link to it, and other officers see it as an example in the editor. |
+| **Unlisted** | Anyone with the link can open it, but it asks search engines to stay away, the guild directory, Guild Tracker and NW Tierlist do not link to it, and it is not shown as an example. |
 
 Clicking a guild with a public page in the Guild Tracker or on the NW Tierlist asks where to go: **Visit guild page** or **Guild Tracker**.
 

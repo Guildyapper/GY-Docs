@@ -33,5 +33,6 @@ Definitions for terms as they're used inside GuildYapper. Each entry links to th
 - **Signup profile** — A layout that decides which platoons and function roles are available on an event; each signup uses one. See [Event Types and Signup Profiles](/features/signup-profiles).
 - **Specialist** — In the Platoon Builder's composition summary, a member with a BSR, PA, or Shai dynamic class type. See [Reading The Composition](/events/platoon-builder#reading-the-composition).
 - **Succession** — One of the three specs (with Awakening and Ascension) a class entry is placed under on the [Class Tierlist](/public-data/tierlists), and one of the two specs the [Class Popularity](/public-data/class-statistics) ranking splits classes into.
+- **Threat** — How dangerous the players someone killed were, as a percentage against an average kill. Needs an Ikusa kill log. See [Threat](/features/scores#threat).
 - **Visible attendance** — A signup's publicly shown attendance cap, used when it should differ from the internal maximum. See [Create A Node War Signup](/features/signups#create-a-node-war-signup).
 - **War of the Roses** — One of GuildYapper's five system [signup profiles](/features/signup-profiles), used for War of the Roses events.

@@ -105,6 +105,38 @@ Ikusa uploads use log data from the Ikusa logger. They can provide alliance-wide
 GuildYapper keeps BDO OCR and Ikusa as separate score sources. The website lets you switch between them where both are available.
 :::
 
+## Threat
+
+**Threat** tells you how dangerous the players you killed were. A kill on a Ranger who usually takes many kills counts for more than a kill on someone who barely scores.
+
+It is shown as a percentage next to K/D. **+6%** means your kills were worth 6% more than an average kill, **−10%** means they were worth 10% less. Hover over it to see your **Threat K/D**, which is your K/D with those weights.
+
+### How a kill is weighted
+
+| Part | What it is |
+| --- | --- |
+| Class and spec | A fixed weight for each class, Succession and Awakening separately. It comes from the class's damage per hour on scoreboards. Hover over the word **Threat** to see the full list. |
+| The killed player's record | How many kills that player usually takes on your alliance's side per war, compared with the average enemy, over the 90 days before the war. One good or bad war does not move it much. |
+
+A player without an earlier war is judged by the current war alone, with less effect.
+
+### Boss Hunter And Crop Farmer
+
+With at least 5 kills, a player can get a label:
+
+- **Boss hunter**: Threat of +15% or more. Mostly dangerous players.
+- **Crop farmer**: Threat of −15% or less. Mostly easy ones.
+
+### Where you see it
+
+- The **Threat** column in the player tables of a war and in your server's Stats tab.
+- A player's popup in a war, with their **Biggest kills** and what each kill counted.
+- A player's career popup and the member details in the roster.
+
+::: info Ikusa Kill Logs Only
+Only a kill log says who killed whom. Wars with just a BDO OCR scoreboard have no Threat and are left out of the career numbers.
+:::
+
 ## Personal Stats
 
 Personal stats surface through `/member view` ("View user's gear") and the personal pages on the website.

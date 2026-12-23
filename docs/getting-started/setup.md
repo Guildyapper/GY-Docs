@@ -44,18 +44,24 @@ Read Discord's explanation here: [What are Privileged Intents?](https://support-
 
 ## What Setup Does
 
-Setup stores the basic server configuration and enables the command set for the selected server type.
+Setup is a few short steps. Which ones you get depends on the server type and region.
 
-1. You select the region.
-2. You select the server type.
-3. You select the member role and officer/admin role.
-4. You select or create a bot log channel.
-5. For Guild / Alliance and Community servers, you configure Guild Tracker posting.
-6. For Guild / Alliance servers, you configure guild names and event channels.
-7. For Trial Servers, GuildYapper creates the trial structure automatically.
+| Step | What you choose | Server types |
+| --- | --- | --- |
+| Region and server type | The region sets the time zone and the Node War times. | All |
+| Roles and log channel | Member role, officer role, and the channel where GuildYapper writes what officers and the bot do. | Guild / Alliance, Community |
+| Your guild | Guild names your members choose from, and whether GuildYapper sets nicknames. | Guild / Alliance |
+| Nodewar | Waitlist mode, vacation channel, profile update channel. | Guild / Alliance |
+| Guild tracker | Off, all guilds, or PvP guilds only, and the channel. | Guild / Alliance and Community in EU, NA and SA |
+
+On a Trial Server, only the first step exists. GuildYapper then creates the channels and roles by itself, so use a new, dedicated server.
+
+**Save and continue** after the roles saves your server. From then on each choice is saved right away, and you can stop and continue later.
+
+Setup ends with a checklist. ⚠️ marks what still needs you, ▫️ is optional. Every entry has a button that opens its step. To see the checklist again, run `/setup` or press **Open the setup checklist** in the log channel.
 
 ::: info Setup Can Be Changed Later
-Most setup choices can be changed with `/configure server`. If the bot was set up for the wrong kind of server and you want a full reset, remove the bot and invite it again.
+Officers can change the choices from the checklist, and region and server type with `/configure server`. Only a Trial Server has to come from a fresh setup: to switch to or from one, remove the bot and invite it again.
 :::
 
 ## Regions
@@ -93,18 +99,17 @@ Read more in [Server Types](/getting-started/server-types).
 2. Run `/setup`.
 3. Choose your region.
 4. Choose `Guild / Alliance`.
-5. Select the member role that regular guild members have.
-6. Select the officer/admin role that can manage GuildYapper.
-7. Select a log channel for member, attendance, signup, and config changes.
-8. Choose a Guild Tracker update type.
-9. Select a channel for Guild Tracker updates.
-10. Add the guild names that belong to your guild or alliance.
-11. Review `/help` and open `/configure server`.
+5. Select your member role, officer role and log channel, or press **Create all for me** to have the missing ones created. Then press **Save and continue**.
+6. Press **Set guild names** and add the guilds of your guild or alliance. Choose a nickname format if you want one.
+7. Choose the waitlist mode. Add a vacation channel if members should be able to register vacations.
+8. Choose what the Guild Tracker posts, and its channel.
+9. Go through the checklist and set up everything marked ⚠️.
+10. Ask your members to run `/member update` once, then post your first signup with `/signup nodewar`.
 
 ```text
 /setup
-/help
-/configure server
+/member update
+/signup nodewar
 ```
 
 ::: tip Default Platoons
@@ -143,13 +148,9 @@ The next useful actions are:
 
 ## Common Issues
 
-### "Server is already setup"
+### Setup opens a checklist instead of the first step
 
-The server already has GuildYapper configuration. Use:
-
-```text
-/configure server
-```
+The server is already set up. Use the buttons in the checklist, or `/configure server` for every other setting. Only officers can open it.
 
 ### Guild Tracker is missing
 
@@ -165,4 +166,4 @@ Check the configured member and officer/admin roles in:
 
 ### A setup session expired
 
-Run `/setup` again. Interactive setup screens can expire if they sit unused for too long.
+Run `/setup` again. Before you press **Save and continue**, an unfinished setup is kept for 12 hours at most and starts over when you run the command again. After that, everything you chose is saved and `/setup` opens the checklist.

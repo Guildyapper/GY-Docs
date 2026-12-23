@@ -24,7 +24,7 @@ Guild / Alliance, Community, and Trial Server are different Discord server types
 
 | Command | Who | Use |
 | --- | --- | --- |
-| `/setup` | Officer | First-time server setup. Administrator permission required. |
+| `/setup` | Officer | First-time server setup, which needs the Administrator permission. Afterwards it opens the setup checklist for officers. |
 | `/help` | Member | Opens the command help menu. |
 | `/premium` | Member | Shows Premium status, trial, store, subscription, and donation buttons. |
 

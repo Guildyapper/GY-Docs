@@ -10,8 +10,8 @@ This tutorial is aimed at the officer/admin setting up GuildYapper for a Guild /
 
 This is a map of the full flow, in order. Each step links to the page that covers it in depth — go there for options, edge cases, and screenshots.
 
-1. Invite the bot and run `/setup`, choosing your server type and region. See [Setup](/getting-started/setup).
-2. Set the member and officer roles and the log channel, in `/configure server` or the website's Settings page. See [Server Settings](/configuration/server-settings).
+1. Invite the bot and run `/setup`. It asks for your region, server type, roles, log channel, guild names and waitlist mode. See [Setup](/getting-started/setup).
+2. Work through the checklist at the end of `/setup` until nothing is marked ⚠️. You can change everything else later in `/configure server` or on the website's Settings page. See [Server Settings](/configuration/server-settings).
 3. Register members: they run `/member update`; `/member missing` shows who hasn't yet. See [Members and Roster](/bot/members-and-roster).
 4. Set up platoons (in-game parties) with `/configure parties`, and optionally event profiles with `/configure profiles`. See [Platoons and Function Roles](/events/platoons).
 5. Adjust priority and waitlist behavior, and check it with `/priority view`. See [Waitlist and Priority](/events/waitlist-and-priority#checking-priority).
