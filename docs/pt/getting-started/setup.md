@@ -1,3 +1,7 @@
+---
+description: "Como executar o /setup e configurar o GuildYapper no seu servidor."
+---
+
 # Configuração
 
 Use `/setup` uma vez após convidar o GuildYapper. A configuração define o tipo de servidor, região, cargos e canais que o GuildYapper usará posteriormente.
@@ -32,11 +36,7 @@ O GuildYapper armazena as informações que usuários e oficiais fornecem direta
 
 Leia a explicação do Discord aqui: [What are Privileged Intents?](https://support-dev.discord.com/hc/en-us/articles/4404772028055-Message-Content-Privileged-Intent-FAQ)
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da primeira tela do `/setup` aqui.
-  Caminho sugerido: `/screenshots/setup/setup-start.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela da primeira tela do /setup aqui. Caminho sugerido: /screenshots/setup/setup-start.webp -->
 
 ## O que a Configuração Faz
 
@@ -47,7 +47,7 @@ A configuração tem alguns passos curtos. Quais aparecem depende do tipo de ser
 | Região e tipo de servidor | A região define o fuso horário e os horários de Node War. | Todos |
 | Cargos e canal de log | Cargo de membro, cargo de oficial e o canal onde o GuildYapper registra o que os oficiais e o bot fazem. | Guild / Aliança, Comunidade |
 | Sua guilda | Nomes das guildas que os membros podem escolher e se o GuildYapper define os apelidos. | Guild / Aliança |
-| Nodewar | Modo da lista de espera, canal de férias, canal de atualizações de perfil. | Guild / Aliança |
+| Node War | Modo da lista de espera, canal de férias, canal de atualizações de perfil. | Guild / Aliança |
 | Guild Tracker | Desligado, todas as guildas ou apenas guildas PvP, e o canal. | Guild / Aliança e Comunidade em EU, NA e SA |
 
 Em um Trial Server existe apenas o primeiro passo. Depois disso, o GuildYapper cria os canais e cargos sozinho, então use um servidor novo e dedicado.
@@ -83,8 +83,8 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA. RU, MENA, SEA
 
 | Tipo de servidor | Escolha quando | Ferramentas principais |
 | --- | --- | --- |
-| Guild / Aliança | Seu Discord realiza Node War, GvG, Guild League ou outros eventos de guilda. | Inscrições, presença, roster, grupos, Guild Tracker, Yap, pontuações. |
-| Comunidade | Seu Discord é um hub público ou comunitário em vez de um roster de uma guilda. | Guild Tracker, recrutamento, posts de merc, verificação, atualizações de tierlist, Yap. |
+| Guild / Aliança | Seu Discord realiza Node War, GvG, Guild League ou outros eventos de guilda. | Inscrições, presença, roster, grupos (platoons), Guild Tracker, Yap, pontuações. |
+| Comunidade | Seu Discord é um hub público ou comunitário em vez de um roster de uma guilda. | Guild Tracker, posts de merc, verificação, atualizações de tierlist, Yap. |
 | Trial Server | Você quer um Discord dedicado para candidatos a trial. | Inscrição de trial, canais automáticos, histórico de trial, fluxo de encerramento de trial. |
 
 Leia mais em [Tipos de Servidor](/pt/getting-started/server-types).
@@ -94,29 +94,28 @@ Leia mais em [Tipos de Servidor](/pt/getting-started/server-types).
 1. [Convide o GuildYapper](https://discord.com/oauth2/authorize?client_id=1238194592982110248).
 2. Execute `/setup`.
 3. Escolha sua região.
-4. Escolha `Guild / Aliança`.
+4. Escolha `Guild / Alliance` (guilda / aliança).
 5. Selecione o cargo de membro, o cargo de oficial e o canal de log, ou pressione **Create all for me** para criar os que faltam. Depois pressione **Save and continue**.
 6. Pressione **Set guild names** e adicione as guildas da sua guilda ou aliança. Escolha um formato de apelido se quiser.
 7. Escolha o modo da lista de espera. Adicione um canal de férias se os membros puderem registrar férias.
 8. Escolha o que o Guild Tracker posta e o canal.
 9. Percorra a lista de verificação e configure tudo que estiver marcado com ⚠️.
-10. Peça aos membros que executem `/member update` uma vez e poste a primeira inscrição com `/signup nodewar`.
+10. Registre-se com `/member update`. Uma inscrição precisa de pelo menos um membro registrado.
+11. Execute `/signup nodewar` no canal em que os membros devem se inscrever. A inscrição é postada ali.
+12. Dê aos membros o cargo de membro e peça que executem `/member update` uma vez. `/member missing` pinga quem ainda não fez isso.
 
 ```text
 /setup
 /member update
 /signup nodewar
+/member missing
 ```
 
 ::: tip Grupos Padrão
 A configuração de Guild / Aliança cria grupos iniciais de Node War como Main, Defense e Flex. Você pode ajustá-los depois com `/configure parties`.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do resumo de configuração concluído ou da visão geral do `/configure server`.
-  Caminho sugerido: `/screenshots/setup/setup-complete.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do resumo de configuração concluído ou da visão geral do /configure server. Caminho sugerido: /screenshots/setup/setup-complete.webp -->
 
 ## Após a Configuração
 
@@ -135,7 +134,10 @@ As próximas ações úteis são:
 | Objetivo | Onde ir a seguir |
 | --- | --- |
 | Criar eventos | [Inscrições](/pt/features/signups) |
-| Configurar comportamento de grupos e lista de espera | [Grupos e Lista de Espera](/pt/features/parties-and-waitlist) |
+| Configurar grupos e cargos de função | [Grupos e Cargos de Função](/pt/events/platoons) |
+| Configurar lista de espera e prioridade | [Lista de Espera e Prioridade](/pt/events/waitlist-and-priority) |
+| Alterar configurações do servidor | [Configurações do Servidor](/pt/configuration/server-settings) |
+| Fazer a primeira Node War, passo a passo | [Sua Primeira Node War](/pt/getting-started/first-node-war) |
 | Permitir que membros atualizem seu perfil | [Membros e Roster](/pt/bot/members-and-roster) |
 | Ativar lembretes e automação | [Agendadores](/pt/bot/schedulers) |
 | Verificar status de pagamento e trial | [Premium](/pt/premium) |

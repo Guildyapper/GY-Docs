@@ -10,7 +10,7 @@ A draft lets everyone sign up and fills the roster **by priority at a set time**
   <a href="https://guildyapper.com/management/settings?tab=waitlist#signup-fill">Set up a draft</a>
   <a href="/features/presets/">Signup presets</a>
   <a href="/features/signup-profiles">Signup Profiles</a>
-  <a href="/events/platoons">Parties and Waitlist</a>
+  <a href="/events/waitlist-and-priority">Waitlist and Priority</a>
 </div>
 
 ## How It Works
@@ -20,7 +20,7 @@ A draft lets everyone sign up and fills the roster **by priority at a set time**
 3. At the **draft time** (by default 3 hours before node war) the roster is filled in one go. Members are **Confirmed** or on the **waitlist**, and the bot posts the result in the signup channel.
 4. After the draft it works like any signup: when someone drops out, the best member on the waitlist moves up.
 
-The draft uses your waitlist order (priority, gear score, signup time or random) and all your [limits](/events/platoons): "at most", "prefer at most", "at least" and platoons with **Fill first**.
+The draft uses your waitlist order (priority, gear score, signup time or random) and all your [limits](/events/waitlist-and-priority#limits): "at most", "prefer at most", "at least" and platoons with **Fill first**.
 
 ## Setting It Up
 
@@ -28,8 +28,8 @@ The quickest way is **Set up signups**: three questions suggest a [signup preset
 
 Set it once as the **server default** and every signup profile follows it. A profile can have **its own settings** instead, so Siege can draft while Node War stays first come, first served. Turning a draft on applies to signups posted from then on; signups that are already open keep filling first come.
 
-- **Server default:** **Management → Server settings**, next to the waitlist settings, **How signups fill (default)**.
-- **One profile:** **Management → Signup Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
+- **Server default:** **Management → Settings → Waitlist & Automation**, **How signups fill (default)**.
+- **One profile:** **Management → Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
 
 | Setting | What it does |
 |---|---|
@@ -55,4 +55,4 @@ With **Either one**, a core member with high personal priority still gets in ins
 
 | Free | Premium |
 |---|---|
-| Automatic and manual draft, "Run draft now" at any time, instant confirm, pins, rank before the draft | Preview before the draft, DMs to members with the draft result (turned on with **Waitlist move DMs** in Server settings) |
+| Automatic and manual draft, "Run draft now" at any time, instant confirm, pins, rank before the draft | Preview before the draft, DMs to members with the draft result (turned on with **Waitlist move DMs** in Settings) |

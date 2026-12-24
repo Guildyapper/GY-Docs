@@ -1,6 +1,10 @@
+---
+description: "Como o GuildYapper acompanha perfis de membros, equipamento, classe/especialização e dados do roster no Discord e no site."
+---
+
 # Membros e Roster
 
-As ferramentas de membros mantêm seu roster do GuildYapper utilizável: quem está registrado, qual classe/especialização eles jogam, sua guilda, equipamento, atribuição de grupo, histórico de presença, prioridade e snapshots de pontuação.
+As ferramentas de membros mantêm seu roster do GuildYapper utilizável: quem está registrado, qual classe/especialização eles jogam, sua guilda, equipamento, atribuição de grupo (platoon), histórico de presença, prioridade e snapshots de pontuação.
 
 <div class="quick-links">
   <a href="https://guildyapper.com/profile">Perfil</a>
@@ -11,9 +15,9 @@ As ferramentas de membros mantêm seu roster do GuildYapper utilizável: quem es
 
 - Permite que membros atualizem seu próprio perfil.
 - Permite que oficiais visualizem, classifiquem e filtrem o roster.
-- Mostra detalhes do membro como gearscore, classe/especialização, guilda, grupo, presença e pontuações.
+- Mostra detalhes do membro como GS, AP, AAP e DP, classe/especialização, guilda, grupo, presença e pontuações.
 - Ajuda os oficiais a encontrar membros que ainda não se registraram.
-- Suporta configuração de oficial para configurações individuais de membros, como prioridade, grupo e etiquetas de exibição de inscrições.
+- Suporta configuração de oficial para configurações individuais de membros, como prioridade, grupo e etiquetas de exibição nas inscrições.
 
 ## Quem Pode Usar
 
@@ -31,9 +35,11 @@ Os membros podem atualizar e visualizar suas próprias informações. Os oficiai
 /configure member member:@Membro
 ```
 
+`/configure member` abre um painel em que você define o grupo do membro, força um subgrupo, marca o membro como líder de grupo e define a prioridade individual. Veja todos os campos em [Atribuindo Membros](/pt/events/platoons#atribuindo-membros).
+
 ## Atualizações de Perfil de Membros
 
-Os membros devem manter seu perfil atualizado através do Discord ou do site.
+Um perfil começa com `/member update` no Discord. O site não cria um perfil do zero, só edita um que já existe. Depois disso, os membros devem mantê-lo atualizado pelo Discord ou pelo site.
 
 ```text
 /member update
@@ -45,19 +51,23 @@ Os dados típicos de perfil incluem:
 | --- | --- |
 | Nome de família | Usado em inscrições, roster, presença, pontuações e pesquisa. |
 | Classe/especialização | Usado para exibição de inscrição, distribuição de classe, prioridade de classe e estatísticas. |
-| Gearscore | Usado para ordenação e contexto do roster. |
+| Equipamento (GS, AP, AAP, DP) | Mostrado no roster como quatro valores separados, usado para ordenação e contexto do roster. |
 | Guilda | Usado em filtros de roster, inscrições e visualizações de aliança. |
 | Link do Garmoth | Dá aos oficiais e ao membro uma rota rápida para equipamentos detalhados. |
+| Disponibilidade semanal | Registrada por membro; veja em [Disponibilidade](/pt/features/attendance#disponibilidade) como ela é usada. |
+
+Um perfil é guardado por região: nome de família, equipamento e classe valem para a região selecionada no momento. Veja em [Regiões](/pt/getting-started/how-it-works#regioes) como as regiões do bot, do site e do perfil se relacionam.
 
 ::: tip Perfil no Site
 A [página de Perfil](https://guildyapper.com/profile) geralmente é mais fácil para uma limpeza completa do perfil porque tem mais espaço do que um modal do Discord.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da página de perfil.
-  Caminho sugerido: `/screenshots/members/profile-page.webp`
-</div>
+<ScreenshotFigure
+  src="/screenshots/members/profile-page.webp"
+  alt="Página de perfil do membro"
+  caption="A página de perfil no site."
+  maxWidth="900px"
+/>
 
 ## Listando Membros
 
@@ -74,6 +84,18 @@ Você pode filtrar por guilda se o seu servidor tiver vários nomes de guildas c
 ```text
 /member list sorting:gearscore guild-filter:ExemploGuilda
 ```
+
+Use `/member view member:@Membro` para ver o equipamento e o perfil de um membro. Membros só podem ver a si mesmos; oficiais podem ver qualquer um.
+
+## Distribuição de Classes
+
+```text
+/stats classes
+```
+
+`/stats classes` mostra a distribuição de classes do seu próprio servidor, ou seja, como os membros registrados se dividem por classe. É diferente da página pública [Class Statistics](/public-data/class-statistics) (em inglês), que reúne popularidade e desempenho de todo o GuildYapper, não do roster de um servidor.
+
+É útil para os oficiais verificarem lacunas na composição ou excesso de uma classe antes de ajustar a prioridade em `/configure class`.
 
 ## Encontrando Registros Ausentes
 
@@ -92,21 +114,27 @@ Muitos comandos de lista e visão geral incluem uma opção `private`. Use quand
 
 A [página de Roster](https://guildyapper.com/management/roster) é o principal lugar para o trabalho de roster dos oficiais.
 
-Os oficiais podem revisar:
+Os oficiais podem revisar, para cada membro:
 
-- Detalhes do membro.
-- Resumos de presença.
-- Atribuição de grupo.
-- Classe/especialização.
+- **GS, AP, AAP e DP** como quatro valores separados de equipamento, não um só número de gearscore.
+- Um atalho para o link do Garmoth do membro.
+- Atribuição de grupo e classe/especialização.
 - Prioridade pessoal e fontes de prioridade.
-- Snapshots de pontuação.
-- Histórico de presença recente.
+- Porcentagem de presença e histórico de presença recente.
+- Barras de presença por estado.
+- Um snapshot de pontuação que identifica a fonte (Ikusa ou OCR do BDO).
+- Inscrições recentes.
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da lista de roster e do modal de detalhes do membro.
-  Caminho sugerido: `/screenshots/members/roster-detail.webp`
-</div>
+As abas **Weekdays** e **Date log** mostram quem se inscreve em quais noites de guerra. Veja [Presença](/pt/features/attendance#quem-falta-em-quais-dias).
+
+É o mesmo painel de detalhes do membro usado pelo [Platoon Builder](/pt/events/platoon-builder#detalhes-do-membro).
+
+<ScreenshotFigure
+  src="/screenshots/members/roster-detail.webp"
+  alt="Roster com os detalhes de um membro"
+  caption="O roster e os detalhes de um membro."
+  maxWidth="900px"
+/>
 
 ## Problemas Comuns
 

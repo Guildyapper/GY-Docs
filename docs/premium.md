@@ -14,7 +14,7 @@ Premium unlocks advanced automation and customization for a GuildYapper server w
 
 | Plan | Price | Includes |
 | --- | --- | --- |
-| Free | — | Signups, attendance, roster, scores, and every public tracker, plus 5 signup profiles and 5 function roles. |
+| Free | — | Signups, attendance, roster, scores, and every public tracker, plus the 5 default signup profiles, 5 function roles, 10 [limits](/events/waitlist-and-priority#limits), and 1 personal War Map plan. |
 | Premium | US$11.99/month | Everything listed in [What Premium Unlocks](#what-premium-unlocks) below. |
 | VIP | US$24.99/month | The same feature set as Premium, plus priority support and priority for feature requests. |
 
@@ -34,11 +34,13 @@ Prices are set by Discord's store, billed in US dollars as a recurring subscript
 ## What Premium Unlocks
 
 - **VOD Reviews** — timestamped notes and Ikusa context on top of any uploaded recording. See [VOD Reviews](/features/vod-reviews).
-- **Scheduler automation** — automatic signup posting and closing, pre-war announcements, and inactive-member checks. See [Schedulers](/bot/schedulers).
+- **Scheduler automation** — automatic signup posting and closing, pre-war announcements, inactive-member checks, up to 8 undecided reminders, and delayed undecided DMs. See [Schedulers](/bot/schedulers).
 - **Attendance safeguards** — no-show penalties and an attendance watch channel for stale responses. See [Server Settings](/configuration/server-settings).
 - **Voice check** — automatic pings for signed-up members who are not in voice shortly before Node War. See [Attendance](/features/attendance#voice-check).
-- **Smart signup flow** — auto-signup from weekly availability, and waitlist move DMs. See [Server Settings](/configuration/server-settings) and [Waitlist and Priority](/events/waitlist-and-priority).
-- **Custom signup profiles and unlimited function roles** — beyond the free plan's 5 and 5. See [Event Types and Signup Profiles](/features/signup-profiles) and [Platoons and Function Roles](/events/platoons).
+- **Smart signup flow** — auto-signup from weekly availability, waitlist move DMs, and a preview of the [draft](/features/draft) before it applies. See [Server Settings](/configuration/server-settings) and [Waitlist and Priority](/events/waitlist-and-priority).
+- **Flexible signup layouts** — custom signup profiles, unlimited function roles and [limits](/events/waitlist-and-priority#limits), custom class groups, and per-profile limits and platoon settings. See [Event Types and Signup Profiles](/features/signup-profiles).
+- **War Map planning** — shared server maps for rotations and callouts, also shown on Ikusa map reviews, and up to 25 personal maps per member. See [Streams and Tools](/public-data/streams-and-tools#war-map).
+- **No partner ads** for signed-in members.
 - **Guild page extras** — [Best in class](/features/guild-pages#best-in-class) cards for your top ranked members, 48 showcased members instead of 24, extra themes, and your own colours, fonts, and shapes for your public guild page. See [Guild Pages](/features/guild-pages#themes-and-premium).
 - **Member markers, a custom bot profile, and officer DMs** — covered below in [Included Features](#included-features).
 
@@ -96,11 +98,7 @@ Premium unlocks direct-message helpers for flows such as waitlist move DMs, sele
 Premium enables the bot-side feature, but Discord users can still block DMs or have privacy settings that prevent delivery.
 :::
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the `/premium` status message.
-  Suggested path: `/screenshots/premium/premium-status.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the /premium status message. Suggested path: /screenshots/premium/premium-status.webp -->
 
 ## 30-Day Trial
 

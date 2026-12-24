@@ -64,14 +64,12 @@ Right-click (or long-press) a message and open **Apps** for four yap actions:
 | --- | --- |
 | Yap | Replies to the message with a random saved yap. |
 | Add Yap | Turns the selected message into a new saved yap. |
-| Delete Yap | Removes a yap, with buttons to delete it or blacklist it, and logs the action to the log channel. |
+| Delete Yap | Officers only. Removes a yap and logs it to the log channel. |
 | Mute Yaps | Stops the bot from mentioning you when someone yaps on your messages — the only control an annoyed member has. |
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of a yap message in Discord.
-  Suggested path: `/screenshots/yap/yap-message.webp`
-</div>
+New and deleted yaps are written to the log channel. A new yap has the buttons **Delete** and **Delete & Blacklist**, a deleted one has **Blacklist**. Only officers can use these buttons. Very long yaps (over 1024 characters) are logged without buttons.
+
+<!-- Screenshot wanted: Add a screenshot of a yap message in Discord. Suggested path: /screenshots/yap/yap-message.webp -->
 
 ## Common Issues
 

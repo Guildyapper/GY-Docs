@@ -153,23 +153,28 @@ Officers can use the signup's management menu and `/signup list`.
 
 `/signup list` shows every signup with its channel, name, date, result (**N/A**, **WON**, **LOST**, or **DRAW**), attendance count, and a numeric **Id**, each with its own **Manage** button. The footer totals the number of signups shown and the **server's average attendance**.
 
-Common management actions include:
+The **Officer actions** menu under a signup message has:
 
-- Refresh message.
-- Ping participants.
-- Update attendance limits.
-- Update signup details.
-- Move participants between attendance states.
-- Ping members not in voice.
-- DM selected members.
-- Manage volunteers.
-- Backtrack excess attendees to waitlist.
-- Set result and close.
-- Open or close the signup.
-- Clear the channel.
-- Cancel event.
-- Export attendance.
-- View class, gearscore, or guild distribution charts.
+| Action | What it does |
+| --- | --- |
+| Refresh message | Redraws the signup message. |
+| Run draft now | Only on a [draft signup](/features/draft) that has not run yet. |
+| Ping participants | Pings the members you pick by their status. More than 100 members are split into several messages. |
+| Update attendance limits / Update details | Changes spots, server, info and similar details. |
+| Ping members not in voice | See [Voice Check](/features/attendance#voice-check). |
+| Move participants | Changes the attendance of one or more members. |
+| Post roster | Posts who is in, as a picture, in the channel. |
+| DM selected members | Sends members a direct message. |
+| Manage volunteers | Resets volunteer assignments. |
+| Move extra members to waitlist | Members over the attendance limit go back to the waitlist. |
+| Set result and close | See [War Results](#war-results). |
+| Close signup / Open signup | Stops or allows new answers. |
+| Enable / Disable streak protection | Decides whether this signup counts for the [fair mode](/events/waitlist-and-priority#fair-mode) waitlist streak. |
+| Clear channel | Deletes the messages below the signup. |
+| Cancel event | Cancels the event. |
+| Export attendance | Sends the attendance as a CSV file. |
+
+A **Charts** menu shows classes and specs, gearscore distribution, and attendance by guild.
 
 <ScreenshotFigure
   src="/screenshots/signups/signup-management.webp"
@@ -212,7 +217,7 @@ To clear a result, choose **Undefined** in **Set result and close**. This reopen
 
 ## Website Signup Management
 
-Open [Website Signups](https://guildyapper.com/management/signups) for a bigger event view. Officers can browse signups, open one event, inspect participants, update attendance, move members, and work with platoon assignments.
+Open [Website Signups](https://guildyapper.com/management/signups) for a bigger event view. The page is for officers. They can browse signups, open one event, inspect participants, update attendance, move members, and work with platoon assignments.
 
 <ScreenshotFigure
   src="/screenshots/signups/website-signups.webp"

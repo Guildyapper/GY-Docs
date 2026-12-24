@@ -35,7 +35,7 @@ Ping undecided members and ping missing registrations are available without Prem
 | Scheduler | Free/Premium | What it does |
 | --- | --- | --- |
 | Ping undecided members | Free | Pings members still marked undecided on a signup at up to three reminder times. Premium allows eight and can also DM members who stay undecided. See [Undecided Reminders](#undecided-reminders). |
-| Ping missing Bot registrations | Free | Runs `/member missing` in a selected channel on Sundays before Node War time. |
+| Ping missing Bot registrations | Free | Runs `/member missing` in a selected channel on Sundays at 18:00 (server region time). |
 | Automatically post Node War signups | Premium | Posts signups on selected days and channels with default caps and lead time. |
 | Close Node War signups | Premium | Closes signups a set time after Node War time (for example 2h or 45m), with options for channel cleanup and default result. |
 | Nodewar announcement | Premium | Sends a pre-war reminder in signup channels, mentions members marked as Can, has a button for the class composition, and shows the roster picture (can be turned off). |
@@ -65,6 +65,7 @@ Rules that apply to every signup:
 - A reminder is skipped if it falls after the start, or within one hour of the signup being posted.
 - If two reminders fall within 30 minutes of each other, only the first is sent.
 - A new ping replaces the previous ping of the same signup. Pings of other signups in the channel stay.
+- Discord notifies at most 100 members per message, so a ping for more members is split into several messages.
 
 **Delayed DM (Premium):** 30 minutes after a signup's last reminder, the bot DMs the members who are still undecided at that moment. Nobody is messaged if the signup has closed or started by then, and members who blocked bot DMs are skipped.
 
@@ -118,6 +119,8 @@ That scheduler requires Premium. Check:
 ### A scheduler did not post
 
 Check the selected channels, selected days, server region/time zone, and whether the signup channel still exists.
+
+If a scheduled Node War signup cannot be posted, the bot writes **Scheduled signup not posted** with the reason to the log channel. The bot needs the View Channel and Send Messages permissions in the signup channel. After a short interruption, a signup is still posted up to 5 minutes late. If the bot was away longer, create it yourself with `/signup nodewar`.
 
 ### Members did not get DMs
 

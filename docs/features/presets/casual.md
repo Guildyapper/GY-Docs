@@ -26,16 +26,16 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 ## Follow-ups
 
 - If officers often lock spots by hand to keep early clickers out, a draft fits better. See [Draft Signups](/features/draft).
-- Add [limits and platoons](/events/platoons) if you need a class balance.
+- Add [limits](/events/waitlist-and-priority#limits) if you need a class balance.
 
 ## Set It Up Manually
 
-You can skip the wizard. Open **Management → Server settings → Waitlist**, then **How signups fill (default)**.
+You can skip the wizard. Open **Management → Settings → Waitlist & Automation**, then **How signups fill (default)**.
 
 1. Set **Fill mode** to **First come**.
 2. Set **Waitlist mode** to **Default**.
 3. Turn **Fair mode** off.
 
-To set it for one profile only, open **Management → Signup Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
+To set it for one profile only, open **Management → Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
 
 Back to [Signup Presets](/features/presets/).

@@ -36,11 +36,7 @@ GuildYapper stores the information users and officers directly provide for the p
 
 Read Discord's explanation here: [What are Privileged Intents?](https://support-dev.discord.com/hc/en-us/articles/4404772028055-Message-Content-Privileged-Intent-FAQ)
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the first `/setup` screen here.
-  Suggested path: `/screenshots/setup/setup-start.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the first /setup screen here. Suggested path: /screenshots/setup/setup-start.webp -->
 
 ## What Setup Does
 
@@ -88,7 +84,7 @@ Guild Tracker commands are available for EU, NA, and SA. RU, MENA, SEA, KR, and 
 | Server type | Choose it when | Main tools |
 | --- | --- | --- |
 | Guild / Alliance | Your Discord runs Node War, GvG, Guild League, or other guild events. | Signups, attendance, roster, platoons (in-game parties), Guild Tracker, Yap, scores. |
-| Community | Your Discord is a public or community hub rather than one guild roster. | Guild Tracker, recruiting, merc posts, verification, tierlist updates, Yap. |
+| Community | Your Discord is a public or community hub rather than one guild roster. | Guild Tracker, merc posts, verification, tierlist updates, Yap. |
 | Trial Server | You want a dedicated Discord for trial applicants. | Trial signup, automatic channels, trial history, trial ending flow. |
 
 Read more in [Server Types](/getting-started/server-types).
@@ -104,23 +100,22 @@ Read more in [Server Types](/getting-started/server-types).
 7. Choose the waitlist mode. Add a vacation channel if members should be able to register vacations.
 8. Choose what the Guild Tracker posts, and its channel.
 9. Go through the checklist and set up everything marked ⚠️.
-10. Ask your members to run `/member update` once, then post your first signup with `/signup nodewar`.
+10. Register yourself with `/member update`. A signup needs at least one registered member.
+11. Run `/signup nodewar` in the channel where your members should sign up. The signup is posted there.
+12. Give your members the member role and ask them to run `/member update` once. `/member missing` pings everyone who hasn't yet.
 
 ```text
 /setup
 /member update
 /signup nodewar
+/member missing
 ```
 
 ::: tip Default Platoons
 Guild / Alliance setup creates starter Node War platoons such as Main, Defense, and Flex. You can adjust these later with `/configure parties`.
 :::
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the completed setup summary or `/configure server` overview.
-  Suggested path: `/screenshots/setup/setup-complete.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the completed setup summary or /configure server overview. Suggested path: /screenshots/setup/setup-complete.webp -->
 
 ## After Setup
 

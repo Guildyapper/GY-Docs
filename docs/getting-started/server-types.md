@@ -13,6 +13,10 @@ GuildYapper changes its available commands based on the server type selected dur
 
 ## Guild / Alliance
 
+::: info Two Names, One Type
+`/setup` calls this type **Guild / Alliance**. `/configure server` and the website call the same type **Guild / Node War**.
+:::
+
 Use this for a guild or alliance Discord that runs events and manages a member roster.
 
 ### What It Unlocks
@@ -47,8 +51,7 @@ Use this for a public community Discord, regional hub, or BDO PvP community serv
 ### What It Unlocks
 
 - Guild Tracker lookup.
-- Recruiting browser commands.
-- Merc signup post commands.
+- Merc signup posts. See [Mercs And Verify](/features/community-tools).
 - Verification message posting.
 - Tierlist update tools.
 - Yap.
@@ -71,7 +74,7 @@ Use this only for a dedicated trial Discord.
 - Trial signup message.
 - Private trial channels for applicants.
 - Trial history.
-- Trial end flow with passed/failed outcomes.
+- Trial end flow with passed, failed or withdrawn outcomes.
 - Player and guild lookup commands.
 
 ### What Setup Creates
@@ -90,11 +93,7 @@ Trial Server setup creates:
 Trial Server setup creates roles, channels, categories, permissions, and an invite. Use it on a new dedicated Discord whenever possible, and prefer the default bot invite instead of the minimal-permission invite.
 :::
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the generated Trial Server channel layout.
-  Suggested path: `/screenshots/trials/trial-server-layout.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the generated Trial Server channel layout. Suggested path: /screenshots/trials/trial-server-layout.webp -->
 
 ## Changing Server Type Later
 

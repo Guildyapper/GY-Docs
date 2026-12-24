@@ -1,3 +1,7 @@
+---
+description: "Os tipos de servidor que o GuildYapper suporta e como cada um muda os comandos disponíveis."
+---
+
 # Tipos de Servidor
 
 O GuildYapper altera os comandos disponíveis com base no tipo de servidor selecionado durante o `/setup`. Isso evita que um Discord de guilda fique sobrecarregado com ferramentas exclusivas da comunidade, e mantém um Discord de trial focado em trials.
@@ -9,6 +13,10 @@ O GuildYapper altera os comandos disponíveis com base no tipo de servidor selec
 
 ## Guild / Aliança
 
+::: info Dois Nomes, Um Tipo
+O `/setup` chama este tipo de **Guild / Alliance**. O `/configure server` e o site chamam o mesmo tipo de **Guild / Node War**.
+:::
+
 Use para um Discord de guilda ou aliança que realiza eventos e gerencia um roster de membros.
 
 ### O que Desbloqueia
@@ -16,7 +24,7 @@ Use para um Discord de guilda ou aliança que realiza eventos e gerencia um rost
 - Inscrições de Node War, GvG, Guild League e personalizados.
 - Histórico de presença e inscrições.
 - Gerenciamento de roster e perfil de membros.
-- Grupos de Node War, comportamento de lista de espera e prioridade de classe.
+- Grupos de Node War (platoons), comportamento de lista de espera e prioridade de classe.
 - Pesquisa e atualizações do Guild Tracker em regiões suportadas.
 - Pontuações e envios de pontuação.
 - Yap.
@@ -43,8 +51,7 @@ Use para um Discord de comunidade pública, hub regional ou servidor de comunida
 ### O que Desbloqueia
 
 - Pesquisa do Guild Tracker.
-- Comandos do navegador de recrutamento.
-- Comandos de post de inscrição de merc.
+- Posts de merc. Veja [Mercs e Verificação](/pt/features/community-tools).
 - Postagem de mensagem de verificação.
 - Ferramentas de atualização de tierlist.
 - Yap.
@@ -67,7 +74,7 @@ Use apenas para um Discord dedicado a trials.
 - Mensagem de inscrição de trial.
 - Canais privados de trial para candidatos.
 - Histórico de trial.
-- Fluxo de encerramento de trial com resultados aprovado/reprovado.
+- Fluxo de encerramento de trial com resultados como aprovado, reprovado ou desistência.
 - Comandos de pesquisa de jogador e guilda.
 
 ### O que a Configuração Cria
@@ -86,11 +93,7 @@ A configuração do Trial Server cria:
 A configuração do Trial Server cria cargos, canais, categorias, permissões e um convite. Use-a em um Discord dedicado novo sempre que possível, e prefira o convite padrão do bot em vez do convite com permissões mínimas.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do layout de canais do Trial Server gerado.
-  Caminho sugerido: `/screenshots/trials/trial-server-layout.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do layout de canais do Trial Server gerado. Caminho sugerido: /screenshots/trials/trial-server-layout.webp -->
 
 ## Alterando o Tipo de Servidor Depois
 

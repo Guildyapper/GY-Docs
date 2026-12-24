@@ -35,7 +35,7 @@ Members can update and view their own information. Officers can manage member da
 /configure member member:@Member
 ```
 
-`/configure member` also sets a member's platoon (in-game party) with `party`, forces a specific slot with `partyindex`, marks them a platoon lead with `leader`, and sets individual priority with `priority`. See [Assigning Members](/events/platoons#assigning-members) for the full parameter table.
+`/configure member` opens a panel where you set the member's platoon (in-game party), force a sub-platoon, mark them as a platoon lead, and set their personal priority. See [Assigning Members](/events/platoons#assigning-members) for every field.
 
 ## Member Profile Updates
 
@@ -85,7 +85,7 @@ You can filter by guild if your server has multiple guild names configured.
 /member list sorting:gearscore guild-filter:ExampleGuild
 ```
 
-Use `/member view member:@Member` ("View user's gear") to look up one member's gear and profile info directly.
+Use `/member view member:@Member` ("View user's gear") to look up one member's gear and profile info directly. Members can only view themselves; officers can view anyone.
 
 ## Class Distribution
 
@@ -124,6 +124,8 @@ Officers can review, per member:
 - Attendance bars by state.
 - A score snapshot that identifies its source (Ikusa or BDO OCR).
 - Recent signups.
+
+The **Weekdays** and **Date log** tabs show who signs up on which war nights. See [Attendance](/features/attendance#who-skips-which-days).
 
 This is the same member details panel used by the [Platoon Builder](/events/platoon-builder#member-details).
 

@@ -35,7 +35,7 @@ Use the sidebar to browse everything else. On a phone, open it with the menu but
 | Roster | Member profiles, gear, class/spec, guild, function roles, platoon assignments, priorities, attendance history, and score snapshots. |
 | Scores and VOD | BDO OCR screenshot uploads, Ikusa uploads, personal stats, alliance/guild breakdowns, and VOD reviews. |
 | Tracking | Guild and player lookup, guild consistency, tierlists, class popularity, class performance, Guild Wars, and Arena of Solare. |
-| Community | Yap messages, recruiting browser posts, merc signup posts, verification posts, and Trial Server flows. |
+| Community | Yap messages, merc ads and the website merc board, public guild pages, verification posts, and Trial Server flows. |
 | Premium | Scheduler automation, VOD reviews, attendance safeguards, custom signup profiles, and bot profile customization. |
 
 ::: tip Commands Depend On Server Type

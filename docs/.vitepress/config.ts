@@ -1,3 +1,5 @@
+import { readdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitepress";
 
 const discordIcon =
@@ -65,7 +67,7 @@ const enSidebar = [
     text: "Community",
     items: [
       { text: "Yap", link: "/features/yap" },
-      { text: "Recruiting, Mercs, Verify", link: "/features/community-tools" },
+      { text: "Mercs and Verify", link: "/features/community-tools" },
       { text: "Trial Servers", link: "/features/trial-servers" },
       { text: "Guild Pages", link: "/features/guild-pages" },
     ],
@@ -86,58 +88,94 @@ const ptSidebar = [
     text: "Comece Aqui",
     items: [
       { text: "Introdução", link: "/pt/" },
+      { text: "Como o GuildYapper Funciona", link: "/pt/getting-started/how-it-works" },
       { text: "Configuração", link: "/pt/getting-started/setup" },
       { text: "Tipos de Servidor", link: "/pt/getting-started/server-types" },
-      { text: "Visão Geral do Site", link: "/pt/website/overview" },
+      { text: "Sua Primeira Node War", link: "/pt/getting-started/first-node-war" },
     ],
   },
   {
-    text: "Bot do Discord",
+    text: "Eventos",
     items: [
-      { text: "Visão Geral dos Comandos", link: "/pt/bot/commands" },
-      { text: "Membros e Roster", link: "/pt/bot/members-and-roster" },
-      { text: "Configuração", link: "/pt/bot/configuration" },
+      { text: "Inscrições", link: "/pt/features/signups" },
+      { text: "Tipos de Evento e Perfis de Inscrição", link: "/pt/features/signup-profiles" },
+      { text: "Inscrições com Draft", link: "/pt/features/draft" },
+      { text: "Presets de Inscrição", link: "/pt/features/presets/" },
+      { text: "Guild League", link: "/pt/events/guild-league" },
+      { text: "Presença", link: "/pt/features/attendance" },
+      { text: "Grupos e Cargos de Função", link: "/pt/events/platoons" },
+      { text: "Lista de Espera e Prioridade", link: "/pt/events/waitlist-and-priority" },
+      { text: "Platoon Builder", link: "/pt/events/platoon-builder" },
+    ],
+  },
+  {
+    text: "Pontuações e VOD",
+    items: [
+      { text: "Pontuações", link: "/pt/features/scores" },
+      { text: "Revisões de VOD", link: "/pt/features/vod-reviews" },
+    ],
+  },
+  {
+    text: "Guild Tracker",
+    items: [
+      { text: "Guild Tracker", link: "/pt/features/guild-tracker" },
+    ],
+  },
+  {
+    text: "Dados Públicos",
+    items: [
+      { text: "Tierlists e Estatísticas", link: "/pt/features/tierlists-and-stats" },
+      { text: "Tierlists (em inglês)", link: "/public-data/tierlists" },
+      { text: "Guild Wars (em inglês)", link: "/public-data/guild-wars" },
+      { text: "Arena of Solare (em inglês)", link: "/public-data/arena-of-solare" },
+      { text: "Class Statistics (em inglês)", link: "/public-data/class-statistics" },
+      { text: "Streams and Tools (em inglês)", link: "/public-data/streams-and-tools" },
+    ],
+  },
+  {
+    text: "Configurações",
+    items: [
+      { text: "Configurações do Servidor", link: "/pt/configuration/server-settings" },
       { text: "Agendadores", link: "/pt/bot/schedulers" },
     ],
   },
   {
-    text: "Gerenciamento de Eventos",
-    items: [
-      { text: "Inscrições", link: "/pt/features/signups" },
-      { text: "Presença", link: "/pt/features/attendance" },
-      { text: "Grupos e Lista de Espera", link: "/pt/features/parties-and-waitlist" },
-      { text: "Pontuações", link: "/pt/features/scores" },
-    ],
-  },
-  {
-    text: "Rastreamento e Ferramentas Públicas",
-    items: [
-      { text: "Guild Tracker", link: "/pt/features/guild-tracker" },
-      { text: "Tierlists e Estatísticas", link: "/pt/features/tierlists-and-stats" },
-    ],
-  },
-  {
-    text: "Ferramentas da Comunidade",
+    text: "Comunidade",
     items: [
       { text: "Yap", link: "/pt/features/yap" },
-      { text: "Recrutamento, Mercs, Verificação", link: "/pt/features/community-tools" },
+      { text: "Mercs e Verificação", link: "/pt/features/community-tools" },
       { text: "Servidores de Trial", link: "/pt/features/trial-servers" },
+      { text: "Guild Pages", link: "/pt/features/guild-pages" },
     ],
   },
   {
-    text: "Premium e Referência",
+    text: "Referência",
     items: [
-      { text: "Premium", link: "/pt/premium" },
       { text: "Comandos Slash", link: "/pt/reference/commands" },
+      { text: "Glossário", link: "/pt/reference/glossary" },
+      { text: "Premium", link: "/pt/premium" },
+      { text: "Membros e Roster", link: "/pt/bot/members-and-roster" },
     ],
   },
 ];
+
+// Pages that exist in one language only. On these the language switcher opens the other
+// language's start page instead of a 404 (see theme/Layout.vue).
+const docsDir = fileURLToPath(new URL("..", import.meta.url));
+const pages = readdirSync(docsDir, { recursive: true, encoding: "utf8" })
+  .map((file) => file.replace(/\\/g, "/"))
+  .filter((file) => file.endsWith(".md") && !/^(public|\.vitepress)\//.test(file));
+const singleLanguagePages = pages.filter(
+  (page) => !pages.includes(page.startsWith("pt/") ? page.slice(3) : `pt/${page}`),
+);
 
 export default defineConfig({
   title: "GuildYapper Docs",
   description: "User guides for setting up and running GuildYapper.",
   cleanUrls: true,
   lastUpdated: true,
+  // Contributor notes next to the static assets, not a docs page.
+  srcExclude: ["public/**"],
   sitemap: {
     hostname: "https://docs.guildyapper.com",
   },
@@ -180,6 +218,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: "GuildYapper Docs",
     logo: "/favicon.ico",
+    singleLanguagePages,
     search: {
       provider: "local",
     },

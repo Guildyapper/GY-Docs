@@ -1,3 +1,7 @@
+---
+description: "Como o modo Trial Server mantém um fluxo de candidatos separado de um Discord de guilda normal."
+---
+
 # Servidores de Trial
 
 O modo Trial Server cria um fluxo dedicado do Discord para candidatos. É separado de um servidor Guild / Aliança normal.
@@ -52,11 +56,7 @@ A configuração de trial cria vários canais, cargos, categorias e permissões.
 | Canal de voz | `GroupFights-1` |
 | Canal de voz | `GroupFights-2` |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da estrutura gerada do Trial Server.
-  Caminho sugerido: `/screenshots/trials/generated-structure.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela da estrutura gerada do Trial Server. Caminho sugerido: /screenshots/trials/generated-structure.webp -->
 
 ## Mensagem de Inscrição de Trial
 
@@ -113,7 +113,7 @@ Tudo abaixo fica em **Management > Trials > Settings** e exige permissão de ofi
 | Overdue after (days) | Trials abertos há mais tempo que isso são marcados como atrasados. |
 | Daily summary | Posta os trials atrasados uma vez por dia no canal de lembretes. |
 | Reminder channel | Para onde vão os lembretes e o resumo. |
-| When a trial ends | Expulsar ou manter o membro após aprovação e após reprovação, e se o trialee recebe uma DM com o resultado e o feedback (desativado por padrão). |
+| When a trial ends | Expulsar ou manter o membro após aprovação e após reprovação ou desistência, e se o trialee recebe uma DM com o resultado e o feedback (desativado por padrão). |
 
 Manter significa que o membro fica e perde apenas o cargo Trialee. Um trial com desistência segue a configuração dos trials reprovados.
 
@@ -133,12 +133,12 @@ Os trialees veem seus próprios trials no site em **My trial** (`/trials`): o st
 
 ## Encerrando um Trial
 
-Use o quadro ou `/trial end` no Discord.
+Use o quadro ou `/trial end` no Discord. No Discord, `result`, `reason` e `trialee` são obrigatórios e `feedback` é opcional.
 
 ```text
 /trial end result:passed reason:Forte desempenho trialee:NomeDeFamília
 /trial end result:failed reason:Não atendeu aos requisitos trialee:NomeDeFamília feedback:Trabalhe o posicionamento
-/trial end result:withdrawn trialee:NomeDeFamília
+/trial end result:withdrawn reason:Saiu do trial trialee:NomeDeFamília
 ```
 
 Quando um trial termina, o GuildYapper registra o resultado, posta o desfecho, renomeia o canal com `-passed`, `-failed` ou `-withdrawn` e move o canal para uma categoria de Archive. Se necessário, cria outra categoria de Archive quando a atual estiver cheia.

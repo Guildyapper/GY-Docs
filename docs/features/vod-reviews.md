@@ -26,6 +26,8 @@ You can start an upload from the [upload page](https://guildyapper.com/vod/submi
 
 Review tools require Premium on the VOD's linked server. For a personal VOD, the owner must be an active member of a Premium server. A coach's own subscription does not unlock another person's VOD.
 
+Basic video playback remains available without Premium. If Premium expires, editing stops, external review feedback becomes unavailable, and existing internally permitted readers keep read-only access to their allowed feedback.
+
 Use **Copy link** to share the VOD. As with Ikusa sessions, anyone who knows the public ID can open it; there is no separate sharing setting. Visitors can read shared feedback without signing in. Sign in with Discord to write reviews, with your display name and avatar shown on each entry. Members and outside coaches can both review.
 
 ## Finding VODs and seeing what changed
@@ -51,8 +53,6 @@ Trialees and guest coaches usually have no member profile, so they cannot use th
 Anyone with the link can sign in with Discord and upload one or more VODs to that server. The link does not show them the guild's other recordings, and it never lets them upload on someone else's behalf: their VOD is owned by their own Discord account and shows their name, so officers can review, hide, or delete it like any other. Guest uploads are marked **Guest** in the library.
 
 Revoke a link as soon as it has served its purpose. Revoking stops any further uploads and keeps the VODs already uploaded through it. Treat a link like a password: anyone it is forwarded to can upload until it is revoked or expires.
-
-Basic video playback remains available without Premium. If Premium expires, editing stops, external review feedback becomes unavailable, and existing internally permitted readers keep read-only access to their allowed feedback.
 
 ## Timestamp notes and whole-VOD feedback
 

@@ -21,8 +21,8 @@ A signup created in Discord appears on the website, and edits made on the websit
 
 | Area | Access |
 | --- | --- |
-| Tierlists, Guild Wars, Arena of Solare, Class Statistics, Streams, Tools, Guild League browser and standings | Public, no account |
-| Guild Tracker dashboard, guilds and players | Discord login required |
+| Tierlists, Guild Wars, Arena of Solare, Class Statistics and Leaderboards, Streams, Tools, published Guild Pages and their directory, Guild League browser and standings | Public, no account |
+| Guild Tracker dashboard, guilds and players, Merc Board | Discord login required |
 | Signups, roster, scores management, settings, profile, VOD upload | Discord login, and membership of a server running GuildYapper |
 
 ::: warning Guild Tracker Is Not Public
@@ -41,7 +41,7 @@ Guild Tracker's website pages require Discord login. Only the areas in the first
 
 1. [Profile](https://guildyapper.com/profile) to keep their own info current.
 2. [Personal Scores](https://guildyapper.com/scores) to review uploads, bookmarks, and stats.
-3. [Signups](https://guildyapper.com/management/signups) when officers want members to inspect event details on the website.
+3. **Profile → Servers** to check their own attendance and register vacations. The website Signups page is for officers; members answer signups in Discord.
 
 ## Regions
 

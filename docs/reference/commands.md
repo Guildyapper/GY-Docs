@@ -44,9 +44,9 @@ Guild / Alliance, Community, and Trial Server are different Discord server types
 | Command | Who | Use |
 | --- | --- | --- |
 | `/configure server` | Officer | Server type, region, roles, channels, Yap, tracker, guild names, and Node War behavior. |
-| `/configure parties` | Officer | Platoons (in-game parties) and function roles: Discord role, priority, limit, reduction, class exclusion, size, overflow, and target. |
+| `/configure parties` | Officer | Platoons (in-game parties) and function roles: Discord role, priority, class exclusion, size, overflow, and target. |
 | `/configure profiles` | Officer | Signup profiles per event type — which platoons and function roles each event layout offers. |
-| `/configure class` | Officer | Class/spec priorities and class type priority limits. |
+| `/configure class` | Officer | Class/spec priorities and class types. Limits are set on the website. |
 | `/configure member` | Officer | Individual member configuration. |
 | `/configure scheduler` | Officer | Reminder and automation schedules. |
 | `/configure guildfilter` | Officer | Upload custom Guild Tracker filter file. |
@@ -99,8 +99,8 @@ Guild / Alliance, Community, and Trial Server are different Discord server types
 | Command | Who | Use |
 | --- | --- | --- |
 | `/member update` | Member | Update your own member details. |
-| `/member view` | Member | View one member's gear/profile information. |
-| `/member list` | Officer | List members sorted by gearscore, class, or guild. |
+| `/member view` | Member | View your own gear and profile. Officers can view anyone. |
+| `/member list` | Member | List members sorted by gearscore, class, or guild. |
 | `/member missing` | Officer | Mention or list members who have not registered yet. |
 | `/stats classes` | Member | View your server's class distribution among registered members. |
 
@@ -114,7 +114,7 @@ Guild / Alliance, Community, and Trial Server are different Discord server types
 | Command | Who | Use |
 | --- | --- | --- |
 | `/scores menu` | Member | Open the Discord score menu. |
-| `/scores upload` | Officer | Upload BDO war scores — screenshots or a `.csv` export. |
+| `/scores upload` | Member | Upload BDO war scores — screenshots or a `.csv` export. |
 
 ## Guild Tracker
 
@@ -157,9 +157,6 @@ Guild Tracker commands are available for EU, NA, and SA.
 ## Community Commands
 
 ```text
-/recruiting register guildname:Example dc-server-link:https://discord.gg/example gs-requirement:700
-/recruiting update
-/recruiting remove
 /merc lf-signup
 /verify post
 /tierlist updates announce:false
@@ -168,9 +165,6 @@ Guild Tracker commands are available for EU, NA, and SA.
 
 | Command | Use |
 | --- | --- |
-| `/recruiting register` | Register a guild in the recruitment browser. |
-| `/recruiting update` | Update your guild recruitment entry. |
-| `/recruiting remove` | Remove your guild recruitment entry. |
 | `/merc lf-signup` | Post a looking-for-merc signup. |
 | `/verify post` | Post a verification message. |
 | `/tierlist updates` | View or announce tierlist updates. |
@@ -188,7 +182,16 @@ Guild Tracker commands are available for EU, NA, and SA.
 | --- | --- |
 | `/trial signup` | Re-send the trial signup message. |
 | `/trial configure` | Re-configure Trial Server settings. |
-| `/trial end` | End a trial as passed, failed or withdrawn, with an optional reason and feedback for the trialee. |
+| `/trial end` | End a trial as passed, failed or withdrawn. `reason` is required, `feedback` for the trialee is optional. |
+
+## Message Commands
+
+Right-click (or long-press) a message and open **Apps**.
+
+| Command | Servers | Use |
+| --- | --- | --- |
+| Yap, Add Yap, Delete Yap, Mute Yaps | Guild / Alliance, Community | See [Yap](/features/yap#message-context-menu). |
+| Set Trial opening message | Trial Server | See [Trial Servers](/features/trial-servers#trial-opening-message). |
 
 ## Website Quick Links
 

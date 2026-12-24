@@ -44,6 +44,10 @@ Apart from the Ikusa Logger and the War Map, Tools is a curated collection of ex
   maxWidth="900px"
 />
 
+## War Map
+
+The [War Map](https://guildyapper.com/tools/map) shows node war fort locations and lets you draw plans on the map. Free accounts keep 1 personal plan map. With [Premium](/premium), your server gets shared maps for rotations and callouts, one of which is shown on every Ikusa map review, and members keep up to 25 personal maps.
+
 ## Common Issues
 
 ### A stream does not appear

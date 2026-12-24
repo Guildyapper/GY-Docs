@@ -26,7 +26,7 @@ Signup profiles are reusable signup layouts for different event types: Construct
 - Chooses which function roles are available on a profile.
 - Lets officers set per-profile member overrides for platoon and function roles.
 - Lets officers choose or swap the profile used by a signup.
-- Feeds party, role, class, personal, and fair-mode priority into waitlist decisions when custom-priority waitlist mode is enabled.
+- Feeds platoon, role, class, personal, and fair-mode priority into waitlist decisions when custom-priority waitlist mode is enabled.
 
 ::: info Compatible By Default
 New Node War signups use the server's default profile when no profile is chosen. The default profile starts with all existing platoons enabled, so existing Node War party behavior stays familiar until officers customize it.
@@ -85,9 +85,8 @@ A function role can have:
 | Name | Display name for officers, such as Flag Carrier or Shotcaller. |
 | Emoji | Emoji shown next to assigned members on signups. |
 | Priority | Extra priority for members with this role in custom-priority waitlist mode. |
-| Priority limit rate | The attending-member share where this role's priority starts to reduce. |
-| Reduced priority on limit | How much role priority is removed after the limit is reached. |
-| Member limit | Hard cap for automatic waitlist promotion. Once enough attending members already hold this role, additional holders are skipped for auto-promotion. Existing attendees are not demoted. |
+| Exclude class | Members with this role get no class priority and do not count for class limits. |
+| Limits | Rules such as "at most 1" for this role. Set on the website. See [Limits](/events/waitlist-and-priority#limits). |
 
 Up to 5 function roles are free. More than 5 require GuildYapper Premium.
 
@@ -99,8 +98,10 @@ Up to 5 function roles are free. More than 5 require GuildYapper Premium.
 
 Use this to configure the building blocks:
 
-- Platoons, size limits, overflow behavior, target count, sort order, and party priority.
-- Function roles, emojis, role priority, role priority limits, and role member limits.
+- Platoons: size, overflow behavior, target, sort order, and platoon priority.
+- Function roles: emoji and role priority.
+
+[Limits](/events/waitlist-and-priority#limits) are set on the website, not in Discord.
 
 ```text
 /configure profiles
@@ -130,13 +131,14 @@ The page has five management areas:
 | Assign members | Drag members into profile-specific platoons and attach function roles for the selected profile. |
 | Platoons | Add, edit, reorder, and remove platoons. Main cannot be removed. |
 | Roles | Add, edit, and remove function roles. The free tier allows 5 roles. |
-| Classes | Configure class/spec priority and the dynamic priority limits for DEFAULT, BSR, PA, and SHAI class types. |
+| Classes | Set class/spec priority and class types, limits on class types, and custom class groups (Premium). |
 
 You can also set per-profile assignments from the roster member modal. Leaving the platoon on `Base` means the member keeps their normal roster assignment for that profile.
 
 ## Class Priority On The Website
 
-The **Classes** tab mirrors `/configure class`. Officers can add, update, and delete class/spec priority rows, assign DEFAULT/BSR/PA/SHAI types, and configure each type's percentage limit and priority reduction. **Reset all** removes custom class rows and restores the four default types.
+The **Classes** tab does what `/configure class` does: add, change, and delete class/spec priorities and give them a type (DEFAULT, BSR, PA, SHAI). On the same tab you set [limits](/events/waitlist-and-priority#limits) on a class type, for example at most 4 Shai, and create class groups (Premium). **Reset class setup** deletes every class priority, sets every class back to its default type, and turns off limits on class types. It asks for confirmation first.
+
 ## Using A Profile On A Signup
 
 When creating a signup, the `profile` option chooses the signup layout:
@@ -182,7 +184,7 @@ Effective priority can include:
 - Function-role priority.
 - Fair-mode waitlist streak priority.
 
-Party and role priority can be reduced dynamically after their configured `%` limit is reached. Party `LIMIT` overflow and function-role member limits can block automatic promotion, but they do not demote members who are already attending.
+[Limits](/events/waitlist-and-priority#limits) and platoon `LIMIT` overflow can hold a member on the waitlist or lower their priority. They never remove members who are already attending.
 
 ## Premium Gates
 
@@ -191,6 +193,9 @@ Party and role priority can be reduced dynamically after their configured `%` li
 | System profiles | Included | Included |
 | Custom profiles | Not available | Available |
 | Function roles | Up to 5 | More than 5 |
+| [Limits](/events/waitlist-and-priority#limits) | Up to 10 | Unlimited |
+| Custom class groups | Not available | Available |
+| Own limits and platoon size, overflow and target per profile | Not available | Available |
 
 ## Common Issues
 
@@ -208,4 +213,4 @@ It may have no profile selected. Edit the signup details and choose a profile, o
 
 ### A waitlisted role holder did not auto-promote
 
-Check the signup cap, waitlist mode, role member limit, party `LIMIT` overflow, and custom-priority settings.
+Check the signup cap, waitlist mode, [limits](/events/waitlist-and-priority#limits), platoon `LIMIT` overflow, and custom-priority settings.

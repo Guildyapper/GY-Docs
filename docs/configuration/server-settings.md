@@ -45,7 +45,7 @@ The tabs do not line up one-to-one. The website splits Yap and Schedulers out in
 
 The General tab covers server identity:
 
-- Server type.
+- Server type. **Guild / Node War** here is the type that `/setup` calls **Guild / Alliance**.
 - Region.
 - Officer/admin role.
 - Member role.
@@ -67,6 +67,8 @@ The Guild tab covers:
 
 `{PARTY}` is the member's platoon (in-game party).
 
+The pattern needs `{FAMILY}`, otherwise many members get the same name. `/configure server` and the website reject a pattern without it, and the `/setup` checklist marks one with ⚠️.
+
 The **vacation channel** is where every vacation registration and cancellation is announced, whether it came from Discord or the website. Without it vacations still work — they simply are not announced. See [Vacations](/features/signups#vacations).
 
 ::: warning Saving A New Pattern Renames Everyone At Once
@@ -87,7 +89,7 @@ The Nodewar Signups tab (Discord: Nodewar) covers:
 
 ## Waitlist & Automation
 
-The Waitlist & Automation tab (Discord: Waitlist) sets waitlist mode, tie-breaker, fair mode, and move notifications. Those mechanics are covered in full on [Waitlist and Priority](/events/waitlist-and-priority) — this section only covers what's specific to this tab.
+The Waitlist & Automation tab (Discord: Waitlist) sets waitlist mode, tie-breaker, fair mode, and move notifications. Those mechanics are covered in full on [Waitlist and Priority](/events/waitlist-and-priority). On the website, this tab also has **How signups fill (default)** (first come or [draft](/features/draft)) and **Set up signups**, which suggests a [preset](/features/presets/).
 
 **No-show penalty** (Premium):
 
@@ -126,6 +128,10 @@ The Yap tab covers:
 ## Schedulers
 
 The website's **Schedulers** tab is the equivalent of `/configure scheduler`. The two reminder schedulers are free; automatic signup posting, closing, Nodewar announcements, and inactivity checks are Premium. Existing Premium schedules remain visible after a subscription ends and can still be disabled. See [Schedulers](/bot/schedulers) for what each one does.
+
+## Server Logs
+
+Officers can open **Management → Logs** on the website to see who changed what on the server: members, signups, settings, schedulers, Premium, and bot problems. Entries come from the bot, the website, and automations. You can filter them, turn on **Auto-refresh**, and export the matching entries as CSV. The log channel in Discord keeps working as before.
 
 ## On The Website
 

@@ -32,12 +32,12 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 
 ## Set It Up Manually
 
-You can skip the wizard. Open **Management → Server settings → Waitlist**, then **How signups fill (default)**.
+You can skip the wizard. Open **Management → Settings → Waitlist & Automation**, then **How signups fill (default)**.
 
 1. Set **Fill mode** to **Draft** and **When the draft runs** to **Manual**.
 2. Turn **Instant confirm**, **Show rank** and **Fair mode** off.
 3. Set **Waitlist mode** to **Custom priority**.
 
-To set it for one profile only, open **Management → Signup Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
+To set it for one profile only, open **Management → Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
 
 Back to [Signup Presets](/features/presets/).

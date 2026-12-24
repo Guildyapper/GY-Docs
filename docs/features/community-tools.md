@@ -1,67 +1,33 @@
 ---
-description: "Recruiting posts, merc ads and the merc board, and verification tools."
+description: "Merc ads, the merc board, verification messages and tierlist updates for Community servers."
 ---
 
-# Recruiting, Mercs, And Verify
+# Mercs And Verify
 
-Community servers get tools for public coordination: recruiting posts, looking-for-merc posts, and verification messages.
+Community servers get tools for public coordination: looking-for-merc posts, verification messages, and tierlist updates.
 
 ```text
-/recruiting register
 /merc lf-signup
 /verify post
+/tierlist updates announce:false
 ```
 
 ## What It Does
 
-- Registers guilds in the recruitment browser.
-- Updates or removes recruiting entries.
 - Posts looking-for-merc signup messages.
+- Lists merc ads on the website's Merc Board.
 - Posts verification messages.
+- Shows or announces tierlist updates.
 
 ## Who Can Use It
 
-These commands are intended for Community servers. Recruiting updates are tied to the user/server responsible for the guild entry. Verification and merc post permissions depend on your configured roles.
+The bot commands are for Community servers. Posting the merc signup message and the verification message needs the officer role. The [Merc Board](#merc-board) on the website works for anyone who logs in with Discord.
 
 ## Required Permissions And Config
 
 - Community server type.
-- Officer/admin role for controlled posting actions.
+- Officer role for posting actions.
 - Region selected during setup.
-
-## Recruiting Browser
-
-Register a guild:
-
-```text
-/recruiting register guildname:Example dc-server-link:https://discord.gg/example gs-requirement:700 region:EU
-```
-
-Optional fields include a second contact and region.
-
-The command asks for a recruiting description in a Discord modal. Discord markdown is supported.
-
-::: warning Discord Invite Links
-The invite is only shown as a Discord invite when it starts with `https://discord.gg/`. Other links are hidden.
-:::
-
-Update a guild:
-
-```text
-/recruiting update gs-requirement:720
-```
-
-Remove a guild:
-
-```text
-/recruiting remove region:EU
-```
-
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of a recruiting browser post.
-  Suggested path: `/screenshots/community/recruiting-post.webp`
-</div>
 
 ## Merc Posts
 
@@ -106,6 +72,8 @@ Post the verification message with:
 /verify post
 ```
 
+Members who confirm it get the member role chosen in `/setup`, if you picked one.
+
 ## Tierlist Updates From Discord
 
 Community servers can announce or view recent tierlist updates.
@@ -121,15 +89,3 @@ Officers can announce updates to a channel and optionally mention a role.
 ### I cannot place an ad on the merc board
 
 You have no GuildYapper profile in that region. Run `/member update` on a server that uses GuildYapper, or switch the region at the top of the website.
-
-### Recruiting description is rejected
-
-Rewrite the description without inappropriate content and submit again.
-
-### The guild already exists
-
-Use `/recruiting update` instead of registering a duplicate.
-
-### The invite is not visible
-
-Use a permanent `https://discord.gg/...` invite link.

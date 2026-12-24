@@ -41,11 +41,7 @@ A separate **Unknown Status** section lists guilds with no known alliance. A tog
 The tierlist is curated by a named person on the page, who also shows the date of the last full review.
 :::
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the NW Tierlist.
-  Suggested path: `/screenshots/stats/nw-tierlist.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the NW Tierlist. Suggested path: /screenshots/stats/nw-tierlist.webp -->
 
 ## Update History
 
@@ -72,6 +68,15 @@ This is published on the site and reproduced here because it's the question guil
 ::: info Disputing A Placement
 Curation accepts evidence to reassess a placement.
 :::
+
+## Suggest A Change
+
+You can send the tierlist maintainers a change from the [NW Tierlist](https://guildyapper.com/tierlist) page. You need to sign in with Discord.
+
+- **Submit update**: add a new listing, or change or remove an existing one (name, member guilds, NW days, caps, contacts).
+- **Suggest ranking**: move alliances to where you think they belong and send your version.
+
+Only you and the maintainers of that region can see what you send. They may message you on Discord if something needs clarifying. Follow your requests under **My submissions**.
 
 ## Class Tierlist
 

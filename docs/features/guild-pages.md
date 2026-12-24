@@ -88,11 +88,7 @@ Every published page has **Report this page** at the bottom. A GuildYapper admin
 
 A new page starts as a draft that only your officers can see, in the editor.
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the guild page editor with the preview.
-  Suggested path: `/screenshots/guild-pages/editor.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the guild page editor with the preview. Suggested path: /screenshots/guild-pages/editor.webp -->
 
 ### Preview and save
 
@@ -306,11 +302,7 @@ You can upload a banner (**Theme** tab) and custom member pictures (**Members** 
 - Larger images are scaled down. Animated GIFs are saved as a still image.
 - Press **Save changes** after uploading, or the image is not used on your page.
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of a published guild page.
-  Suggested path: `/screenshots/guild-pages/public-page.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of a published guild page. Suggested path: /screenshots/guild-pages/public-page.webp -->
 
 ## Common Issues
 

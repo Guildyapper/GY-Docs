@@ -27,7 +27,7 @@ At the end of a match, a class performance table summarizes games, players, K/D,
 
 ## Rankings
 
-[Rankings](https://guildyapper.com/aos-rankings) is a separate page showing seasonal ranking snapshots. It compares the current snapshot against the previous one.
+[Rankings](https://guildyapper.com/aos-rankings) is a separate page showing seasonal ranking snapshots. It compares the current snapshot against the previous one. Each region has its own rankings, and the page address keeps the region, so a link such as `guildyapper.com/aos-rankings?region=NA` opens that region.
 
 The **Top 100 Mix** panel shows which classes are represented in the top 100. For each class it shows the **entry**, **median**, and **peak** elo. Toggle between a combined view and a per-spec view. Classes outside the top 100 are listed separately.
 
@@ -35,8 +35,4 @@ Filters are available by class and by elo range, along with a Patch Notes button
 
 The **Legacy** column shows the player's Solare Legacy Emblem (I: First Battle up to VII: Glory) for the class they are ranked on, with their Legacy Score beside it; hover it for the tier and the class wins. An emblem needs both the score and the class wins, as in the game. Click the arrow beside a family name to see their most played classes with record, win rate and last games. Opening a player shows the emblem for every class they have one on. Snapshots uploaded before the Ikusa logger read these (2026-10-29 maintenance) have none.
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the AOS Rankings page.
-  Suggested path: `/screenshots/stats/aos-rankings.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the AOS Rankings page. Suggested path: /screenshots/stats/aos-rankings.webp -->

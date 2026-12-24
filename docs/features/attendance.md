@@ -48,6 +48,8 @@ Members can view their own attendance. Officers/admins can view member and serve
 | `/attendance overview` | Get an overview of the servers Attendance. |
 | `/attendance export` | Export Attendance to CSV. |
 
+The overview can be posted publicly, but its export button works for officers only.
+
 Useful options:
 
 | Option | Used on | Meaning |
@@ -67,13 +69,22 @@ Attendance is shown inside the signup and roster tools:
 
 - Signup detail view: current attendance states and platoon (in-game party) view.
 - Member detail card: attendance breakdown and recent history.
-- Roster page: attendance summaries across members.
+- Roster page: attendance summaries across members, plus the **Weekdays** and **Date log** tabs.
+- **Profile → Servers**: your own attendance history.
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of a member attendance breakdown.
-  Suggested path: `/screenshots/attendance/member-breakdown.webp`
-</div>
+### Who Skips Which Days
+
+Officers have three tabs on the [Roster](https://guildyapper.com/management/roster) page:
+
+| Tab | What it shows |
+| --- | --- |
+| Members | The roster, with attendance tags such as reliable or dropped off. |
+| Weekdays | One row per member with the sign-up rate per weekday, so you can see who skips certain days or only comes to siege. |
+| Date log | One row per member and one column per war night. |
+
+Both attendance views follow the roster's search and filters, and can be exported as CSV.
+
+<!-- Screenshot wanted: Add a screenshot of a member attendance breakdown. Suggested path: /screenshots/attendance/member-breakdown.webp -->
 
 ## Manual Attendance Updates
 

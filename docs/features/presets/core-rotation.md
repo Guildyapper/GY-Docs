@@ -28,17 +28,17 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 ## Follow-ups
 
 - **Set member priorities.** The preset does not change any. Give your core members a personal priority at or above the threshold, or nobody is confirmed instantly.
-- Add [class group limits](/events/platoons) if you need a class balance in the draft.
+- Add [class limits](/events/waitlist-and-priority#limits) if you need a class balance in the draft.
 
 ## Set It Up Manually
 
-You can skip the wizard. Open **Management → Server settings → Waitlist**, then **How signups fill (default)**.
+You can skip the wizard. Open **Management → Settings → Waitlist & Automation**, then **How signups fill (default)**.
 
 1. Set **Fill mode** to **Draft**, **When the draft runs** to **Automatic** and **Draft time** to 3 hours.
 2. Turn on **Instant confirm**, set the minimum priority and compare **Personal priority**.
 3. Turn **Show rank** on.
 4. Set **Waitlist mode** to **Custom priority** and turn **Fair mode** on.
 
-To set it for one profile only, open **Management → Signup Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
+To set it for one profile only, open **Management → Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
 
 Back to [Signup Presets](/features/presets/).
