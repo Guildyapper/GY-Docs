@@ -14,7 +14,7 @@ A **platoon** (in-game party) is one of several sources that add up to a member'
 
 ## Who Can Use It
 
-Officers/admins configure waitlist behavior and priority. Members are affected by it and can check their own standing.
+Officers/admins configure waitlist behavior and priority. Members are affected by it. `/priority view` is for officers only.
 
 ## The Priority Stack
 
@@ -45,6 +45,8 @@ Class configuration lets officers give a class/spec a priority and a type: `DEFA
 | Priority | Priority value for that class/spec. |
 
 Classes typed `PA`, `BSR`, or `SHAI` get a marker on the signup so officers can see them at a glance, and they are spread across split platoons instead of clustering in one. To cap how many of a type get in, add a [limit](#limits).
+
+**Reset ALL configs to default** deletes every class config with its priority and type, and turns off limits on class types. It asks for confirmation first, because it cannot be undone.
 
 ::: tip Class Priority Is A Planning Tool
 Use it to express what your comp needs, not as a permanent judgment of members. Keep priorities understandable for officers.

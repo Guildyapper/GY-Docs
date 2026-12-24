@@ -159,7 +159,7 @@ The **Officer actions** menu under a signup message has:
 | --- | --- |
 | Refresh message | Redraws the signup message. |
 | Run draft now | Only on a [draft signup](/features/draft) that has not run yet. |
-| Ping participants | Pings the members you pick by their status. |
+| Ping participants | Pings the members you pick by their status. More than 100 members are split into several messages. |
 | Update attendance limits / Update details | Changes spots, server, info and similar details. |
 | Ping members not in voice | See [Voice Check](/features/attendance#voice-check). |
 | Move participants | Changes the attendance of one or more members. |

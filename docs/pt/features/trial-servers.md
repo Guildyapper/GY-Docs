@@ -1,3 +1,7 @@
+---
+description: "Como o modo Trial Server mantém um fluxo de candidatos separado de um Discord de guilda normal."
+---
+
 # Servidores de Trial
 
 O modo Trial Server cria um fluxo dedicado do Discord para candidatos. É separado de um servidor Guild / Aliança normal.
@@ -109,7 +113,7 @@ Tudo abaixo fica em **Management > Trials > Settings** e exige permissão de ofi
 | Overdue after (days) | Trials abertos há mais tempo que isso são marcados como atrasados. |
 | Daily summary | Posta os trials atrasados uma vez por dia no canal de lembretes. |
 | Reminder channel | Para onde vão os lembretes e o resumo. |
-| When a trial ends | Expulsar ou manter o membro após aprovação e após reprovação, e se o trialee recebe uma DM com o resultado e o feedback (desativado por padrão). |
+| When a trial ends | Expulsar ou manter o membro após aprovação e após reprovação ou desistência, e se o trialee recebe uma DM com o resultado e o feedback (desativado por padrão). |
 
 Manter significa que o membro fica e perde apenas o cargo Trialee. Um trial com desistência segue a configuração dos trials reprovados.
 

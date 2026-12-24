@@ -1,9 +1,17 @@
+---
+description: "A lista completa dos slash commands do GuildYapper voltados ao usuário, agrupados por área."
+---
+
 # Comandos Slash
 
-Esta página lista os slash commands voltados ao usuário encontrados no bot do Discord do GuildYapper. O Discord pode mostrar menos comandos dependendo do tipo do seu servidor.
+Esta página lista os slash commands do bot do Discord do GuildYapper voltados ao usuário. A coluna **Quem** mostra quem normalmente usa cada um.
 
 ::: info O Tipo de Servidor Importa
-Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatamente o mesmo conjunto de comandos. Se um comando estiver ausente, verifique `/configure server`.
+Guild / Aliança, Comunidade e Trial Server são tipos diferentes de servidor do Discord, escolhidos no `/setup`. O Discord só mostra os comandos que o seu tipo de servidor desbloqueia: os comandos de Comunidade e de Trial nunca aparecem em um servidor Guild / Aliança, e vice-versa. O menu `/help` do próprio bot pode estar desatualizado; esta página segue o que o Discord realmente registra. Se um comando estiver ausente, verifique `/configure server`.
+:::
+
+::: tip Membro e Oficial
+Os comandos de **Membro** estão disponíveis para quem tem o cargo de membro configurado. Os comandos de **Oficial** exigem o cargo de oficial/admin configurado. Se as pessoas erradas podem ou não podem usar um comando, verifique `/configure server`.
 :::
 
 ## Configuração e Ajuda
@@ -14,11 +22,11 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 /premium
 ```
 
-| Comando | Uso |
-| --- | --- |
-| `/setup` | Configuração inicial do servidor. Permissão de Administrador necessária. |
-| `/help` | Abre o menu de ajuda de comandos. |
-| `/premium` | Mostra status do Premium, trial, loja, assinatura e botões de doação. |
+| Comando | Quem | Uso |
+| --- | --- | --- |
+| `/setup` | Oficial | Configuração inicial do servidor, que exige a permissão de Administrador. Depois disso, abre a lista de verificação para os oficiais. |
+| `/help` | Membro | Abre o menu de ajuda de comandos. |
+| `/premium` | Membro | Mostra status do Premium, trial, loja, assinatura e botões de doação. |
 
 ## Configuração
 
@@ -30,17 +38,19 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 /configure member member:@Membro
 /configure scheduler
 /configure guildfilter file:guildas.txt
+/priority view
 ```
 
-| Comando | Uso |
-| --- | --- |
-| `/configure server` | Tipo de servidor, região, cargos, canais, Yap, tracker, nomes de guildas e comportamento do Node War. |
-| `/configure parties` | Platoons (grupos do jogo) e cargos de função: cargo do Discord, prioridade, exclusão de classe, tamanho, overflow e alvo. |
-| `/configure profiles` | Perfis de inscrição por tipo de evento — quais platoons e cargos de função cada layout de evento oferece. |
-| `/configure class` | Prioridades de classe/especialização e tipos de classe. Os limites são definidos no site. |
-| `/configure member` | Configuração individual de membro. |
-| `/configure scheduler` | Agendas de lembrete e automação. |
-| `/configure guildfilter` | Upload de arquivo de filtro personalizado do Guild Tracker. |
+| Comando | Quem | Uso |
+| --- | --- | --- |
+| `/configure server` | Oficial | Tipo de servidor, região, cargos, canais, Yap, tracker, nomes de guildas e comportamento da Node War. |
+| `/configure parties` | Oficial | Grupos (platoons) e cargos de função: cargo do Discord, prioridade, exclusão de classe, tamanho, overflow e alvo. |
+| `/configure profiles` | Oficial | Perfis de inscrição por tipo de evento — quais grupos e cargos de função cada layout de evento oferece. |
+| `/configure class` | Oficial | Prioridades de classe/especialização e tipos de classe. Os limites são definidos no site. |
+| `/configure member` | Oficial | Configuração individual de membro. |
+| `/configure scheduler` | Oficial | Agendas de lembrete e automação. |
+| `/configure guildfilter` | Oficial | Upload de arquivo de filtro personalizado do Guild Tracker. |
+| `/priority view` | Oficial | Visão geral paginada da prioridade por Family, Priority e Class, com os botões Member list, Config overview e Get CSV. Veja [Lista de Espera e Prioridade](/pt/events/waitlist-and-priority#verificando-a-prioridade). |
 
 ## Inscrições
 
@@ -52,13 +62,13 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 /signup list
 ```
 
-| Comando | Uso |
-| --- | --- |
-| `/signup nodewar` | Criar uma inscrição de Node War. |
-| `/signup gvg` | Criar uma inscrição de GvG ranqueado ou de treino. |
-| `/signup gleague` | Criar intervalos de tempo de inscrição de Guild League. |
-| `/signup custom` | Criar uma inscrição de evento personalizado. |
-| `/signup list` | Listar e gerenciar inscrições existentes. |
+| Comando | Quem | Uso |
+| --- | --- | --- |
+| `/signup nodewar` | Oficial | Criar uma inscrição de Node War. |
+| `/signup gvg` | Oficial | Criar uma inscrição de GvG ranqueado ou de treino. |
+| `/signup gleague` | Oficial | Criar intervalos de tempo de inscrição de Guild League. |
+| `/signup custom` | Oficial | Criar uma inscrição de evento personalizado. |
+| `/signup list` | Oficial | Listar e gerenciar inscrições existentes. |
 
 ## Presença
 
@@ -69,12 +79,12 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 /attendance export
 ```
 
-| Comando | Uso |
-| --- | --- |
-| `/attendance me` | Ver sua própria presença. |
-| `/attendance member` | Ver a presença de um membro. |
-| `/attendance overview` | Ver visão geral de presença do servidor. |
-| `/attendance export` | Exportar presença para CSV. |
+| Comando | Quem | Uso |
+| --- | --- | --- |
+| `/attendance me` | Membro | Ver sua própria presença. |
+| `/attendance member` | Oficial | Ver a presença de um membro. |
+| `/attendance overview` | Oficial | Ver visão geral de presença do servidor. |
+| `/attendance export` | Oficial | Exportar presença para CSV. |
 
 ## Membros
 
@@ -83,14 +93,16 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 /member view member:@Membro
 /member list sorting:gearscore
 /member missing
+/stats classes
 ```
 
-| Comando | Uso |
-| --- | --- |
-| `/member update` | Atualizar seus próprios detalhes de membro. |
-| `/member view` | Ver seu próprio equipamento e perfil. Oficiais podem ver qualquer membro. |
-| `/member list` | Listar membros ordenados por gearscore, classe ou guilda. |
-| `/member missing` | Mencionar ou listar membros que ainda não se registraram. |
+| Comando | Quem | Uso |
+| --- | --- | --- |
+| `/member update` | Membro | Atualizar seus próprios detalhes de membro. |
+| `/member view` | Membro | Ver seu próprio equipamento e perfil. Oficiais podem ver qualquer membro. |
+| `/member list` | Membro | Listar membros ordenados por gearscore, classe ou guilda. |
+| `/member missing` | Oficial | Mencionar ou listar membros que ainda não se registraram. |
+| `/stats classes` | Membro | Ver a distribuição de classes do seu servidor entre os membros registrados. |
 
 ## Pontuações
 
@@ -99,10 +111,10 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 /scores upload file:pontuacao.png
 ```
 
-| Comando | Uso |
-| --- | --- |
-| `/scores menu` | Abrir o menu de pontuações no Discord. |
-| `/scores upload` | Fazer upload de capturas de tela de pontuação de guerra do BDO. |
+| Comando | Quem | Uso |
+| --- | --- | --- |
+| `/scores menu` | Membro | Abrir o menu de pontuações no Discord. |
+| `/scores upload` | Membro | Fazer upload de pontuações de guerra do BDO: capturas de tela ou uma exportação `.csv`. |
 
 ## Guild Tracker
 
@@ -137,10 +149,10 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA.
 /yap
 ```
 
-| Comando | Uso |
-| --- | --- |
-| `/addyap` | Adicionar uma nova mensagem yap. |
-| `/yap` | Postar um yap aleatório. |
+| Comando | Quem | Uso |
+| --- | --- | --- |
+| `/addyap` | Membro | Adicionar uma nova mensagem yap. |
+| `/yap` | Membro | Postar um yap aleatório. |
 
 ## Comandos de Comunidade
 
@@ -153,7 +165,7 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA.
 
 | Comando | Uso |
 | --- | --- |
-| `/merc lf-signup` | Postar uma inscrição de looking-for-merc. |
+| `/merc lf-signup` | Postar uma mensagem de looking-for-merc (procura-se merc). |
 | `/verify post` | Postar uma mensagem de verificação. |
 | `/tierlist updates` | Ver ou anunciar atualizações de tierlist. |
 | `/tierlist retire-guild` | Retirar uma guilda das atualizações de tierlist no Discord. |
@@ -170,7 +182,16 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA.
 | --- | --- |
 | `/trial signup` | Reenviar a mensagem de inscrição de trial. |
 | `/trial configure` | Reconfigurar as configurações do Trial Server. |
-| `/trial end` | Encerrar um trial como aprovado, reprovado ou desistência, `reason` é obrigatório e `feedback` para o trialee é opcional. |
+| `/trial end` | Encerrar um trial como aprovado, reprovado ou desistência. `reason` é obrigatório e `feedback` para o trialee é opcional. |
+
+## Comandos de Mensagem
+
+Clique com o botão direito (ou toque e segure) em uma mensagem e abra **Apps**.
+
+| Comando | Servidores | Uso |
+| --- | --- | --- |
+| Yap, Add Yap, Delete Yap, Mute Yaps | Guild / Aliança, Comunidade | Veja [Yap](/pt/features/yap#menu-de-contexto-da-mensagem). |
+| Set Trial opening message | Trial Server | Veja [Servidores de Trial](/pt/features/trial-servers#mensagem-de-abertura-do-trial). |
 
 ## Links Rápidos do Site
 

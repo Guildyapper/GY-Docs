@@ -100,12 +100,15 @@ Read more in [Server Types](/getting-started/server-types).
 7. Choose the waitlist mode. Add a vacation channel if members should be able to register vacations.
 8. Choose what the Guild Tracker posts, and its channel.
 9. Go through the checklist and set up everything marked ⚠️.
-10. Ask your members to run `/member update` once, then post your first signup with `/signup nodewar`.
+10. Register yourself with `/member update`. A signup needs at least one registered member.
+11. Run `/signup nodewar` in the channel where your members should sign up. The signup is posted there.
+12. Give your members the member role and ask them to run `/member update` once. `/member missing` pings everyone who hasn't yet.
 
 ```text
 /setup
 /member update
 /signup nodewar
+/member missing
 ```
 
 ::: tip Default Platoons

@@ -32,7 +32,7 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 
 ## Set It Up Manually
 
-You can skip the wizard. Open **Management → Settings → Waitlist**, then **How signups fill (default)**.
+You can skip the wizard. Open **Management → Settings → Waitlist & Automation**, then **How signups fill (default)**.
 
 1. Set **Fill mode** to **Draft**, **When the draft runs** to **Automatic** and **Draft time** to 3 hours.
 2. Turn on **Instant confirm**, set the minimum priority and compare **Personal priority**.

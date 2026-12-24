@@ -45,7 +45,7 @@ The tabs do not line up one-to-one. The website splits Yap and Schedulers out in
 
 The General tab covers server identity:
 
-- Server type.
+- Server type. **Guild / Node War** here is the type that `/setup` calls **Guild / Alliance**.
 - Region.
 - Officer/admin role.
 - Member role.
@@ -66,6 +66,8 @@ The Guild tab covers:
 ```
 
 `{PARTY}` is the member's platoon (in-game party).
+
+The pattern needs `{FAMILY}`, otherwise many members get the same name. `/configure server` and the website reject a pattern without it, and the `/setup` checklist marks one with ⚠️.
 
 The **vacation channel** is where every vacation registration and cancellation is announced, whether it came from Discord or the website. Without it vacations still work — they simply are not announced. See [Vacations](/features/signups#vacations).
 

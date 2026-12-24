@@ -137,7 +137,7 @@ You can also set per-profile assignments from the roster member modal. Leaving t
 
 ## Class Priority On The Website
 
-The **Classes** tab does what `/configure class` does: add, change, and delete class/spec priorities and give them a type (DEFAULT, BSR, PA, SHAI). On the same tab you set [limits](/events/waitlist-and-priority#limits) on a class type, for example at most 4 Shai, and create class groups (Premium). **Reset class setup** deletes every class priority, sets every class back to its default type, and turns off limits on class types.
+The **Classes** tab does what `/configure class` does: add, change, and delete class/spec priorities and give them a type (DEFAULT, BSR, PA, SHAI). On the same tab you set [limits](/events/waitlist-and-priority#limits) on a class type, for example at most 4 Shai, and create class groups (Premium). **Reset class setup** deletes every class priority, sets every class back to its default type, and turns off limits on class types. It asks for confirmation first.
 
 ## Using A Profile On A Signup
 

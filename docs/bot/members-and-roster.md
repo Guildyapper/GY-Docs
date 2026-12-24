@@ -35,7 +35,7 @@ Members can update and view their own information. Officers can manage member da
 /configure member member:@Member
 ```
 
-`/configure member` also sets a member's platoon (in-game party) with `party`, forces a specific slot with `partyindex`, marks them a platoon lead with `leader`, and sets individual priority with `priority`. See [Assigning Members](/events/platoons#assigning-members) for the full parameter table.
+`/configure member` opens a panel where you set the member's platoon (in-game party), force a sub-platoon, mark them as a platoon lead, and set their personal priority. See [Assigning Members](/events/platoons#assigning-members) for every field.
 
 ## Member Profile Updates
 

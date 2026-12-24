@@ -32,7 +32,7 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 
 ## Set It Up Manually
 
-You can skip the wizard. Open **Management → Settings → Waitlist**, then **How signups fill (default)**.
+You can skip the wizard. Open **Management → Settings → Waitlist & Automation**, then **How signups fill (default)**.
 
 1. Set **Fill mode** to **Draft** and **When the draft runs** to **Manual**.
 2. Turn **Instant confirm**, **Show rank** and **Fair mode** off.

@@ -30,7 +30,7 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 
 ## Set It Up Manually
 
-You can skip the wizard. Open **Management → Settings → Waitlist**, then **How signups fill (default)**.
+You can skip the wizard. Open **Management → Settings → Waitlist & Automation**, then **How signups fill (default)**.
 
 1. Set **Fill mode** to **First come**.
 2. Set **Waitlist mode** to **Default**.

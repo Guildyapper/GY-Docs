@@ -48,6 +48,8 @@ Members can view their own attendance. Officers/admins can view member and serve
 | `/attendance overview` | Get an overview of the servers Attendance. |
 | `/attendance export` | Export Attendance to CSV. |
 
+The overview can be posted publicly, but its export button works for officers only.
+
 Useful options:
 
 | Option | Used on | Meaning |

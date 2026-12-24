@@ -13,6 +13,10 @@ GuildYapper changes its available commands based on the server type selected dur
 
 ## Guild / Alliance
 
+::: info Two Names, One Type
+`/setup` calls this type **Guild / Alliance**. `/configure server` and the website call the same type **Guild / Node War**.
+:::
+
 Use this for a guild or alliance Discord that runs events and manages a member roster.
 
 ### What It Unlocks
@@ -70,7 +74,7 @@ Use this only for a dedicated trial Discord.
 - Trial signup message.
 - Private trial channels for applicants.
 - Trial history.
-- Trial end flow with passed/failed outcomes.
+- Trial end flow with passed, failed or withdrawn outcomes.
 - Player and guild lookup commands.
 
 ### What Setup Creates

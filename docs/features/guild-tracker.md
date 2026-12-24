@@ -70,7 +70,7 @@ Tracker posting is configured in `/configure server`.
 
 | Setting | Meaning |
 | --- | --- |
-| All | Posts broader tracker updates. |
+| All Updates | Posts updates about all tracked guilds. |
 | PvP only | Only posts updates about PvP guilds. |
 | Node War only | Only posts updates about Node War guilds. |
 | Disabled | Keeps tracker commands available but stops update posting. |
@@ -83,7 +83,7 @@ Use a custom filter when your server only cares about a specific list of guilds.
 /configure guildfilter file:guilds.txt
 ```
 
-The uploaded file should contain guild names, one per line.
+Only officers can use this command. The uploaded file should contain guild names, one per line.
 
 ::: info Filter Limits
 Keep custom tracker filters to up to 30 guild names. Guilds not already in the tracker list should be added first with `/guild add`.
