@@ -16,8 +16,8 @@ A preset is a ready-made set of server defaults for how signups fill. Instead of
 
 Click **Set up signups** in one of two places:
 
-- **Management → Server settings → Waitlist**, in the header of **How signups fill (default)**.
-- **Management → Signup Profiles**, in the page header.
+- **Management → Settings → Waitlist**, in the header of **How signups fill (default)**.
+- **Management → Profiles**, in the page header.
 
 Both open the same dialog. You need to be an officer.
 

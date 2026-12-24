@@ -85,9 +85,6 @@ Os comandos do Guild Tracker não são suportados para as regiões de servidor R
 Servidores de comunidade podem usar ferramentas de coordenação pública.
 
 ```text
-/recruiting register guildname:Exemplo dc-server-link:https://discord.gg/exemplo gs-requirement:700
-/recruiting update
-/recruiting remove
 /merc lf-signup
 /verify post
 /tierlist updates announce:false

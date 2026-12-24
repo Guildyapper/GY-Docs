@@ -35,7 +35,7 @@ Use a barra lateral para navegar pelo restante. No celular, abra-a pelo botão d
 | Roster | Perfis de membros, equipamento, classe/especialização, guilda, etiquetas de cargo, atribuições de grupo, prioridades, histórico de presença e snapshots de pontuação. |
 | Pontuações | Envios de capturas de tela OCR do BDO, envios do Ikusa, menus de pontuação, estatísticas pessoais, detalhamentos por aliança/guilda e filtros de classe. |
 | Rastreamento | Pesquisa de guildas e jogadores, consistência de guilda, listas públicas de guildas, tierlists, popularidade de classes, desempenho de classes e páginas de Guerras de Guilda. |
-| Comunidade | Mensagens Yap, posts de recrutamento, posts de inscrição de merc, posts de verificação e fluxos do Trial Server. |
+| Comunidade | Mensagens Yap, anúncios de merc e o Merc Board no site, páginas públicas de guilda, posts de verificação e fluxos do Trial Server. |
 | Premium | Automação de agendadores, revisões de VOD, proteções de presença, perfis de inscrição personalizados e personalização do perfil do bot. |
 
 ::: tip Os Comandos Dependem do Tipo de Servidor

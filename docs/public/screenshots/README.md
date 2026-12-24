@@ -37,13 +37,10 @@ Example usage:
 />
 ```
 
-For simple placeholders while drafting docs, use:
+While a screenshot is still missing, leave a comment instead of a placeholder box, so readers do not see it:
 
 ```html
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Suggested path: `/screenshots/signups/signup-management.webp`
-</div>
+<!-- Screenshot wanted: signup management view. Suggested path: /screenshots/signups/signup-management.webp -->
 ```
 
 ## Sizing

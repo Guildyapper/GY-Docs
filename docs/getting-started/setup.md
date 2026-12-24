@@ -36,11 +36,7 @@ GuildYapper stores the information users and officers directly provide for the p
 
 Read Discord's explanation here: [What are Privileged Intents?](https://support-dev.discord.com/hc/en-us/articles/4404772028055-Message-Content-Privileged-Intent-FAQ)
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the first `/setup` screen here.
-  Suggested path: `/screenshots/setup/setup-start.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the first /setup screen here. Suggested path: /screenshots/setup/setup-start.webp -->
 
 ## What Setup Does
 
@@ -88,7 +84,7 @@ Guild Tracker commands are available for EU, NA, and SA. RU, MENA, SEA, KR, and 
 | Server type | Choose it when | Main tools |
 | --- | --- | --- |
 | Guild / Alliance | Your Discord runs Node War, GvG, Guild League, or other guild events. | Signups, attendance, roster, platoons (in-game parties), Guild Tracker, Yap, scores. |
-| Community | Your Discord is a public or community hub rather than one guild roster. | Guild Tracker, recruiting, merc posts, verification, tierlist updates, Yap. |
+| Community | Your Discord is a public or community hub rather than one guild roster. | Guild Tracker, merc posts, verification, tierlist updates, Yap. |
 | Trial Server | You want a dedicated Discord for trial applicants. | Trial signup, automatic channels, trial history, trial ending flow. |
 
 Read more in [Server Types](/getting-started/server-types).
@@ -116,11 +112,7 @@ Read more in [Server Types](/getting-started/server-types).
 Guild / Alliance setup creates starter Node War platoons such as Main, Defense, and Flex. You can adjust these later with `/configure parties`.
 :::
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the completed setup summary or `/configure server` overview.
-  Suggested path: `/screenshots/setup/setup-complete.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the completed setup summary or /configure server overview. Suggested path: /screenshots/setup/setup-complete.webp -->
 
 ## After Setup
 

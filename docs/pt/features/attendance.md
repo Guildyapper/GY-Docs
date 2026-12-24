@@ -56,13 +56,22 @@ A presença é mostrada dentro das ferramentas de inscrição e roster:
 
 - Visualização detalhada da inscrição: estados de presença atuais e visualização de grupos.
 - Card de detalhes do membro: detalhamento de presença e histórico recente.
-- Página de roster: resumos de presença entre membros.
+- Página de roster: resumos de presença entre membros, além das abas **Weekdays** e **Date log**.
+- **Profile → Servers**: seu próprio histórico de presença.
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela de um detalhamento de presença de membro.
-  Caminho sugerido: `/screenshots/attendance/member-breakdown.webp`
-</div>
+### Quem Falta em Quais Dias
+
+Os oficiais têm três abas na página [Roster](https://guildyapper.com/management/roster):
+
+| Aba | O que mostra |
+| --- | --- |
+| Members | O roster, com etiquetas de presença como reliable ou dropped off. |
+| Weekdays | Uma linha por membro com a taxa de inscrição por dia da semana, para ver quem pula certos dias ou só aparece no siege. |
+| Date log | Uma linha por membro e uma coluna por noite de guerra. |
+
+As duas visões de presença seguem a busca e os filtros do roster e podem ser exportadas em CSV.
+
+<!-- Screenshot wanted: Adicione uma captura de tela de um detalhamento de presença de membro. Caminho sugerido: /screenshots/attendance/member-breakdown.webp -->
 
 ## Atualizações Manuais de Presença
 

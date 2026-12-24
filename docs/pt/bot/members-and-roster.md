@@ -53,11 +53,12 @@ Os dados típicos de perfil incluem:
 A [página de Perfil](https://guildyapper.com/profile) geralmente é mais fácil para uma limpeza completa do perfil porque tem mais espaço do que um modal do Discord.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da página de perfil.
-  Caminho sugerido: `/screenshots/members/profile-page.webp`
-</div>
+<ScreenshotFigure
+  src="/screenshots/members/profile-page.webp"
+  alt="Página de perfil do membro"
+  caption="A página de perfil no site."
+  maxWidth="900px"
+/>
 
 ## Listando Membros
 
@@ -74,6 +75,8 @@ Você pode filtrar por guilda se o seu servidor tiver vários nomes de guildas c
 ```text
 /member list sorting:gearscore guild-filter:ExemploGuilda
 ```
+
+Use `/member view member:@Membro` para ver o equipamento e o perfil de um membro. Membros só podem ver a si mesmos; oficiais podem ver qualquer um.
 
 ## Encontrando Registros Ausentes
 
@@ -102,11 +105,14 @@ Os oficiais podem revisar:
 - Snapshots de pontuação.
 - Histórico de presença recente.
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da lista de roster e do modal de detalhes do membro.
-  Caminho sugerido: `/screenshots/members/roster-detail.webp`
-</div>
+As abas **Weekdays** e **Date log** mostram quem se inscreve em quais noites de guerra. Veja [Presença](/pt/features/attendance#quem-falta-em-quais-dias).
+
+<ScreenshotFigure
+  src="/screenshots/members/roster-detail.webp"
+  alt="Roster com os detalhes de um membro"
+  caption="O roster e os detalhes de um membro."
+  maxWidth="900px"
+/>
 
 ## Problemas Comuns
 

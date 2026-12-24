@@ -39,11 +39,7 @@ A tela de configuração do servidor tem várias abas.
 | Guild | Nomes das guildas, canal de férias, canal de atualização de perfil, modo de renomeação. |
 | Nodewar | Canal de voz do Node War, modo de ordenação de inscrição, modo de lista de espera, valores visíveis de inscrição, modo justo de lista de espera, notificações de movimentação, troca de grupos. |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do `/configure server`.
-  Caminho sugerido: `/screenshots/configuration/server-config.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do /configure server. Caminho sugerido: /screenshots/configuration/server-config.webp -->
 
 ## Configurações do Yap
 
@@ -54,7 +50,8 @@ A configuração do servidor pode ativar ou desativar o Yap, bloquear todas as m
 A aba do tracker permite que você decida o que o GuildYapper posta:
 
 - Todas as atualizações de guildas rastreadas.
-- Atualizações focadas em PvP.
+- Apenas guildas PvP.
+- Apenas guildas de Node War.
 - Postagem do tracker desativada.
 
 Você também pode usar um filtro de guilda personalizado para que apenas as guildas rastreadas selecionadas sejam postadas.
@@ -87,7 +84,7 @@ As configurações de Node War incluem:
 /configure class
 ```
 
-A configuração de classe permite que os oficiais definam prioridades de classe/especialização e limites de tipo de classe. Essas prioridades podem afetar a ordenação das inscrições, decisões da lista de espera e composição dos grupos.
+A configuração de classe permite que os oficiais definam prioridades de classe/especialização e tipos de classe. Os limites (por exemplo, no máximo 4 Shai) são definidos no site; veja [Limites](/pt/features/parties-and-waitlist#limites). Essas prioridades podem afetar a ordenação das inscrições, decisões da lista de espera e composição dos grupos.
 
 ::: tip Prioridade de Classe é uma Ferramenta de Planejamento
 Use-a para expressar o que sua composição precisa, não como um julgamento permanente dos membros. Mantenha as prioridades compreensíveis para os oficiais.

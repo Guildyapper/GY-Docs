@@ -85,7 +85,7 @@ You can filter by guild if your server has multiple guild names configured.
 /member list sorting:gearscore guild-filter:ExampleGuild
 ```
 
-Use `/member view member:@Member` ("View user's gear") to look up one member's gear and profile info directly.
+Use `/member view member:@Member` ("View user's gear") to look up one member's gear and profile info directly. Members can only view themselves; officers can view anyone.
 
 ## Class Distribution
 
@@ -124,6 +124,8 @@ Officers can review, per member:
 - Attendance bars by state.
 - A score snapshot that identifies its source (Ikusa or BDO OCR).
 - Recent signups.
+
+The **Weekdays** and **Date log** tabs show who signs up on which war nights. See [Attendance](/features/attendance#who-skips-which-days).
 
 This is the same member details panel used by the [Platoon Builder](/events/platoon-builder#member-details).
 

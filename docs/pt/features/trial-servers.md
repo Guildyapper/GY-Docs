@@ -52,11 +52,7 @@ A configuração de trial cria vários canais, cargos, categorias e permissões.
 | Canal de voz | `GroupFights-1` |
 | Canal de voz | `GroupFights-2` |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da estrutura gerada do Trial Server.
-  Caminho sugerido: `/screenshots/trials/generated-structure.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela da estrutura gerada do Trial Server. Caminho sugerido: /screenshots/trials/generated-structure.webp -->
 
 ## Mensagem de Inscrição de Trial
 
@@ -133,12 +129,12 @@ Os trialees veem seus próprios trials no site em **My trial** (`/trials`): o st
 
 ## Encerrando um Trial
 
-Use o quadro ou `/trial end` no Discord.
+Use o quadro ou `/trial end` no Discord. No Discord, `result`, `reason` e `trialee` são obrigatórios e `feedback` é opcional.
 
 ```text
 /trial end result:passed reason:Forte desempenho trialee:NomeDeFamília
 /trial end result:failed reason:Não atendeu aos requisitos trialee:NomeDeFamília feedback:Trabalhe o posicionamento
-/trial end result:withdrawn trialee:NomeDeFamília
+/trial end result:withdrawn reason:Saiu do trial trialee:NomeDeFamília
 ```
 
 Quando um trial termina, o GuildYapper registra o resultado, posta o desfecho, renomeia o canal com `-passed`, `-failed` ou `-withdrawn` e move o canal para uma categoria de Archive. Se necessário, cria outra categoria de Archive quando a atual estiver cheia.

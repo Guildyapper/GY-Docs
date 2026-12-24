@@ -67,11 +67,7 @@ Right-click (or long-press) a message and open **Apps** for four yap actions:
 | Delete Yap | Removes a yap, with buttons to delete it or blacklist it, and logs the action to the log channel. |
 | Mute Yaps | Stops the bot from mentioning you when someone yaps on your messages — the only control an annoyed member has. |
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of a yap message in Discord.
-  Suggested path: `/screenshots/yap/yap-message.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of a yap message in Discord. Suggested path: /screenshots/yap/yap-message.webp -->
 
 ## Common Issues
 

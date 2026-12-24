@@ -51,11 +51,7 @@ O cooldown padrão do yap é de 3 minutos. Os oficiais podem definir um cooldown
 As menções de cargo são bloqueadas por padrão. Se sua comunidade continua tentando adicionar yaps barulhentos, ative a configuração que bloqueia todas as menções.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela de uma mensagem yap no Discord.
-  Caminho sugerido: `/screenshots/yap/yap-message.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela de uma mensagem yap no Discord. Caminho sugerido: /screenshots/yap/yap-message.webp -->
 
 ## Problemas Comuns
 

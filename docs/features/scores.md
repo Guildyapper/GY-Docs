@@ -102,7 +102,7 @@ Common BDO score fields include kills, deaths, damage, damage taken, CCs, fort d
 Ikusa uploads use log data from the Ikusa logger. They can provide alliance-wide combat detail, enemy alliance/guild breakdowns, killfeed context, killstreaks, and class/player relationships.
 
 ::: info Two Score Sources
-GuildYapper keeps BDO OCR and Ikusa as separate score sources. The website lets you switch between them where both are available.
+GuildYapper keeps BDO OCR and Ikusa as separate score sources. A war that has both is still one war on the website.
 :::
 
 ## Threat
@@ -150,7 +150,7 @@ Personal stats surface through `/member view` ("View user's gear") and the perso
 
 ## Server Score Stats
 
-The [Scores Management](https://guildyapper.com/management/scores) page has **Stats**, **IKUSA**, and **BDO OCR** tabs, with filters by source, class, and period.
+The [Scores Management](https://guildyapper.com/management/scores) page has two tabs: **Wars**, which lists each war once with whatever was uploaded for it, and **Stats**, with filters.
 
 The Stats tab includes:
 
@@ -171,7 +171,7 @@ Each score session has its own link, keyed by source and public identifier, so i
 <ScreenshotFigure
   src="/screenshots/scores/session-detail.webp"
   alt="Scores Management list of Ikusa sessions with results and matchups"
-  caption="Scores Management lists every session with result, matchups, kills, deaths and K/D."
+  caption="Scores Management lists your wars with result, matchups, kills, deaths and K/D."
   maxWidth="900px"
 />
 

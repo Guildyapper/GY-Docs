@@ -47,8 +47,7 @@ Use this for a public community Discord, regional hub, or BDO PvP community serv
 ### What It Unlocks
 
 - Guild Tracker lookup.
-- Recruiting browser commands.
-- Merc signup post commands.
+- Merc signup posts. See [Mercs And Verify](/features/community-tools).
 - Verification message posting.
 - Tierlist update tools.
 - Yap.
@@ -90,11 +89,7 @@ Trial Server setup creates:
 Trial Server setup creates roles, channels, categories, permissions, and an invite. Use it on a new dedicated Discord whenever possible, and prefer the default bot invite instead of the minimal-permission invite.
 :::
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the generated Trial Server channel layout.
-  Suggested path: `/screenshots/trials/trial-server-layout.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the generated Trial Server channel layout. Suggested path: /screenshots/trials/trial-server-layout.webp -->
 
 ## Changing Server Type Later
 

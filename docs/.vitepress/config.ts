@@ -65,7 +65,7 @@ const enSidebar = [
     text: "Community",
     items: [
       { text: "Yap", link: "/features/yap" },
-      { text: "Recruiting, Mercs, Verify", link: "/features/community-tools" },
+      { text: "Mercs and Verify", link: "/features/community-tools" },
       { text: "Trial Servers", link: "/features/trial-servers" },
       { text: "Guild Pages", link: "/features/guild-pages" },
     ],
@@ -120,7 +120,7 @@ const ptSidebar = [
     text: "Ferramentas da Comunidade",
     items: [
       { text: "Yap", link: "/pt/features/yap" },
-      { text: "Recrutamento, Mercs, Verificação", link: "/pt/features/community-tools" },
+      { text: "Mercs e Verificação", link: "/pt/features/community-tools" },
       { text: "Servidores de Trial", link: "/pt/features/trial-servers" },
     ],
   },
@@ -138,6 +138,8 @@ export default defineConfig({
   description: "User guides for setting up and running GuildYapper.",
   cleanUrls: true,
   lastUpdated: true,
+  // Contributor notes next to the static assets, not a docs page.
+  srcExclude: ["public/**"],
   sitemap: {
     hostname: "https://docs.guildyapper.com",
   },
@@ -180,6 +182,8 @@ export default defineConfig({
   themeConfig: {
     siteTitle: "GuildYapper Docs",
     logo: "/favicon.ico",
+    // Most pages exist in one language only: switching language goes to that language's start page.
+    i18nRouting: false,
     search: {
       provider: "local",
     },

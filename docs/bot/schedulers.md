@@ -35,7 +35,7 @@ Ping undecided members and ping missing registrations are available without Prem
 | Scheduler | Free/Premium | What it does |
 | --- | --- | --- |
 | Ping undecided members | Free | Pings members still marked undecided on a signup at up to three reminder times. Premium allows eight and can also DM members who stay undecided. See [Undecided Reminders](#undecided-reminders). |
-| Ping missing Bot registrations | Free | Runs `/member missing` in a selected channel on Sundays before Node War time. |
+| Ping missing Bot registrations | Free | Runs `/member missing` in a selected channel on Sundays at 18:00 (server region time). |
 | Automatically post Node War signups | Premium | Posts signups on selected days and channels with default caps and lead time. |
 | Close Node War signups | Premium | Closes signups a set time after Node War time (for example 2h or 45m), with options for channel cleanup and default result. |
 | Nodewar announcement | Premium | Sends a pre-war reminder in signup channels, mentions members marked as Can, has a button for the class composition, and shows the roster picture (can be turned off). |

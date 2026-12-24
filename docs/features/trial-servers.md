@@ -56,11 +56,7 @@ Trial setup creates several channels, roles, categories, and permissions. Do not
 | Voice channel | `GroupFights-1` |
 | Voice channel | `GroupFights-2` |
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the generated Trial Server structure.
-  Suggested path: `/screenshots/trials/generated-structure.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the generated Trial Server structure. Suggested path: /screenshots/trials/generated-structure.webp -->
 
 ## Trial Signup Message
 
@@ -137,12 +133,12 @@ Trialees see their own trials on the website under **My trial** (`/trials`): the
 
 ## Ending A Trial
 
-Use the board, or `/trial end` in Discord.
+Use the board, or `/trial end` in Discord. In Discord, `result`, `reason` and `trialee` are required and `feedback` is optional.
 
 ```text
 /trial end result:passed reason:Strong performance trialee:FamilyName
 /trial end result:failed reason:Did not meet requirements trialee:FamilyName feedback:Work on positioning
-/trial end result:withdrawn trialee:FamilyName
+/trial end result:withdrawn reason:Left the trial trialee:FamilyName
 ```
 
 When a trial ends, GuildYapper records the result, posts the outcome, renames the channel with `-passed`, `-failed` or `-withdrawn`, and moves the channel into an Archive category. If needed, it creates another Archive category when the current one is full.

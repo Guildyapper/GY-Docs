@@ -43,8 +43,7 @@ Use para um Discord de comunidade pública, hub regional ou servidor de comunida
 ### O que Desbloqueia
 
 - Pesquisa do Guild Tracker.
-- Comandos do navegador de recrutamento.
-- Comandos de post de inscrição de merc.
+- Posts de inscrição de merc. Veja [Mercs e Verificação](/pt/features/community-tools).
 - Postagem de mensagem de verificação.
 - Ferramentas de atualização de tierlist.
 - Yap.
@@ -86,11 +85,7 @@ A configuração do Trial Server cria:
 A configuração do Trial Server cria cargos, canais, categorias, permissões e um convite. Use-a em um Discord dedicado novo sempre que possível, e prefira o convite padrão do bot em vez do convite com permissões mínimas.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do layout de canais do Trial Server gerado.
-  Caminho sugerido: `/screenshots/trials/trial-server-layout.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do layout de canais do Trial Server gerado. Caminho sugerido: /screenshots/trials/trial-server-layout.webp -->
 
 ## Alterando o Tipo de Servidor Depois
 

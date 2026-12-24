@@ -17,7 +17,7 @@ O Guild Tracker ajuda as comunidades a acompanhar a composição das guildas, hi
 - Mostra informações de consistência da guilda.
 - Mostra histórico de jogadores e perfis de jogadores.
 - Pode postar atualizações do tracker em um canal do Discord configurado.
-- Alimenta as páginas públicas do Guild Tracker no site.
+- Alimenta as páginas do Guild Tracker no site (é preciso entrar com Discord).
 
 ## Quem Pode Usar
 
@@ -47,13 +47,14 @@ Os comandos do Guild Tracker não são suportados para as regiões de servidor R
 
 ## Tipos de Atualização do Tracker
 
-A postagem do tracker é configurada em `/configure server`.
+A postagem do tracker é configurada em `/configure server`. O bot posta todos os dias às **18:00 no fuso horário da região do servidor**.
 
 | Configuração | Significado |
 | --- | --- |
-| Todos | Posta atualizações mais amplas do tracker. |
-| Apenas PvP | Limita a postagem do tracker ao rastreamento focado em PvP. |
-| Desabilitado | Mantém os comandos do tracker disponíveis mas para a postagem de atualizações. |
+| All Updates | Posta atualizações de todas as guildas rastreadas. |
+| PvP only | Posta apenas atualizações de guildas PvP. |
+| Node War only | Posta apenas atualizações de guildas de Node War. |
+| Disabled | Mantém os comandos do tracker disponíveis mas para a postagem de atualizações. |
 
 ## Filtro de Guilda Personalizado
 
@@ -77,11 +78,7 @@ O site fornece visualizações maiores para os dados do tracker:
 - [Guildas](https://guildyapper.com/guild-tracker/guilds): lista de guildas pesquisável e detalhes.
 - [Jogadores](https://guildyapper.com/guild-tracker/players): lista de jogadores pesquisável e detalhes.
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do painel do Guild Tracker.
-  Caminho sugerido: `/screenshots/guild-tracker/dashboard.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do painel do Guild Tracker. Caminho sugerido: /screenshots/guild-tracker/dashboard.webp -->
 
 ## Problemas Comuns
 

@@ -10,7 +10,10 @@ O Premium desbloqueia automação avançada e personalização para um servidor 
 
 O Premium desbloqueia:
 
-- Automação avançada de agendadores.
+- Automação avançada de agendadores, incluindo até 8 lembretes para indecisos e DMs atrasadas.
+- Perfis de inscrição personalizados, cargos de função e [limites](/pt/features/parties-and-waitlist#limites) sem teto, grupos de classes e limites por perfil.
+- War Map: mapas compartilhados do servidor e até 25 mapas pessoais por membro.
+- Sem anúncios de parceiros para membros logados.
 - Personalização de inscrições através da configuração de membros.
 - Opções de perfil personalizado do bot.
 - Utilitários de mensagem direta.
@@ -71,11 +74,7 @@ O Premium desbloqueia auxiliares de mensagem direta para fluxos como DMs de movi
 O Premium ativa o recurso no lado do bot, mas os usuários do Discord ainda podem bloquear DMs ou ter configurações de privacidade que impedem a entrega.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da mensagem de status do `/premium`.
-  Caminho sugerido: `/screenshots/premium/premium-status.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela da mensagem de status do /premium. Caminho sugerido: /screenshots/premium/premium-status.webp -->
 
 ## Trial de 30 Dias
 

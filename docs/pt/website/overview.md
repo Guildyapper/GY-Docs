@@ -12,7 +12,7 @@ O site é o lado de painel maior do GuildYapper. O Discord é melhor para açõe
 </div>
 
 ::: info Login
-Páginas que mostram seu servidor, roster, perfil ou dados de gerenciamento exigem login com Discord — e o Guild Tracker também. Tierlists, estatísticas de classe, streams, Guild Wars, Arena of Solare e as páginas de Guild League são públicas e podem ser navegadas sem conta.
+Páginas que mostram seu servidor, roster, perfil ou dados de gerenciamento exigem login com Discord, assim como o Guild Tracker e o Merc Board. Tierlists, estatísticas de classe, streams, Guild Wars, Arena of Solare e as páginas de Guild League são públicas e podem ser navegadas sem conta.
 :::
 
 ## Principais Áreas do Site
@@ -22,7 +22,7 @@ Páginas que mostram seu servidor, roster, perfil ou dados de gerenciamento exig
 | Perfil | [Abrir](https://guildyapper.com/profile) | Atualize seu próprio nome de família, equipamento, classe/especialização, link do Garmoth e detalhes do perfil. |
 | Inscrições | [Abrir](https://guildyapper.com/management/signups) | Navegue pelas inscrições, abra um evento, gerencie presença, atribua grupos e revise detalhes de membros. |
 | Roster | [Abrir](https://guildyapper.com/management/roster) | Visualize e gerencie membros, prioridades, classes, grupos, resumos de presença e snapshots de pontuação. |
-| Gerenciamento de Pontuações | [Abrir](https://guildyapper.com/management/scores) | Faça upload e gerencie sessões de pontuação Ikusa ou BDO OCR para o seu servidor. |
+| Gerenciamento de Pontuações | [Abrir](https://guildyapper.com/management/scores) | Faça upload e gerencie as guerras do seu servidor (Ikusa e BDO OCR). |
 | Pontuações Pessoais | [Abrir](https://guildyapper.com/scores) | Navegue pelos seus próprios uploads, favoritos, sessões e estatísticas pessoais. |
 | Guild Tracker | [Abrir](https://guildyapper.com/guild-tracker/dashboard) | Navegue por guildas rastreadas, jogadores, movimentação e visualizações do painel. |
 | Guerras de Guildas | [Abrir](https://guildyapper.com/guildwars) | Navegue pelos GvGs ranqueados futuros e passados além das visualizações de ranking. |
@@ -33,11 +33,7 @@ Páginas que mostram seu servidor, roster, perfil ou dados de gerenciamento exig
 | Popularidade de Classes | [Abrir](https://guildyapper.com/class-statistics) | Veja a população de classes e tendências de inscrição. |
 | Desempenho de Classes | [Abrir](https://guildyapper.com/class-performance) | Compare o desempenho de classes a partir de dados de pontuação e combate. |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da navegação do site.
-  Caminho sugerido: `/screenshots/website/navigation.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela da navegação do site. Caminho sugerido: /screenshots/website/navigation.webp -->
 
 ## O que os Oficiais Geralmente Usam
 
@@ -51,7 +47,7 @@ Páginas que mostram seu servidor, roster, perfil ou dados de gerenciamento exig
 
 1. [Perfil](https://guildyapper.com/profile) para manter suas próprias informações atualizadas.
 2. [Pontuações Pessoais](https://guildyapper.com/scores) para revisar uploads, favoritos e estatísticas.
-3. [Inscrições](https://guildyapper.com/management/signups) quando os oficiais querem que os membros inspecionem os detalhes do evento no site.
+3. **Profile → Servers** para ver a própria presença e registrar férias. A página Signups do site é para oficiais; os membros respondem às inscrições no Discord.
 
 ::: tip Discord e Site Ficam Conectados
 As inscrições criadas no Discord aparecem no site. Edições de presença e grupos no site podem atualizar os mesmos dados de inscrição usados pelo bot.

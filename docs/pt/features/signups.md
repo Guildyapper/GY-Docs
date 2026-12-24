@@ -108,39 +108,46 @@ Os oficiais podem usar o menu de gerenciamento da inscrição e `/signup list`.
 /signup list
 ```
 
-As ações de gerenciamento comuns incluem:
+O menu **Officer actions** abaixo da mensagem de inscrição tem:
 
-- Atualizar mensagem.
-- Pingar participantes.
-- Atualizar limites de presença.
-- Atualizar detalhes da inscrição.
-- Mover participantes entre estados de presença.
-- Pingar membros não no canal de voz.
-- Enviar DM aos membros selecionados.
-- Gerenciar voluntários.
-- Reverter excesso de confirmados para a lista de espera.
-- Definir resultado e fechar.
-- Abrir ou fechar a inscrição.
-- Limpar o canal.
-- Cancelar evento.
-- Exportar presença.
-- Ver gráficos de distribuição de classe, gearscore ou guilda.
+| Ação | O que faz |
+| --- | --- |
+| Refresh message | Redesenha a mensagem de inscrição. |
+| Run draft now | Apenas em uma [inscrição draft](/features/draft) (em inglês) que ainda não rodou. |
+| Ping participants | Pinga os membros que você escolher pelo estado. |
+| Update attendance limits / Update details | Altera vagas, servidor, informações e afins. |
+| Ping members not in voice | Pinga quem se inscreveu mas não está no canal de voz. |
+| Move participants | Altera a presença de um ou mais membros. |
+| Post roster | Posta no canal, em imagem, quem está dentro. |
+| DM selected members | Envia mensagem direta aos membros. |
+| Manage volunteers | Redefine as atribuições de voluntários. |
+| Move extra members to waitlist | Membros acima do limite voltam para a lista de espera. |
+| Set result and close | Define o resultado e fecha a inscrição. |
+| Close signup / Open signup | Para ou permite novas respostas. |
+| Enable / Disable streak protection | Decide se esta inscrição conta para a sequência de lista de espera do modo justo. |
+| Clear channel | Exclui as mensagens abaixo da inscrição. |
+| Cancel event | Cancela o evento. |
+| Export attendance | Envia a presença em um arquivo CSV. |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela de uma inscrição ativa com opções de gerenciamento.
-  Caminho sugerido: `/screenshots/signups/signup-management.webp`
-</div>
+Um menu **Charts** mostra classes e especializações, distribuição de gearscore e presença por guilda.
+
+<ScreenshotFigure
+  src="/screenshots/signups/signup-management.webp"
+  alt="Inscrição no Discord com as opções de gerenciamento"
+  caption="Gerenciamento de uma inscrição."
+  maxWidth="900px"
+/>
 
 ## Gerenciamento de Inscrições no Site
 
-Abra [Inscrições no Site](https://guildyapper.com/management/signups) para uma visualização maior dos eventos. Os oficiais podem navegar pelas inscrições, abrir um evento, inspecionar participantes, atualizar presença, mover membros e trabalhar com atribuições de grupos.
+Abra [Inscrições no Site](https://guildyapper.com/management/signups) para uma visualização maior dos eventos. A página é para oficiais, que podem navegar pelas inscrições, abrir um evento, inspecionar participantes, atualizar presença, mover membros e trabalhar com atribuições de grupos.
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da visualização detalhada da inscrição no site.
-  Caminho sugerido: `/screenshots/signups/website-signup-detail.webp`
-</div>
+<ScreenshotFigure
+  src="/screenshots/signups/website-signup-detail.webp"
+  alt="Detalhes de uma inscrição no site"
+  caption="A inscrição no site."
+  maxWidth="900px"
+/>
 
 ## Problemas Comuns
 

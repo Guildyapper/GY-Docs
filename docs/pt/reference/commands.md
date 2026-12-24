@@ -35,9 +35,9 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 | Comando | Uso |
 | --- | --- |
 | `/configure server` | Tipo de servidor, região, cargos, canais, Yap, tracker, nomes de guildas e comportamento do Node War. |
-| `/configure parties` | Platoons (grupos do jogo) e cargos de função: cargo do Discord, prioridade, limite, redução, exclusão de classe, tamanho, overflow e alvo. |
+| `/configure parties` | Platoons (grupos do jogo) e cargos de função: cargo do Discord, prioridade, exclusão de classe, tamanho, overflow e alvo. |
 | `/configure profiles` | Perfis de inscrição por tipo de evento — quais platoons e cargos de função cada layout de evento oferece. |
-| `/configure class` | Prioridades de classe/especialização e limites de prioridade de tipo de classe. |
+| `/configure class` | Prioridades de classe/especialização e tipos de classe. Os limites são definidos no site. |
 | `/configure member` | Configuração individual de membro. |
 | `/configure scheduler` | Agendas de lembrete e automação. |
 | `/configure guildfilter` | Upload de arquivo de filtro personalizado do Guild Tracker. |
@@ -88,7 +88,7 @@ Os modos Guild / Aliança, Comunidade e Trial Server não compartilham exatament
 | Comando | Uso |
 | --- | --- |
 | `/member update` | Atualizar seus próprios detalhes de membro. |
-| `/member view` | Ver as informações de equipamento/perfil de um membro. |
+| `/member view` | Ver seu próprio equipamento e perfil. Oficiais podem ver qualquer membro. |
 | `/member list` | Listar membros ordenados por gearscore, classe ou guilda. |
 | `/member missing` | Mencionar ou listar membros que ainda não se registraram. |
 
@@ -145,9 +145,6 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA.
 ## Comandos de Comunidade
 
 ```text
-/recruiting register guildname:Exemplo dc-server-link:https://discord.gg/exemplo gs-requirement:700
-/recruiting update
-/recruiting remove
 /merc lf-signup
 /verify post
 /tierlist updates announce:false
@@ -156,9 +153,6 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA.
 
 | Comando | Uso |
 | --- | --- |
-| `/recruiting register` | Registrar uma guilda no navegador de recrutamento. |
-| `/recruiting update` | Atualizar sua entrada de recrutamento da guilda. |
-| `/recruiting remove` | Remover sua entrada de recrutamento da guilda. |
 | `/merc lf-signup` | Postar uma inscrição de looking-for-merc. |
 | `/verify post` | Postar uma mensagem de verificação. |
 | `/tierlist updates` | Ver ou anunciar atualizações de tierlist. |
@@ -176,7 +170,7 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA.
 | --- | --- |
 | `/trial signup` | Reenviar a mensagem de inscrição de trial. |
 | `/trial configure` | Reconfigurar as configurações do Trial Server. |
-| `/trial end` | Encerrar um trial como aprovado, reprovado ou desistência, com motivo e feedback opcionais para o trialee. |
+| `/trial end` | Encerrar um trial como aprovado, reprovado ou desistência, `reason` é obrigatório e `feedback` para o trialee é opcional. |
 
 ## Links Rápidos do Site
 

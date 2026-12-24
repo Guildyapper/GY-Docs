@@ -32,11 +32,7 @@ O GuildYapper armazena as informações que usuários e oficiais fornecem direta
 
 Leia a explicação do Discord aqui: [What are Privileged Intents?](https://support-dev.discord.com/hc/en-us/articles/4404772028055-Message-Content-Privileged-Intent-FAQ)
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da primeira tela do `/setup` aqui.
-  Caminho sugerido: `/screenshots/setup/setup-start.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela da primeira tela do /setup aqui. Caminho sugerido: /screenshots/setup/setup-start.webp -->
 
 ## O que a Configuração Faz
 
@@ -84,7 +80,7 @@ Os comandos do Guild Tracker estão disponíveis para EU, NA e SA. RU, MENA, SEA
 | Tipo de servidor | Escolha quando | Ferramentas principais |
 | --- | --- | --- |
 | Guild / Aliança | Seu Discord realiza Node War, GvG, Guild League ou outros eventos de guilda. | Inscrições, presença, roster, grupos, Guild Tracker, Yap, pontuações. |
-| Comunidade | Seu Discord é um hub público ou comunitário em vez de um roster de uma guilda. | Guild Tracker, recrutamento, posts de merc, verificação, atualizações de tierlist, Yap. |
+| Comunidade | Seu Discord é um hub público ou comunitário em vez de um roster de uma guilda. | Guild Tracker, posts de merc, verificação, atualizações de tierlist, Yap. |
 | Trial Server | Você quer um Discord dedicado para candidatos a trial. | Inscrição de trial, canais automáticos, histórico de trial, fluxo de encerramento de trial. |
 
 Leia mais em [Tipos de Servidor](/pt/getting-started/server-types).
@@ -112,11 +108,7 @@ Leia mais em [Tipos de Servidor](/pt/getting-started/server-types).
 A configuração de Guild / Aliança cria grupos iniciais de Node War como Main, Defense e Flex. Você pode ajustá-los depois com `/configure parties`.
 :::
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do resumo de configuração concluído ou da visão geral do `/configure server`.
-  Caminho sugerido: `/screenshots/setup/setup-complete.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do resumo de configuração concluído ou da visão geral do /configure server. Caminho sugerido: /screenshots/setup/setup-complete.webp -->
 
 ## Após a Configuração
 

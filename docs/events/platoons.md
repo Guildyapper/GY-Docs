@@ -21,16 +21,16 @@ Officers/admins configure platoons and function roles. Members see their assignm
 | Name | Display name on signups and party views. |
 | Discord role | Role used to identify or assign members of that platoon. |
 | Priority | Adds priority to members in that platoon. |
-| Limit % | Share of attending members past which the platoon's priority is reduced. |
-| Reduce | How much priority is subtracted once the limit is reached. |
-| Exclude class | Keeps a class out of the platoon. |
-| Size | Maximum members before overflow behavior starts. |
+| Exclude class | Members of this platoon get no class priority and do not count for class limits. Useful for Defense or utility platoons. |
+| Size | Maximum members in one platoon before overflow behavior starts. |
 | Overflow | `SPLIT`, `OVERFLOW` or `LIMIT`. |
-| Target | Lets the platoon ask for volunteers when it is below target. |
+| Target | How many members you want in the platoon. Below it, the signup can ask for volunteers. |
+| Fill first | Website only. When a spot opens, waiting members of this platoon go in before anyone else until the target is reached. |
+| Limits | Website only. Rules such as "at most 6 members". See [Limits](/events/waitlist-and-priority#limits). |
 
 <ScreenshotFigure
   src="/screenshots/parties/platoon-config.webp"
-  alt="Platoons tab with priority, limits, size, overflow and target per platoon"
+  alt="Platoons tab with the settings of each platoon"
   caption="The Platoons tab on the website mirrors /configure parties."
   maxWidth="900px"
 />
@@ -67,7 +67,7 @@ If an officer forces a member into Main 2 for one event, GuildYapper treats that
 
 ## Function Roles
 
-Function roles are **signup labels, not Discord roles**. Each one has an emoji, an optional priority, a limit, and class exclusion. Out of the box, GuildYapper ships Elephant Rider, Shotcaller, and BSR Target. Function roles are assigned globally as a member's default and can be overridden per profile.
+Function roles are **signup labels, not Discord roles**. Each one has an emoji, an optional priority, class exclusion, and optional [limits](/events/waitlist-and-priority#limits). Out of the box, GuildYapper ships Elephant Rider, Shotcaller, and BSR Target. Function roles are assigned globally as a member's default and can be overridden per profile.
 
 Function roles are also created and edited through `/configure parties`, on the Roles tab on the website.
 
@@ -88,12 +88,17 @@ Configure member-level assignment in Discord:
 /configure member member:@Member
 ```
 
-| Parameter | What it does |
+Press **General Settings** to fill in this form:
+
+| Field | What it does |
 | --- | --- |
-| `party` | Sets the member's platoon. |
-| `partyindex` | Forces the member into a specific party slot. |
-| `leader` | Marks the member as a platoon lead. |
-| `priority` | Sets the member's individual priority. |
+| Party | Sets the member's platoon. |
+| Party Index | Forces the member into one sub-platoon, for example `2` for Main 2. |
+| Party Leader | Marks the member as a platoon lead (🔵). |
+| Member Priority | Sets the member's personal priority. |
+| Custom Emoji (Premium) | An emoji shown next to the member on signups. |
+
+The same panel has **Function Roles**, **Set Vacation** and **View Attendance** buttons.
 
 To build the composition of one specific event instead of the server default, use the [Platoon Builder](/events/platoon-builder).
 

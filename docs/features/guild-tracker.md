@@ -25,7 +25,7 @@ Guild Tracker helps communities follow guild membership, guild history, player h
 
 ## What Gets Detected
 
-Guild Tracker publishes to the configured channel every day at **13:00 server time**. Each run can detect:
+Guild Tracker publishes to the configured channel every day at **18:00 in your server region's time zone**. Each run can detect:
 
 - Guild entries and exits.
 - Guild renames and player renames.
@@ -71,7 +71,8 @@ Tracker posting is configured in `/configure server`.
 | Setting | Meaning |
 | --- | --- |
 | All | Posts broader tracker updates. |
-| PvP only | Limits tracker posting to PvP-focused tracking. |
+| PvP only | Only posts updates about PvP guilds. |
+| Node War only | Only posts updates about Node War guilds. |
 | Disabled | Keeps tracker commands available but stops update posting. |
 
 ## Custom Guild Filter
@@ -132,17 +133,9 @@ https://guildyapper.com/guild-tracker/players?region=EU&search=Player1234
 
 Only the options you change appear in the link. Values the page does not recognise are ignored.
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the movement feed.
-  Suggested path: `/screenshots/guild-tracker/movement-feed.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the movement feed. Suggested path: /screenshots/guild-tracker/movement-feed.webp -->
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the Guild Tracker dashboard.
-  Suggested path: `/screenshots/guild-tracker/dashboard.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the Guild Tracker dashboard. Suggested path: /screenshots/guild-tracker/dashboard.webp -->
 
 ## Common Issues
 

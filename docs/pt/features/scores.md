@@ -10,9 +10,10 @@ As pontuações permitem que sua guilda colete resultados de guerra a partir de 
 
 ## O que Faz
 
-- Faz upload de capturas de tela de pontuação de guerra do BDO pelo Discord ou pelo site.
+- Faz upload de pontuações de guerra do BDO (capturas de tela ou exportação `.csv`) pelo Discord ou pelo site.
 - Suporta múltiplos anexos de capturas de tela em um único upload pelo Discord.
 - Suporta uploads do logger Ikusa no site.
+- Permite enviar uma guerra sem inscrição: no site ou no logger, escolha **No signup**, o dia da guerra e o tipo de evento.
 - Vincula sessões de pontuação a inscrições quando possível.
 - Mostra detalhamentos por aliança, guilda, jogador, classe e sessão.
 - Dá aos membros histórico de pontuações pessoais e análises.
@@ -35,7 +36,7 @@ Os membros podem fazer upload e ver pontuações pessoais onde permitido. Os ofi
 /scores upload file:pontuacao.png
 ```
 
-Você pode fazer upload de uma captura de tela obrigatória mais capturas de tela adicionais opcionais.
+`/scores upload` aceita capturas de tela ou uma exportação `.csv`. Você pode anexar um arquivo obrigatório e capturas adicionais opcionais.
 
 ::: tip Use Capturas de Tela Nítidas
 O OCR do BDO depende da qualidade da imagem. Use capturas de tela de placar limpas e legíveis e evite compressão excessiva.
@@ -52,22 +53,22 @@ Os campos comuns de pontuação do BDO incluem mortes, mortes sofridas, dano, da
 Os uploads do Ikusa usam dados de log do logger Ikusa. Eles podem fornecer detalhes de combate em toda a aliança, detalhamentos de aliança/guilda inimiga, contexto de killfeed, killstreaks e relações de classe/jogador.
 
 ::: info Duas Fontes de Pontuação
-O GuildYapper mantém OCR do BDO e Ikusa como fontes de pontuação separadas. O site permite que você alterne entre elas onde ambas estão disponíveis.
+O GuildYapper mantém OCR do BDO e Ikusa como fontes de pontuação separadas. Uma guerra com as duas continua sendo uma só guerra no site.
 :::
+
+## Threat
+
+**Threat** mostra o quão perigosos eram os jogadores que você matou. Aparece como porcentagem ao lado do K/D e só existe em guerras com log de abates do Ikusa. Detalhes em [Scores](/features/scores#threat) (em inglês).
 
 ## Páginas de Pontuação no Site
 
 | Página | Link | Use para |
 | --- | --- | --- |
-| Gerenciamento de Pontuações | [Abrir](https://guildyapper.com/management/scores) | Upload, revisão e gerenciamento de sessões por oficiais. |
+| Gerenciamento de Pontuações | [Abrir](https://guildyapper.com/management/scores) | Upload, revisão e gerenciamento por oficiais, nas abas **Wars** (cada guerra uma vez) e **Stats**. |
 | Pontuações Pessoais | [Abrir](https://guildyapper.com/scores) | Uploads pessoais, favoritos e estatísticas dos membros. |
 | Desempenho de Classes | [Abrir](https://guildyapper.com/class-performance) | Comparar desempenho por classe a partir dos dados de pontuação. |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela de uma página de detalhes de sessão de pontuação.
-  Caminho sugerido: `/screenshots/scores/session-detail.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela de uma página de detalhes de sessão de pontuação. Caminho sugerido: /screenshots/scores/session-detail.webp -->
 
 ## Problemas Comuns
 

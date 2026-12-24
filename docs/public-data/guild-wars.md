@@ -24,11 +24,7 @@ The board runs by season, and the current season is shown on the page. The page 
 
 The season standings show each guild's points, along with a win/loss record. Expand a guild to see its recent matchups as a sequence of W and L results.
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the Guild Rankings standings.
-  Suggested path: `/screenshots/stats/guild-wars.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the Guild Rankings standings. Suggested path: /screenshots/stats/guild-wars.webp -->
 
 ## Match History
 

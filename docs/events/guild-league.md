@@ -63,11 +63,7 @@ On the website, a member takes a timeslot by picking a role: **Tank**, **DPS**, 
 
 The Match Browser is public and lists matches submitted through Ikusa. It includes match tabs, class statistics, and guild/player statistics, with filters for season, guild, and visibility. Each match has a per-player scoreboard covering kills, deaths, damage dealt, damage taken, healing, and CC. Every match accepts a VOD.
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the Guild League match browser.
-  Suggested path: `/screenshots/signups/guild-league-browser.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of the Guild League match browser. Suggested path: /screenshots/signups/guild-league-browser.webp -->
 
 ## Standings
 

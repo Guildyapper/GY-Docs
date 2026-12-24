@@ -49,18 +49,28 @@ Os servidores de comunidade também podem usar:
 As tierlists podem ser delimitadas por contextos como tiers de cerco ou cap. Use os filtros do site para garantir que está visualizando a ladder pretendida.
 :::
 
+## Sugerir uma Mudança
+
+Na página [NW Tierlist](https://guildyapper.com/tierlist), com login do Discord:
+
+- **Submit update**: adicionar uma nova entrada, ou alterar ou remover uma existente.
+- **Suggest ranking**: mover as alianças para onde você acha que pertencem e enviar sua versão.
+
+Só você e os responsáveis daquela região veem o que foi enviado. Eles podem chamar você no Discord. Acompanhe em **My submissions**.
+
 ## Popularidade e Desempenho de Classes
 
 | Página | Use para |
 | --- | --- |
 | [Popularidade de Classes](https://guildyapper.com/class-statistics) | Visualizações de população de classes, divisão de especialização e tendências. |
-| [Desempenho de Classes](https://guildyapper.com/class-performance) | Comparar classes por métricas de desempenho derivadas de pontuação e combate. |
+| [Desempenho de Classes](https://guildyapper.com/class-performance) | Comparar classes pelo que fizeram em node wars, com filtros de período (14d a All time), tier ou siege, e um mapa de confrontos. |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela da visão geral de desempenho de classes.
-  Caminho sugerido: `/screenshots/stats/class-performance.webp`
-</div>
+<ScreenshotFigure
+  src="/screenshots/stats/class-performance.webp"
+  alt="Página de desempenho de classes"
+  caption="Desempenho de classes no site."
+  maxWidth="900px"
+/>
 
 ## Guerras de Guildas e AOS
 

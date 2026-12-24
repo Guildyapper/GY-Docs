@@ -87,7 +87,7 @@ The Nodewar Signups tab (Discord: Nodewar) covers:
 
 ## Waitlist & Automation
 
-The Waitlist & Automation tab (Discord: Waitlist) sets waitlist mode, tie-breaker, fair mode, and move notifications. Those mechanics are covered in full on [Waitlist and Priority](/events/waitlist-and-priority) — this section only covers what's specific to this tab.
+The Waitlist & Automation tab (Discord: Waitlist) sets waitlist mode, tie-breaker, fair mode, and move notifications. Those mechanics are covered in full on [Waitlist and Priority](/events/waitlist-and-priority). On the website, this tab also has **How signups fill (default)** (first come or [draft](/features/draft)) and **Set up signups**, which suggests a [preset](/features/presets/).
 
 **No-show penalty** (Premium):
 
@@ -126,6 +126,10 @@ The Yap tab covers:
 ## Schedulers
 
 The website's **Schedulers** tab is the equivalent of `/configure scheduler`. The two reminder schedulers are free; automatic signup posting, closing, Nodewar announcements, and inactivity checks are Premium. Existing Premium schedules remain visible after a subscription ends and can still be disabled. See [Schedulers](/bot/schedulers) for what each one does.
+
+## Server Logs
+
+Officers can open **Management → Logs** on the website to see who changed what on the server: members, signups, settings, schedulers, Premium, and bot problems. Entries come from the bot, the website, and automations. You can filter them, turn on **Auto-refresh**, and export the matching entries as CSV. The log channel in Discord keeps working as before.
 
 ## On The Website
 

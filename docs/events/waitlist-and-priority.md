@@ -35,22 +35,41 @@ These four sources are added together to produce a member's effective priority. 
 /configure class
 ```
 
-Class configuration lets officers assign a dynamic type to a class/spec: `DEFAULT`, `PA`, `BSR`, or `SHAI`.
+Class configuration lets officers give a class/spec a priority and a type: `DEFAULT`, `PA`, `BSR`, or `SHAI`. The form has these fields:
 
-| Parameter | What it does |
+| Field | What it does |
 | --- | --- |
-| `char-class` | The class being configured. |
-| `spec` | Succession, Awakening, or Both Specs. |
-| `priority` | Priority value for that class/spec. |
-| `type` | Dynamic class type: `DEFAULT`, `PA`, `BSR`, or `SHAI`. |
+| Class | The class being configured. |
+| Spec | Succession, Awakening, or Both. |
+| Type | Class type: `DEFAULT`, `PA`, `BSR`, or `SHAI`. |
+| Priority | Priority value for that class/spec. |
 
-Each type has a share limit of attending members. Once a type reaches its limit, its priority is temporarily reduced for the rest of that signup. A 10% limit lets in roughly 10 out of 100 members, and partial results round up. For a hard cutoff instead of a soft reduction, set the reduction to 99.
-
-Classes with a dynamic type also get a marker on the signup so officers can see them at a glance, and they are distributed across split platoons rather than clustering into a single sub-platoon.
+Classes typed `PA`, `BSR`, or `SHAI` get a marker on the signup so officers can see them at a glance, and they are spread across split platoons instead of clustering in one. To cap how many of a type get in, add a [limit](#limits).
 
 ::: tip Class Priority Is A Planning Tool
 Use it to express what your comp needs, not as a permanent judgment of members. Keep priorities understandable for officers.
 :::
+
+## Limits
+
+Limits are rules such as "at most 4 Shai" or "prefer at most 6 in Defense". You set them on the website, under [Signup Profiles](https://guildyapper.com/management/signup-profiles):
+
+- on the **Platoons** tab for a platoon,
+- on the **Roles** tab for a function role,
+- on the **Classes** tab for a class type or your own class group (Premium), for example "Rangers".
+
+| Kind | What it does |
+| --- | --- |
+| at most | Hard cap. Once that many match, more matching members stay on the waitlist. Officers can still move them in by hand. |
+| prefer at most | Soft cap. Past that number, matching waitlisted members lose the priority you enter. Only matters in Custom Priority waitlist mode. |
+| at least | When a spot opens and fewer are attending, a matching waitlisted member goes first. No spot is held open. |
+| exactly | At least and at most with the same number. |
+
+Platoons only take **at most** and **prefer at most**. For a minimum, use the platoon's **Target** with **Fill first**. See [Platoon Settings](/events/platoons#platoon-settings).
+
+A limit can be a number of members or a percentage of the signup's spots. **at least** has no effect in Manual waitlist mode. Limits never remove somebody who is already attending.
+
+Free servers can have 10 limits. Premium removes the cap and adds class groups and separate limits for a single signup profile.
 
 ## Waitlist Modes
 
@@ -98,27 +117,23 @@ Individual + Party + Class + Function roles = Total Priority
 | --- | --- |
 | Member list | Registered members and their effective priority. |
 | Config overview | A compact view of all class priorities. |
-| CSV export | The full priority configuration, exported as CSV. |
+| Get CSV | The full priority configuration as a CSV file. |
 
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of `/priority view`.
-  Suggested path: `/screenshots/parties/priority-view.webp`
-</div>
+<!-- Screenshot wanted: Add a screenshot of /priority view. Suggested path: /screenshots/parties/priority-view.webp -->
 
-## Backtracking Excess Attendees
+## Moving Extra Attendees To The Waitlist
 
-When caps or platoon limits change, officers can move excess attendees back to the waitlist. This is useful after lowering a cap or cleaning up a signup that had too many Can responses.
+When caps change, officers can use **Move extra members to waitlist** in the signup's Officer actions menu. This is useful after lowering a cap or cleaning up a signup that had too many Can responses.
 
 ## Common Issues
 
 ### A platoon split looks uneven
 
-Check forced platoon indexes, platoon limits, and special role distribution. GuildYapper may keep some assignments stable even if a perfect split would require moving them.
+Check forced platoon indexes, platoon sizes, and special role distribution. GuildYapper may keep some assignments stable even if a perfect split would require moving them.
 
 ### A member did not move from waitlist
 
-Check waitlist mode, cap, signup status, priority, and whether manual mode is enabled.
+Check waitlist mode, cap, [limits](#limits), signup status, priority, and whether manual mode is enabled.
 
 ### A member keeps returning to the same platoon
 

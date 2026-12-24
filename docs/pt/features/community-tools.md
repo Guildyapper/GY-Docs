@@ -1,63 +1,31 @@
-# Recrutamento, Mercs e Verificação
+# Mercs e Verificação
 
-Os servidores de comunidade recebem ferramentas de coordenação pública: posts de recrutamento, posts de looking-for-merc e mensagens de verificação.
+Os servidores de comunidade recebem ferramentas de coordenação pública: posts de looking-for-merc, mensagens de verificação e atualizações de tierlist.
 
 ```text
-/recruiting register
 /merc lf-signup
 /verify post
+/tierlist updates announce:false
 ```
 
 ## O que Faz
 
-- Registra guildas no navegador de recrutamento.
-- Atualiza ou remove entradas de recrutamento.
 - Posta mensagens de inscrição de looking-for-merc.
+- Lista os anúncios de merc no Merc Board do site.
 - Posta mensagens de verificação.
+- Mostra ou anuncia atualizações de tierlist.
+
+Para recrutar, veja também as [Guild Pages](/features/guild-pages) (em inglês).
 
 ## Quem Pode Usar
 
-Esses comandos são destinados a servidores de Comunidade. As atualizações de recrutamento estão vinculadas ao usuário/servidor responsável pela entrada da guilda. As permissões de posts de verificação e merc dependem dos cargos configurados.
+Os comandos do bot são para servidores de Comunidade. Postar a mensagem de merc e a de verificação exige o cargo de oficial. O Merc Board no site funciona para qualquer pessoa logada com Discord.
 
 ## Permissões e Configuração Necessárias
 
 - Tipo de servidor Comunidade.
-- Cargo de oficial/admin para ações de postagem controladas.
+- Cargo de oficial para ações de postagem.
 - Região selecionada durante a configuração.
-
-## Navegador de Recrutamento
-
-Registre uma guilda:
-
-```text
-/recruiting register guildname:Exemplo dc-server-link:https://discord.gg/exemplo gs-requirement:700 region:EU
-```
-
-Os campos opcionais incluem um segundo contato e região.
-
-O comando solicita uma descrição de recrutamento em um modal do Discord. O markdown do Discord é suportado.
-
-::: warning Links de Convite do Discord
-O convite é exibido como um convite do Discord apenas quando começa com `https://discord.gg/`. Outros links são ocultados.
-:::
-
-Atualize uma guilda:
-
-```text
-/recruiting update gs-requirement:720
-```
-
-Remova uma guilda:
-
-```text
-/recruiting remove region:EU
-```
-
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela de um post do navegador de recrutamento.
-  Caminho sugerido: `/screenshots/community/recruiting-post.webp`
-</div>
 
 ## Posts de Merc
 
@@ -67,6 +35,29 @@ Use posts de merc quando uma comunidade quer coletar jogadores procurando vagas 
 /merc lf-signup
 ```
 
+Um oficial executa o comando uma vez no canal. Ele posta uma mensagem com o botão **Post Ad**. Os jogadores pressionam o botão, escolhem hoje ou amanhã e conferem o nome de família, o gear score e a classe. Depois podem editar ou excluir o anúncio pelos botões dele.
+
+Para postar um anúncio, o jogador precisa de um perfil GuildYapper na região do servidor. Ele o cria com `/member update` em um servidor Guild / Aliança que usa o GuildYapper.
+
+Os anúncios são excluídos do canal cerca de uma hora depois do início da guerra.
+
+## Mural de Mercs
+
+O [Merc Board](https://guildyapper.com/merc) no site reúne em um só lugar os anúncios de merc da sua região, incluindo os postados pelo bot. Ele fica no menu **Wars** e exige login com Discord.
+
+**Procurando um merc**
+
+- Escolha um dia ou filtre por classe, gear score e equipamento capado ou não.
+- O anúncio mostra a classe, o equipamento e a guilda do jogador. Se o nome de família tiver guerras no GuildYapper, mostra também quantas nos últimos 180 dias e o K/D.
+- Oficiais de qualquer servidor GuildYapper podem mandar mensagem ao jogador no Discord a partir do anúncio.
+
+**Oferecendo-se como merc**
+
+1. Pressione **Advertise myself**.
+2. Escolha o dia da guerra, até 7 dias à frente.
+3. Confira o nome de família, a classe e o gear score. Eles vêm do seu perfil, assim como AP, AAP, DP e guilda.
+4. Se quiser, adicione uma nota e pressione **Post ad**.
+
 ## Mensagem de Verificação
 
 Poste a mensagem de verificação com:
@@ -74,6 +65,8 @@ Poste a mensagem de verificação com:
 ```text
 /verify post
 ```
+
+Os membros que confirmarem recebem o cargo de membro escolhido no `/setup`, se você escolheu um.
 
 ## Atualizações de Tierlist pelo Discord
 
@@ -87,14 +80,6 @@ Os oficiais podem anunciar atualizações para um canal e opcionalmente menciona
 
 ## Problemas Comuns
 
-### A descrição de recrutamento foi rejeitada
+### Não consigo publicar um anúncio no Merc Board
 
-Reescreva a descrição sem conteúdo inadequado e envie novamente.
-
-### A guilda já existe
-
-Use `/recruiting update` em vez de registrar um duplicado.
-
-### O convite não está visível
-
-Use um link permanente `https://discord.gg/...` de convite.
+Você não tem um perfil GuildYapper naquela região. Execute `/member update` em um servidor que usa o GuildYapper, ou troque a região no topo do site.

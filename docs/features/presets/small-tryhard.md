@@ -27,7 +27,7 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 
 ## Follow-ups
 
-- **Add class group limits** (Management → Signup Profiles → Classes) so the draft keeps the class mix you need.
+- **Add class group limits** (Management → Profiles → Classes) so the draft keeps the class mix you need.
 - Set member priorities so the order reflects who you want in.
 
 ::: info Premium
@@ -36,13 +36,13 @@ Other settings are not touched. Profiles with their own settings, limits and mem
 
 ## Set It Up Manually
 
-You can skip the wizard. Open **Management → Server settings → Waitlist**, then **How signups fill (default)**.
+You can skip the wizard. Open **Management → Settings → Waitlist**, then **How signups fill (default)**.
 
 1. Set **Fill mode** to **Draft** and **Draft time** to 3 hours.
 2. Set **When the draft runs** to **Preview first** (Premium) or **Automatic**.
 3. Turn **Instant confirm** and **Show rank** off.
 4. Set **Waitlist mode** to **Custom priority** and turn **Fair mode** off.
 
-To set it for one profile only, open **Management → Signup Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
+To set it for one profile only, open **Management → Profiles**, open the profile's **Fill** line and choose **Own settings for this profile**.
 
 Back to [Signup Presets](/features/presets/).

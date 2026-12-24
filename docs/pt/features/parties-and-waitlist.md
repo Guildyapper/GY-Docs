@@ -30,11 +30,7 @@ Oficiais/admins configuram grupos e comportamento da lista de espera. Os membros
 - Prioridades de classe opcionais através de `/configure class`.
 - Substituições de membros opcionais através de `/configure member`.
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do `/configure parties`.
-  Caminho sugerido: `/screenshots/parties/nwparty-config.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do /configure parties. Caminho sugerido: /screenshots/parties/nwparty-config.webp -->
 
 ## Noções Básicas de Grupos
 
@@ -46,10 +42,11 @@ Toda inscrição tem um grupo Main/padrão. A configuração de Guild / Aliança
 | Cargo do grupo | Cargo do Discord usado para atribuir ou identificar membros daquele grupo. |
 | Chave de ordenação | Valores mais altos fazem o grupo aparecer antes nas visualizações de inscrição. |
 | Prioridade do grupo | Adiciona prioridade aos membros daquele grupo. |
-| Limite do grupo | Tamanho máximo antes que o comportamento de overflow comece. |
-| Participantes alvo | Permite que o grupo solicite voluntários se estiver abaixo do alvo. |
-| Tipo de overflow | Controla o que acontece quando o grupo excede seu limite. |
-| Taxa de limite de prioridade | Para ou reduz a prioridade quando uma parte suficiente do grupo já está representada. |
+| Tamanho do grupo | Tamanho máximo antes que o comportamento de overflow comece. |
+| Participantes alvo | Permite que o grupo solicite voluntários se estiver abaixo do alvo. Com **Fill first** no site, quem espera por esse grupo entra primeiro até o alvo ser atingido. |
+| Tipo de overflow | Controla o que acontece quando o grupo excede seu tamanho. |
+| Excluir classe | Os membros desse grupo não recebem prioridade de classe e não contam para limites de classe. |
+| Limites | Regras como "no máximo 6 membros". Definidas no site. Veja [Limites](#limites). |
 
 ::: info Prioridades se Somam
 A prioridade efetiva de um membro pode incluir prioridade pessoal, prioridade de classe, prioridade de grupo e prioridade de sequência da lista de espera.
@@ -92,11 +89,22 @@ O construtor de grupos do site e as ações de gerenciamento do Discord podem li
 | Movimentação temporária de evento | Você quer mover este membro apenas para a inscrição atual. |
 | Movimentação de roster do servidor | Você quer alterar a atribuição de grupo padrão deste membro para futuras inscrições. |
 
-<div class="screenshot-slot">
-  <strong>Espaço reservado para captura de tela</strong>
-  Adicione uma captura de tela do construtor de grupos do site com o pool e o quadro de grupos.
-  Caminho sugerido: `/screenshots/parties/party-builder.webp`
-</div>
+<!-- Screenshot wanted: Adicione uma captura de tela do construtor de grupos do site com o pool e o quadro de grupos. Caminho sugerido: /screenshots/parties/party-builder.webp -->
+
+## Limites
+
+Limites são regras como "no máximo 4 Shai" ou "de preferência no máximo 6 em Defense". Você os define no site, em [Signup Profiles](https://guildyapper.com/management/signup-profiles): na aba **Platoons** para um grupo, **Roles** para um cargo de função e **Classes** para um tipo de classe ou um grupo de classes próprio (Premium).
+
+| Tipo | O que faz |
+| --- | --- |
+| at most | Teto rígido. Atingido o número, os demais ficam na lista de espera. Oficiais ainda podem movê-los manualmente. |
+| prefer at most | Teto flexível. Acima desse número, os membros em espera perdem a prioridade que você informar. Só vale no modo Prioridade Personalizada. |
+| at least | Quando abre uma vaga e há menos confirmados que o mínimo, um membro correspondente entra primeiro. Nenhuma vaga fica reservada. |
+| exactly | Mínimo e máximo com o mesmo número. |
+
+Grupos só aceitam **at most** e **prefer at most**. Um limite pode ser um número de membros ou uma porcentagem das vagas. Ele nunca remove quem já está confirmado.
+
+Servidores gratuitos podem ter 10 limites. O Premium remove esse teto e adiciona grupos de classes e limites próprios por perfil de inscrição. Mais detalhes em [Waitlist and Priority](/events/waitlist-and-priority#limits) (em inglês).
 
 ## Modos de Lista de Espera
 
@@ -122,19 +130,19 @@ O modo justo dá aos membros prioridade extra quando ficaram na lista de espera 
 O modo justo ajuda membros que repetidamente ficam de fora do roster final a ter uma chance melhor depois, enquanto ainda permite que os oficiais mantenham necessidades de classe e grupo no sistema.
 :::
 
-## Revertendo Excesso de Confirmados
+## Movendo Excedentes para a Lista de Espera
 
-Quando os caps ou limites de grupos mudam, os oficiais podem mover os confirmados em excesso de volta para a lista de espera. Isso é útil após reduzir um cap ou limpar uma inscrição que teve respostas Confirmado em excesso.
+Quando os caps mudam, os oficiais podem usar **Move extra members to waitlist** no menu Officer actions da inscrição. Isso é útil após reduzir um cap ou limpar uma inscrição que teve respostas Confirmado em excesso.
 
 ## Problemas Comuns
 
 ### Uma divisão de grupos parece irregular
 
-Verifique índices de grupos forçados, limites de grupos e distribuição de cargos especiais. O GuildYapper pode manter algumas atribuições estáveis mesmo que uma divisão perfeita exigisse movê-las.
+Verifique índices de grupos forçados, tamanhos de grupos e distribuição de cargos especiais. O GuildYapper pode manter algumas atribuições estáveis mesmo que uma divisão perfeita exigisse movê-las.
 
 ### Um membro não se moveu da lista de espera
 
-Verifique o modo de lista de espera, cap, status da inscrição, prioridade e se o modo manual está ativado.
+Verifique o modo de lista de espera, cap, [limites](#limites), status da inscrição, prioridade e se o modo manual está ativado.
 
 ### Um membro continua voltando para o mesmo grupo
 

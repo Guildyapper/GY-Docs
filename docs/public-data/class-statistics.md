@@ -28,36 +28,31 @@ The class ranking table splits each class between **Succession** and **Awakening
 
 ## Class Performance
 
-The [Class Performance](https://guildyapper.com/class-performance) page filters by period (**30 days**, **14 days**, **all time**) and by node war tier, over a total wars analyzed count shown on the page.
+The [Class Performance](https://guildyapper.com/class-performance) page compares classes by what they did in node wars. Filter by region, time range (**14d**, **30d**, **90d**, **180d** or **All time**), and node war tier or siege.
 
-Highlight indicators call out the most picked class, best average K/D, most damage, most kills, most CC, most healing, most healing on allies, and most damage on fort. A comparison chart toggles between kills, damage, and K/D.
+- **Overview**: highlight cards (such as most picked, best K/D, most damage per hour and strongest as enemy) and a table of all classes. Switch between **Classes** and **Specs**, and pick which percentile the per-hour numbers show. Select a class for its full detail.
+- **Matchup heatmap**: how each class does against each enemy class, compared with its own usual K/D.
 
-The main table toggles between per-hour and per-war views, and between class and class+spec rows. Selecting a row opens matchups and further detail.
+Hover the column names and the small info icons on the page to see how each number is calculated. The browser for single war lines in a class's detail needs [Premium](/premium).
 
 <ScreenshotFigure
   src="/screenshots/stats/class-performance.webp"
   alt="Class Performance page with highlight cards and class comparison"
-  caption="Class Performance: highlight cards per category and a class comparison chart."
+  caption="Class Performance: highlight cards per category and a comparison of the classes."
   maxWidth="900px"
 />
 
 ## Leaderboards
 
-The [Leaderboards](https://guildyapper.com/class-leaderboards) page is not covered by the other two — it surfaces standout individual performances rather than aggregates.
+The [Leaderboards](https://guildyapper.com/class-leaderboards) page shows the best players, overall and per class, by what they did per hour of war. Filter by time range and node war tier or siege.
 
-**Single-War Highs** lists the record for a single war in each category — most damage, most CCs, most healing on allies, biggest killfeed, most damage on fort, and most damage taken — each with the player, guild, and date it happened.
+- **Single-war highs**: the records for one war, such as most damage, most CCs, most ally heal, highest killfeed, most fort damage and most damage taken.
+- **Top 100**: the best players over all classes. Use **Rank by** to change the order, and search for a player by name.
+- **Best node wars**: single wars ranked by kills minus deaths.
+- **Top utility**: players of the Flame Tower, Hwacha and Elephant.
+- **Classes**: a ranking inside each class, so every class can reach the top.
 
-**Top 25 Players** ranks players by impact, toggling between an advanced view and a K/D-only view.
-
-**Best Node Wars** ranks individual wars by kills minus deaths. This is where a single standout performance shows up even if the player isn't in the season's Top 25 — a good match earns its place here regardless of season-long standing.
-
-A class ranking rounds out the page, ranked by a selectable metric.
-
-<div class="screenshot-slot">
-  <strong>Screenshot placeholder</strong>
-  Add a screenshot of the Leaderboards page.
-  Suggested path: `/screenshots/stats/leaderboards.webp`
-</div>
+Players need a minimum number of wars to be ranked; the page shows the number. **How scoring works** explains the score out of 100.
 
 ## Related Pages
 
