@@ -5,32 +5,39 @@ description: "Class popularity, combat performance and the node war leaderboards
 # Class Statistics
 
 <div class="quick-links">
-  <a href="https://guildyapper.com/class-statistics">Class Popularity</a>
+  <a href="https://guildyapper.com/class-performance?tab=popularity">Class Popularity</a>
   <a href="https://guildyapper.com/class-performance">Class Performance</a>
   <a href="https://guildyapper.com/class-leaderboards">Leaderboards</a>
 </div>
 
 ## Who Can Use It
 
-All three pages are public. No account and no Guild / Alliance server are required to browse them.
+All of this is public. No account and no Guild / Alliance server are required to browse them.
 
 ## Where The Data Comes From
 
-Popularity numbers come from players registered on GuildYapper who sign up for node wars. Performance numbers come from submitted score sessions. Read the numbers with that in mind: popularity reflects signups, not necessarily every class actually played, and performance reflects only the wars that were scored and uploaded.
+Performance and leaderboards come from uploaded war scores, so they only cover wars that a guild uploaded. Popularity uses the same wars where there are enough of them, and otherwise what players set on the bot.
 
 ## Class Popularity
 
-The [Class Popularity](https://guildyapper.com/class-statistics) page scopes by tier — **T1**, **T2**, **T3** — and offers cuts for **top 10 alliances** and **active in 30 days**.
+[Class Popularity](https://guildyapper.com/class-performance?tab=popularity) is a tab on the Class Performance page. It shows three counts per class:
 
-Top-level indicators show total players, active players, number of classes, most popular class, and the biggest 14-day gainer and biggest 14-day drop.
+- **Fought**: players in uploaded wars. Everyone counts once, with the class they fought on most.
+- **Signed up**: players on a node war signup in the last 30 days, with the class they set on the bot.
+- **Registered**: everyone with a class on the bot, including people who stopped playing.
 
-The class ranking table splits each class between **Succession** and **Awakening**, and shows share of the population, average gearscore, and 14-day trend per row.
+The list is ranked by **Fought** as soon as 300 players fought with your filters. In regions with fewer uploaded wars it is ranked by **Signed up**, and by **Registered** if fewer than 300 people signed up. A note above the table says when that happens.
+
+Next to the counts you see how the share changed against the previous time range, the share per week, the split between **Awakening** and **Succession**, K/D from uploaded wars, and the average gearscore. **Underplayed** marks classes that few people pick although they do well.
+
+The time range and war filters only change the numbers from wars. Signed up and registered are always for the whole region.
 
 ## Class Performance
 
 The [Class Performance](https://guildyapper.com/class-performance) page compares classes by what they did in node wars. Filter by region, time range (**14d**, **30d**, **90d**, **180d** or **All time**), and node war tier or siege.
 
 - **Overview**: highlight cards (such as most picked, best K/D, most damage per hour and strongest as enemy) and a table of all classes. Switch between **Classes** and **Specs**, and pick which percentile the per-hour numbers show. Select a class for its full detail.
+- **Popularity**: how many players each class has, see [above](#class-popularity).
 - **Matchup heatmap**: how each class does against each enemy class, compared with its own usual K/D.
 
 Hover the column names and the small info icons on the page to see how each number is calculated. The browser for single war lines in a class's detail needs [Premium](/premium).
