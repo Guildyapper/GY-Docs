@@ -12,7 +12,7 @@ O GuildYapper possui páginas públicas no site para tierlists de guildas, tierl
   <a href="https://guildyapper.com/guildwars">Guild Wars</a>
   <a href="https://guildyapper.com/wars/solare">Arena of Solare</a>
   <a href="https://guildyapper.com/wars/streams">Streams</a>
-  <a href="https://guildyapper.com/class-statistics">Popularidade de Classes</a>
+  <a href="https://guildyapper.com/class-performance?tab=popularity">Popularidade de Classes</a>
   <a href="https://guildyapper.com/class-performance">Desempenho de Classes</a>
 </div>
 
@@ -70,7 +70,7 @@ Só você e os responsáveis daquela região veem o que foi enviado. Eles podem 
 
 | Página | Use para |
 | --- | --- |
-| [Popularidade de Classes](https://guildyapper.com/class-statistics) | Visualizações de população de classes, divisão de especialização e tendências. |
+| [Popularidade de Classes](https://guildyapper.com/class-performance?tab=popularity) | Quantos jogadores lutam, se inscrevem ou estão registrados com cada classe, a divisão entre Awakening e Succession e a tendência por semana. Em regiões com poucas guerras enviadas, a lista usa as inscrições ou os registros do bot. |
 | [Desempenho de Classes](https://guildyapper.com/class-performance) | Comparar classes pelo que fizeram em node wars, com filtros de período (14d a All time), tier ou siege, e um mapa de confrontos. |
 
 <ScreenshotFigure
