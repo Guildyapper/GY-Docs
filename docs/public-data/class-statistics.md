@@ -30,6 +30,8 @@ The list is ranked by **Fought** as soon as 300 players fought with your filters
 
 Next to the counts you see how the share changed against the previous time range, the share per week, the split between **Awakening** and **Succession**, K/D from uploaded wars, and the average gearscore. **Underplayed** marks classes that few people pick although they do well.
 
+Select a line under **Per week**, or **Compare trends** above the table, to open a large chart. It goes back as far as there is data and shows up to three classes at once. Pick 3 months, 6 months or all, or drag across the chart to zoom in on some weeks. Point at a week, or tap it, to read the exact share.
+
 The time range and war filters only change the numbers from wars. Signed up and registered are always for the whole region.
 
 ## Class Performance
