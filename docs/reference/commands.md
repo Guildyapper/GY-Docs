@@ -113,8 +113,8 @@ Guild / Alliance, Community, and Trial Server are different Discord server types
 
 | Command | Who | Use |
 | --- | --- | --- |
-| `/scores menu` | Member | Open the Discord score menu. |
-| `/scores upload` | Member | Upload BDO war scores — screenshots or a `.csv` export. |
+| `/scores menu` | Member | See the server's last 10 wars with your own score, and upload scores. |
+| `/scores upload` | Member | Upload an Ikusa log, scoreboard screenshots or a `.csv` export. |
 
 ## Guild Tracker
 
