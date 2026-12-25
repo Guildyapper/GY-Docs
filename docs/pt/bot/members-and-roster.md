@@ -145,7 +145,9 @@ Para cada pessoa você vê:
 - Quando entrou e saiu, e o motivo da saída, se for conhecido (saiu do Discord, foi expulsa, banida ou perdeu o cargo de membro).
 - O nome de família, a guilda e a classe que tinha ao sair.
 - Guerras, abates, mortes, K/D, presença e VODs do seu servidor.
-- A sua nota de oficial.
+- A sua nota de oficial, que você ainda pode editar.
+
+A aba usa a mesma tabela, os mesmos filtros e a mesma janela de detalhes do roster normal. As pontuações cobrem todas as eras, a menos que você escolha uma.
 
 Equipamento, link do Garmoth, disponibilidade e outros dados do perfil ficam ocultos assim que a pessoa sai. Nada das guerras que ela joga em outros lugares é mostrado.
 

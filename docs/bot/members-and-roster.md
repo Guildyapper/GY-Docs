@@ -145,7 +145,9 @@ For each person you see:
 - When they joined and left, and why they left if it is known (left Discord, kicked, banned or lost the member role).
 - The family name, guild and class they had when they left.
 - Their wars, kills, deaths, K/D, attendance and VODs from your server.
-- Your officer note.
+- Your officer note, which you can still edit.
+
+The tab uses the same table, filters and details window as the normal roster. Scores cover every era unless you pick one.
 
 Their gear, Garmoth link, availability and other profile data are hidden as soon as they leave. Nothing from wars they play elsewhere is shown.
 
