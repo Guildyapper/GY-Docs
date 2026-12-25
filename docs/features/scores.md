@@ -14,9 +14,8 @@ Scores let your guild collect war results from screenshot uploads or Ikusa logs,
 
 ## What It Does
 
-- Uploads BDO war scores — screenshots or a `.csv` export — through Discord or the website.
-- Supports multiple screenshot attachments in one Discord upload.
-- Supports Ikusa logger uploads on the website.
+- Uploads Ikusa logs, scoreboard screenshots and `.csv` exports through Discord or the website.
+- Takes up to 6 files in one Discord upload, also a log and screenshots together.
 - Links score sessions to signups where possible. A war without a signup can be uploaded too: see [Uploading Without A Signup](#uploading-without-a-signup).
 - Shares the war result with the linked signup. Pick a result during upload only to report one that differs from what is shown. See [War Results](/features/signups#war-results).
 - Shows alliance, guild, player, class, and session-level breakdowns.
@@ -40,7 +39,23 @@ Members can upload and view personal scores where allowed. Officers manage serve
 /scores upload file:score.png
 ```
 
-`/scores upload` accepts screenshots or a `.csv` export — GuildYapper describes it as "Upload bdo war scores (screenshots or .csv export)". You can attach one required file plus additional optional screenshots.
+**`/scores menu`** lists your server's last 10 wars with result and uploads. Pick one to open it as described in [Scores Of One War](#scores-of-one-war). It also has **Upload scores** and links to the scores pages on the website. With `private:False` the list is posted for everyone, and each member who picks a war gets a private answer.
+
+**`/scores upload`** takes the files first, then asks for the rest. It is handy for a screenshot you want to paste.
+
+## Uploading On Discord
+
+Press **Upload scores** in the menu or on a war, or use `/scores upload`. It is one form for everything:
+
+| Field | What to enter |
+| --- | --- |
+| Signup | The signup of the war. The last 14 are listed. |
+| Files | An Ikusa log (`.log`, `.txt`, `.json`), screenshots of the scoreboard, or a `.csv`. Up to 6 files, with one log at most. |
+| Event type | Node war, siege, GvG or other. |
+| Your side | For a log: your alliance, or your guild if it fought alone. For a scoreboard: the guild on it. |
+| Scores channel | Where the war summary is posted. |
+
+GuildYapper tells the files apart by itself. If your side is not in the list, choose **Another name** and type it in the next step. When you pick your alliance and also upload a scoreboard, the scoreboard is saved for your own guild, and the answer tells you which one.
 
 ::: tip Use Clear Screenshots
 BDO OCR depends on image quality. Use clean, readable scoreboard screenshots and avoid heavy compression.
@@ -52,14 +67,16 @@ Press **Warscores** on a signup to see how that war went. Only you see the answe
 
 - the result, the duration and your side's kills and deaths
 - **your own score** and your place by kills, once you registered your family name with `/member update`
-- which upload is still missing, with buttons to add the Ikusa log or the scoreboard
+- which upload is still missing, with **Upload scores** to add it
 - **Full summary**, the player table and charts of the war
 
 Officers also find **Post summary** and the delete buttons there. Posting updates the message when the summary is already in that channel.
 
+A war uploaded without a signup opens from `/scores menu` too. Add or delete its uploads on the website.
+
 ## Ikusa Or OCR
 
-`/scores menu` presents Ikusa as the recommended score source, with BDO OCR as the alternative.
+Ikusa is the recommended score source, with BDO OCR as the alternative.
 
 **Ikusa**
 
@@ -75,7 +92,7 @@ Officers also find **Post summary** and the delete buttons there. Posting update
 - Detects structure kills.
 - Accuracy depends on screenshot quality.
 
-Both sources can be used on the same server at once.
+Both can be uploaded for the same war, and they become one summary.
 
 ::: tip Ikusa By Default, OCR To Fill Gaps
 Recommend Ikusa as your server's default score source, and keep BDO OCR available as a quick fallback for members without a log.

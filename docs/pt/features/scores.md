@@ -14,9 +14,8 @@ As pontuações permitem que sua guilda colete resultados de guerra a partir de 
 
 ## O que Faz
 
-- Faz upload de pontuações de guerra do BDO (capturas de tela ou exportação `.csv`) pelo Discord ou pelo site.
-- Suporta múltiplos anexos de capturas de tela em um único upload pelo Discord.
-- Suporta uploads do logger Ikusa no site.
+- Recebe logs do Ikusa, capturas de tela do placar e exportações `.csv` pelo Discord ou pelo site.
+- Aceita até 6 arquivos em um único envio pelo Discord, também um log junto com capturas de tela.
 - Permite enviar uma guerra sem inscrição: veja [Enviar Sem Inscrição](#enviar-sem-inscricao).
 - Vincula sessões de pontuação a inscrições quando possível.
 - Compartilha o resultado da guerra com a inscrição vinculada. Escolha um resultado no envio apenas para informar um diferente do que é mostrado. Veja [Resultados das Guerras](/pt/features/signups#resultados-das-guerras).
@@ -41,7 +40,23 @@ Os membros podem fazer upload e ver pontuações pessoais onde permitido. Os ofi
 /scores upload file:pontuacao.png
 ```
 
-`/scores upload` aceita capturas de tela ou uma exportação `.csv`. Você pode anexar um arquivo obrigatório e capturas adicionais opcionais.
+**`/scores menu`** lista as últimas 10 guerras do seu servidor com resultado e envios. Escolha uma para abri-la como descrito em [Pontuações De Uma Guerra](#pontuacoes-de-uma-guerra). Ali também ficam **Upload scores** e os links para as páginas de pontuação no site. Com `private:False` a lista é postada para todos, e cada membro que escolhe uma guerra recebe uma resposta privada.
+
+**`/scores upload`** recebe primeiro os arquivos e depois pergunta o resto. É prático para uma captura de tela que você quer colar.
+
+## Enviar Pelo Discord
+
+Clique em **Upload scores** no menu ou em uma guerra, ou use `/scores upload`. É um só formulário para tudo:
+
+| Campo | O que informar |
+| --- | --- |
+| Signup | A inscrição da guerra. As últimas 14 são listadas. |
+| Files | Um log do Ikusa (`.log`, `.txt`, `.json`), capturas de tela do placar ou um `.csv`. Até 6 arquivos, com no máximo um log. |
+| Event type | Node war, siege, GvG ou outro. |
+| Your side | Para um log: a sua aliança, ou a sua guilda se ela lutou sozinha. Para um placar: a guilda que aparece nele. |
+| Scores channel | Onde o resumo da guerra é postado. |
+
+O GuildYapper reconhece o tipo de cada arquivo. Se o seu lado não estiver na lista, escolha **Another name** e digite o nome no próximo passo. Se você escolher a aliança e também enviar um placar, ele é salvo para a sua própria guilda, e a resposta diz qual.
 
 ::: tip Use Capturas de Tela Nítidas
 O OCR do BDO depende da qualidade da imagem. Use capturas de tela de placar limpas e legíveis e evite compressão excessiva.
@@ -53,14 +68,16 @@ Clique em **Warscores** em uma inscrição para ver como foi aquela guerra. Só 
 
 - o resultado, a duração e os abates e mortes do seu lado
 - **a sua própria pontuação** e a sua posição por abates, depois de registrar o nome de família com `/member update`
-- qual envio ainda falta, com botões para adicionar o log do Ikusa ou o placar
+- qual envio ainda falta, com **Upload scores** para adicioná-lo
 - **Full summary**, a tabela de jogadores e os gráficos da guerra
 
 Os oficiais também encontram ali **Post summary** e os botões de exclusão. Se o resumo já estiver naquele canal, a mensagem é atualizada.
 
+Uma guerra enviada sem inscrição também abre pelo `/scores menu`. Adicione ou exclua os envios dela no site.
+
 ## Ikusa ou OCR
 
-`/scores menu` apresenta o Ikusa como a fonte de pontuação recomendada, com o OCR do BDO como alternativa.
+O Ikusa é a fonte de pontuação recomendada, com o OCR do BDO como alternativa.
 
 **Ikusa**
 
@@ -76,7 +93,7 @@ Os oficiais também encontram ali **Post summary** e os botões de exclusão. Se
 - Detecta abates de estruturas.
 - A precisão depende da qualidade da captura de tela.
 
-As duas fontes podem ser usadas ao mesmo tempo no mesmo servidor.
+As duas podem ser enviadas para a mesma guerra e viram um só resumo.
 
 ::: tip Ikusa por Padrão, OCR para Completar
 Recomende o Ikusa como fonte de pontuação padrão do servidor e mantenha o OCR do BDO como alternativa rápida para membros sem um log.

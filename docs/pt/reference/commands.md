@@ -113,8 +113,8 @@ Os comandos de **Membro** estão disponíveis para quem tem o cargo de membro co
 
 | Comando | Quem | Uso |
 | --- | --- | --- |
-| `/scores menu` | Membro | Abrir o menu de pontuações no Discord. |
-| `/scores upload` | Membro | Fazer upload de pontuações de guerra do BDO: capturas de tela ou uma exportação `.csv`. |
+| `/scores menu` | Membro | Ver as últimas 10 guerras do servidor com a sua própria pontuação e enviar pontuações. |
+| `/scores upload` | Membro | Enviar um log do Ikusa, capturas de tela do placar ou uma exportação `.csv`. |
 
 ## Guild Tracker
 
