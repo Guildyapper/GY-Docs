@@ -47,6 +47,17 @@ Os membros podem fazer upload e ver pontuações pessoais onde permitido. Os ofi
 O OCR do BDO depende da qualidade da imagem. Use capturas de tela de placar limpas e legíveis e evite compressão excessiva.
 :::
 
+## Pontuações De Uma Guerra
+
+Clique em **Warscores** em uma inscrição para ver como foi aquela guerra. Só você vê a resposta:
+
+- o resultado, a duração e os abates e mortes do seu lado
+- **a sua própria pontuação** e a sua posição por abates, depois de registrar o nome de família com `/member update`
+- qual envio ainda falta, com botões para adicionar o log do Ikusa ou o placar
+- **Full summary**, a tabela de jogadores e os gráficos da guerra
+
+Os oficiais também encontram ali **Post summary** e os botões de exclusão. Se o resumo já estiver naquele canal, a mensagem é atualizada.
+
 ## Ikusa ou OCR
 
 `/scores menu` apresenta o Ikusa como a fonte de pontuação recomendada, com o OCR do BDO como alternativa.
