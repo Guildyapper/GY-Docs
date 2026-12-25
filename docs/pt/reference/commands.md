@@ -99,7 +99,7 @@ Os comandos de **Membro** estão disponíveis para quem tem o cargo de membro co
 | Comando | Quem | Uso |
 | --- | --- | --- |
 | `/member update` | Membro | Atualizar seus próprios detalhes de membro. |
-| `/member view` | Membro | Ver seu próprio equipamento e perfil. Oficiais podem ver qualquer membro. |
+| `/member view` | Membro | Ver seu próprio equipamento e perfil. Oficiais podem ver qualquer membro, e também as pontuações e a presença de ex-membros. |
 | `/member list` | Membro | Listar membros ordenados por gearscore, classe ou guilda. |
 | `/member missing` | Oficial | Mencionar ou listar membros que ainda não se registraram. |
 | `/stats classes` | Membro | Ver a distribuição de classes do seu servidor entre os membros registrados. |

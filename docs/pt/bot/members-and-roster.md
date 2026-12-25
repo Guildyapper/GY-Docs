@@ -85,7 +85,7 @@ Você pode filtrar por guilda se o seu servidor tiver vários nomes de guildas c
 /member list sorting:gearscore guild-filter:ExemploGuilda
 ```
 
-Use `/member view member:@Membro` para ver o equipamento e o perfil de um membro. Membros só podem ver a si mesmos; oficiais podem ver qualquer um.
+Use `/member view member:@Membro` para ver o equipamento e o perfil de um membro. Membros só podem ver a si mesmos; oficiais podem ver qualquer um. Para quem já saiu, o comando mostra [o que o seu servidor guarda sobre a pessoa](#ex-membros) em vez do perfil.
 
 ## Distribuição de Classes
 
@@ -135,6 +135,25 @@ As abas **Weekdays** e **Date log** mostram quem se inscreve em quais noites de 
   caption="O roster e os detalhes de um membro."
   maxWidth="900px"
 />
+
+## Ex-membros
+
+A aba **Former** na [página de Roster](https://guildyapper.com/management/roster?view=former) lista todos que estavam registrados no seu servidor e não são mais membros, começando por quem saiu por último. Só oficiais podem abri-la.
+
+Para cada pessoa você vê:
+
+- Quando entrou e saiu, e o motivo da saída, se for conhecido (saiu do Discord, foi expulsa, banida ou perdeu o cargo de membro).
+- O nome de família, a guilda e a classe que tinha ao sair.
+- Guerras, abates, mortes, K/D, presença e VODs do seu servidor.
+- A sua nota de oficial.
+
+Equipamento, link do Garmoth, disponibilidade e outros dados do perfil ficam ocultos assim que a pessoa sai. Nada das guerras que ela joga em outros lugares é mostrado.
+
+Uma data marcada com **~** é uma estimativa feita a partir da primeira ou última inscrição ou pontuação, porque entradas e saídas antigas não eram registradas. Pelo mesmo motivo, o motivo costuma aparecer como **Unknown** para quem saiu há mais tempo.
+
+Quem volta aparece de novo no roster normal, com as pontuações antigas. Se sair outra vez, os dois períodos são listados.
+
+No Discord, `/member view member:@Membro` mostra as mesmas datas, com as abas **Scores** e **Attendance**.
 
 ## Problemas Comuns
 

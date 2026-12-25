@@ -99,7 +99,7 @@ Guild / Alliance, Community, and Trial Server are different Discord server types
 | Command | Who | Use |
 | --- | --- | --- |
 | `/member update` | Member | Update your own member details. |
-| `/member view` | Member | View your own gear and profile. Officers can view anyone. |
+| `/member view` | Member | View your own gear and profile. Officers can view anyone, including the scores and attendance of former members. |
 | `/member list` | Member | List members sorted by gearscore, class, or guild. |
 | `/member missing` | Officer | Mention or list members who have not registered yet. |
 | `/stats classes` | Member | View your server's class distribution among registered members. |

@@ -85,7 +85,7 @@ You can filter by guild if your server has multiple guild names configured.
 /member list sorting:gearscore guild-filter:ExampleGuild
 ```
 
-Use `/member view member:@Member` ("View user's gear") to look up one member's gear and profile info directly. Members can only view themselves; officers can view anyone.
+Use `/member view member:@Member` ("View user's gear") to look up one member's gear and profile info directly. Members can only view themselves; officers can view anyone. For someone who has left, it shows [what your server keeps about them](#former-members) instead of their profile.
 
 ## Class Distribution
 
@@ -135,6 +135,25 @@ This is the same member details panel used by the [Platoon Builder](/events/plat
   caption="The roster shows the whole server at a glance: gear, combat performance, attendance and platoon."
   maxWidth="900px"
 />
+
+## Former Members
+
+The **Former** tab on the [Roster page](https://guildyapper.com/management/roster?view=former) lists everyone who was registered on your server and is not a member anymore, most recent first. Only officers can open it.
+
+For each person you see:
+
+- When they joined and left, and why they left if it is known (left Discord, kicked, banned or lost the member role).
+- The family name, guild and class they had when they left.
+- Their wars, kills, deaths, K/D, attendance and VODs from your server.
+- Your officer note.
+
+Their gear, Garmoth link, availability and other profile data are hidden as soon as they leave. Nothing from wars they play elsewhere is shown.
+
+A date marked **~** is an estimate from their first or last signup or score, because older joins and leaves were not recorded. For the same reason, the reason is often **Unknown** for people who left a while ago.
+
+Someone who comes back moves to the normal roster again with their old scores. If they leave again, both stays are listed.
+
+In Discord, `/member view member:@Member` shows the same dates, with the **Scores** and **Attendance** tabs.
 
 ## Common Issues
 
