@@ -46,6 +46,17 @@ Members can upload and view personal scores where allowed. Officers manage serve
 BDO OCR depends on image quality. Use clean, readable scoreboard screenshots and avoid heavy compression.
 :::
 
+## Scores Of One War
+
+Press **Warscores** on a signup to see how that war went. Only you see the answer:
+
+- the result, the duration and your side's kills and deaths
+- **your own score** and your place by kills, once you registered your family name with `/member update`
+- which upload is still missing, with buttons to add the Ikusa log or the scoreboard
+- **Full summary**, the player table and charts of the war
+
+Officers also find **Post summary** and the delete buttons there. Posting updates the message when the summary is already in that channel.
+
 ## Ikusa Or OCR
 
 `/scores menu` presents Ikusa as the recommended score source, with BDO OCR as the alternative.
