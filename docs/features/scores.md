@@ -98,6 +98,15 @@ Both can be uploaded for the same war, and they become one summary.
 Recommend Ikusa as your server's default score source, and keep BDO OCR available as a quick fallback for members without a log.
 :::
 
+## Allies And Mercs From The Logger
+
+In an alliance, one player running the Ikusa logger covers the other guilds too. The war page lists their players with an **ally** tag and their guild, and hired players with a **merc** tag. Their numbers count for their own guild, not for the guild that uploaded.
+
+- **Kills and deaths** come from the combat log and cover the whole side.
+- **Damage, healing and CCs** of allies show only where the game sent them to the uploader's logger. This can be every allied player, some of them or none.
+- Allied numbers come from the logger's live readings, so damage and healing can be a little low.
+- When the allied guild uploads its own scoreboard, its numbers replace these.
+
 ## One Summary Per War
 
 Each war gets one summary message in your scores channel, no matter how many files were uploaded for it. It shows the war result and time, the alliance and guild kills and deaths, the enemy alliances and a table of every player with the Ikusa log and scoreboard numbers side by side.
